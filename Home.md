@@ -6,7 +6,7 @@ The goal of OneBusAway is to improve the usability of public transit.  To help a
 
 The main OneBusAway application suite is designed share real-time public transit information with riders across a variety of interfaces, including Web, Developer APIs, Apps for smart-phones, SMS, and Phone IVR.  Are you interested in deploying OneBusAway for your own transit agency?  Start with a look at [the features provided by OneBusAway](features) and our general guide about [[what it takes to run OneBusAway|Running Onebusaway]].  If OneBusAway looks like it might be a good fit for you, move on to the [quick-start guide](http://developer.onebusaway.org/modules/onebusaway-quickstart/current/) and the [general application documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/).
 
-Are you looking for help with deploying OneBusAway or a custom solution for your agency?  Feel free to [contact us](contact-us) for more information.
+Are you looking for help with deploying OneBusAway or a custom solution for your agency?  Feel free to [[contact us|Contact Us]] for more information.
 
 ## For Developers wanting to work with transit data
 
@@ -28,4 +28,4 @@ The transit data that powers the Puget Sound instance of OneBusAway is also avai
 
 ## Contacting Us
 
-There are a number of ways to get in touch and ask questions.  [Check out our Contacts page](contact-us) for more info.
+There are a number of ways to get in touch and ask questions.  [[Check out our Contacts page|Contact Us]] for more info.
