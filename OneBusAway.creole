@@ -1,0 +1,23 @@
+OneBusAway means provides different things to different audiences.  Who are you?
+
+== For Puget Sound Riders ==
+
+OneBusAway is a set of tools for improving the usability of public transit.  We currently make our tools available for a number of transit agencies in the Puget Sound region of the state of Washington, USA.  See http://onebusaway.org/ to get started.
+
+== For Puget Sound Developers wanting to use the !OneBusAway ==
+
+The transit data that powers the Puget Sound instance of !OneBusAway is also available through a [http://wiki.onebusaway.org/bin/view/Main/OneBusAwayApiService REST API service].
+
+== For Agencies and Users wanting to run !OneBusAway ==
+
+Are you interested in deploying !OneBusAway for your own transit agency?  Start with a look at [Features the features provided by OneBusAway] and our [RunningOneBusAway general guide about what it takes to run OneBusAway].  If !OneBusAway looks like it might be a good fit for you, move on to the [http://developer.onebusaway.org/modules/onebusaway-quickstart/current/ quick-start guide] and the [http://developer.onebusaway.org/modules/onebusaway-application-modules/current/ general application documentation].
+
+Are you looking for help with deploying !OneBusAway or a custom solution for your agency?  Feel free to contact us at [mailto:contact@onebusaway.org contact@onebusaway.org] for more information.
+
+== For Developers wanting to improve !OneBusAway ==
+
+All of our tools are open-source software, making them free to use and extend.  Want to help?  Check out the [DeveloperQuickStart Developer Quick Start] and [HackingOneBusAway Developer Guide] for information on how to get the source and contribute to the project.
+
+== Contacting Us ==
+
+There are a number of ways to get in touch and ask questions.  [ContactUs Check out our Contacts page] for more info.
