@@ -46,32 +46,17 @@ We provide a number of libraries and tools for working with working with [GTFS-r
 
 ## SIRI Libraries
 
-We provide a Java-based library for working with [http://siri.org.uk/ SIRI] real-time data, including support for implementing both SIRI producers and consumers, a simple command-line utility for querying SIRI endpoints, and finally a SIRI repeater application for aggregating, filtering, and rebroadcasting SIRI data.
+We provide a number of libraries and tools for working with [SIRI](http://siri.org.uk/) real-time data, including support for implementing both SIRI producers and consumers, a simple command-line utility for querying SIRI endpoints, and finally a SIRI repeater application for aggregating, filtering, and rebroadcasting SIRI data.
 
-  * *[http://developer.onebusaway.org/modules/onebusaway-siri/current/ Stable Module Documentation]*
-  * [http://developer.onebusaway.org/modules/onebusaway-siri/current-SNAPSHOT/ Latest SNAPSHOT Module Documentation]
+* Check out [**onebusaway-siri**](https://github.com/OneBusAway/onebusaway-siri/wiki) for more information.
 
 
 ## Other Libraries
 
-  * *`onebusaway`* - Common parent Maven POM that defines a number of common project settings, like project license, distribution management, and artifact signing
-
-  * *`onebusaway-collections`* - Common collection and utilities classes used by a number of modules
-    * *[http://developer.onebusaway.org/modules/onebusaway-collections/current/ Stable Module Documentation]*
-    * [http://developer.onebusaway.org/modules/onebusaway-collections/current-SNAPSHOT/ Latest SNAPSHOT Module Documentation]
-
-  * *`onebusaway-csv-entities`* - A Java library for reading and writing entities from comma-separated-values files
-    * *[http://developer.onebusaway.org/modules/onebusaway-csv-entities/current/ Stable Module Documentation]*
-    * [http://developer.onebusaway.org/modules/onebusaway-csv-entities/current-SNAPSHOT/ Latest SNAPSHOT Module Documentation]
-
-  * *`onebusaway-service-alerts`* - Application for producing and managing service alerts on the transit agency side
-    * *[http://developer.onebusaway.org/modules/onebusaway-service-alerts/current/ Stable Module Documentation]*
-    * [http://developer.onebusaway.org/modules/onebusaway-service-alerts/current-SNAPSHOT/ Latest SNAPSHOT Module Documentation]
-
-  * *`onebusaway-probablecalls`* - a library for writing touch-tone phone IVR applications using the XWork library
-
-  * *`onebusaway-resources`* - common OneBusAway resources, including images and icons
-
-  * *`onebusaway-wiki-integration`* - Allow embedding of content from a wiki / CMS / other source in your webapp.
-    * *[http://developer.onebusaway.org/modules/onebusaway-wiki-integration/current/ Stable Module Documentation]*
-    * [http://developer.onebusaway.org/modules/onebusaway-wiki-integration/current-SNAPSHOT/ Latest SNAPSHOT Module Documentation]
+  * **onebusaway** - Common parent Maven POM that defines a number of common project settings, like project license, distribution management, and artifact signing
+  * [**onebusaway-collections**](https://github.com/OneBusAway/onebusaway-collections/wiki) - Common collection and utilities classes used by a number of modules.
+  * [**onebusaway-csv-entities**](https://github.com/OneBusAway/onebusaway-entities/wiki) - A Java library for reading and writing entities from comma-separated-values files.
+  * [**onebusaway-service-alerts**](https://github.com/OneBusAway/onebusaway-service-alerts/wiki) - Application for producing and managing service alerts on the transit agency side.
+  * [**onebusaway-probablecalls**](https://github.com/OneBusAway/onebusaway-probablecalls/wiki) - a library for writing touch-tone phone IVR applications using the XWork library.
+  * [**onebusaway-resources**](https://github.com/OneBusAway/onebusaway-resources/wiki) - common OneBusAway resources, including images and icons.
+  * [**onebusaway-wiki-integration**](https://github.com/OneBusAway/onebusaway-wiki-integration/wiki) - Allow embedding of content from a wiki / CMS / other source in your webapp.
