@@ -55,7 +55,7 @@ We provide a number of libraries and tools for working with [SIRI](http://siri.o
 
 We provide a utility to convert public transit schedule data in the [ATCO-CIF](http://travelinedata.org.uk/CIF/atco-cif-spec.pdf) format into the [GTFS](https://developers.google.com/transit/gtfs) format.
 
-* Check out [**onebusaway-atco-cif-to-gtfs-converter*]](https://github.com/OneBusAway/onebusaway-atco-cif-to-gtfs-converter/wiki) for more information.
+* Check out [**onebusaway-atco-cif-to-gtfs-converter**](https://github.com/OneBusAway/onebusaway-atco-cif-to-gtfs-converter/wiki) for more information.
 
 
 ## Other Libraries
