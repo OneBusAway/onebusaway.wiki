@@ -4,7 +4,7 @@ The goal of OneBusAway is to improve the usability of public transit.  To help a
 
 ## For Agencies and Users wanting to run OneBusAway
 
-The main OneBusAway application suite is designed share real-time public transit information with riders across a variety of interfaces, including Web, Developer APIs, Apps for smart-phones, SMS, and Phone IVR.  Are you interested in deploying OneBusAway for your own transit agency?  Start with a look at [the features provided by OneBusAway](features) and our general guide about [[what it takes to run OneBusAway|Running Onebusaway]].  If OneBusAway looks like it might be a good fit for you, move on to the [quick-start guide](http://developer.onebusaway.org/modules/onebusaway-quickstart/current/) and the [general application documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/).
+The main OneBusAway application suite is designed share real-time public transit information with riders across a variety of interfaces, including Web, Developer APIs, Apps for smart-phones, SMS, and Phone IVR.  Are you interested in deploying OneBusAway for your own transit agency?  Start with a look at [[the features provided by OneBusAway|Features]] and our general guide about [[what it takes to run OneBusAway|Running Onebusaway]].  If OneBusAway looks like it might be a good fit for you, move on to the [quick-start guide](http://developer.onebusaway.org/modules/onebusaway-quickstart/current/) and the [general application documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/).
 
 Are you looking for help with deploying OneBusAway or a custom solution for your agency?  Feel free to [[contact us|Contact Us]] for more information.
 
@@ -12,7 +12,7 @@ Are you looking for help with deploying OneBusAway or a custom solution for your
 
 OneBusAway provides a number of libraries and utilities to work with transit data, including support for many standard formats such as [GTFS](https://developers.google.com/transit/gtfs), [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime), and [SIRI](http://siri.org.uk).
 
-Check out the [Features page](features) for more details.
+Check out the [[Features page|Features]] for more details.
 
 ## For Developers wanting to improve OneBusAway
 
