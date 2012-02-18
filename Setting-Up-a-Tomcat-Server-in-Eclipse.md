@@ -10,21 +10,21 @@ Uncompress the software package somewhere permanent.
 
 Under the general Eclipse "Preferences..." menu item, browse to "Server -> Runtime Environments", as shown in the following figure:
 
-![Server Runtime Environments](ServerRuntimeEnvironments.jpeg)
+![Server Runtime Environments](ServerRuntimeEnvironments.png)
 
 Click "Add" to add a new runtime.  Select the "Apache Tomcat v5.5" runtime.
 
-![New Server Runtime Environment](ServerRuntimeEnvironment-New.jpeg)
+![New Server Runtime Environment](ServerRuntimeEnvironment-New.png)
 
 Once selected, you need to specify the path to your download of Tomcat:
 
-![Edit Server Runtime Environment](ServerRuntimeEnvironment-Edit.jpeg)
+![Edit Server Runtime Environment](ServerRuntimeEnvironment-Edit.png)
 
 ## Creating a New Server Instance
 
 We need to open the "Server" view so that we can add a new server instance.  In Eclipse, select the following menu item chain "Window -> Show View -> Other... -> Server -> Servers".  This should add a "Servers" tab window to your workbench.  Right click in that "Servers" window, select "New -> Server".  It should bring up the following dialog:
 
-![New Server](Server-New.jpeg)
+![New Server](Server-New.png)
 
 Keep the host name as "localhost", select the "Apache Tomcat v5.5 Server" as the type, name the server whatever you like ("onebusaway" perhaps?), and make sure the Server runtime you installed is selected in the drop down list.  Click "Finish" and there should now be a server entry with the name you specified in the "Servers" window.
 
@@ -46,7 +46,7 @@ Note that to update this setting, the server must not have any projects assigned
 
 We now want to add project modules to the server so the server can host their content.  Right click on your newly created server entry and select "Add and Remove Projects..."
 
-![Add Modules to a Server](Server-AddModules.jpeg)
+![Add Modules to a Server](Server-AddModules.png)
 
 Add any or all of the OneBusAway webapp projects that you wish to work with.
 
