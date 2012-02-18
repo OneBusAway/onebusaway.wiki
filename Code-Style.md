@@ -4,7 +4,7 @@ If you are using Eclipse for development, we have a number of files to help you 
 
 All settings files can be checked out from the GitHub repository:
 
-git://github.com/OneBusAway/onebusaway.git
+`git://github.com/OneBusAway/onebusaway.git`
 
 Specifically:
 
