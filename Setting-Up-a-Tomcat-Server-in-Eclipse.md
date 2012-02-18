@@ -38,7 +38,7 @@ Since that's a little unwieldy to work with, I like to change it to something mo
 
 In the Server Locations tab, change to "Use a custom location" and select a more reasonable path (I like `<path to Eclipse workspace directory>/apache-tomcat-config/server_name` myself).  See as an example:
  
-http://onebusaway.googlecode.com/svn/wiki/images/SettingUpATomcatServerInEclipse/ServerLocations.png
+![Server Locations](ServerLocations.png)
 
 Note that to update this setting, the server must not have any projects assigned to it yet (as in the next section) and the server must be published (right click on the server entry and click "Publish").
 
