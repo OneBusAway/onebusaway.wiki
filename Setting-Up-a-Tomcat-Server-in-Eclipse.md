@@ -50,7 +50,7 @@ We now want to add project modules to the server so the server can host their co
 
 Add any or all of the OneBusAway webapp projects that you wish to work with.
 
-## Starting and Stopping the Server =
+## Starting and Stopping the Server
 
 Once you've added a few project modules to a server, it's ready to run.  Right click on your server instance and you should see methods for starting and stopping the server instance, as well as running the instance in debugging mode.
 
