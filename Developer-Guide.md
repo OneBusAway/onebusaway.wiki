@@ -20,6 +20,8 @@ All the source-code for the various OneBusAway modules, libraries, and applicati
 
 https://github.com/OneBusAway/
 
+For a more general overview of the various projects that make up OneBusAway, check out our [[Features]] page.
+
 Generally, we use the following technologies for development and project management:
 
 * [GitHub](https://github.com) and Git for source-code versioning.
