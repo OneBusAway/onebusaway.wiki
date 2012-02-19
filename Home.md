@@ -16,7 +16,7 @@ Check out the [[Features page|Features]] for more details.
 
 ## For Developers wanting to improve OneBusAway
 
-All of our tools are open-source software, making them free to use and extend.  Want to help?  Check out the [Developer Quick Start](developer-quick-start) and [Developer Guide](developer-guide) for information on how to get the source and contribute to the project.
+All of our tools are open-source software, making them free to use and extend.  Want to help?  Check out the [[Developer Guide]] for information on how to get the source and contribute to the project.
 
 ## For Puget Sound Riders
 
