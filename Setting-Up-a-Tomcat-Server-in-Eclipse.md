@@ -66,3 +66,18 @@ However, go back and check for any exceptions that might have been thrown when a
 If all has gone well, you should now be able to see your project at:
 
 http://localhost:8080/name-of-project-module-here
+
+## Configuration Tips
+
+### Logging
+
+I've experienced strange situations where Tomcat would silently fail on startup. By enabling additional logging, it's sometimes possible to see what's going on. To enable additional logging, add the following lines:
+
+    log4j.rootLogger=info, R
+    log4j.appender.R=org.apache.log4j.ConsoleAppender
+    log4j.appender.R.layout=org.apache.log4j.PatternLayout
+    log4j.appender.R.layout.ConversionPattern=%-5p %-30.30c{1} %x - %m%n
+
+to the following file in my Tomcat installation
+
+    common/classes/log4j.properties
