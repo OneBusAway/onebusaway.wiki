@@ -26,6 +26,8 @@ Generally, we use the following technologies for development and project managem
 * [Apache Maven](http://maven.apache.org/) for managing the build.
 * [Eclipse](http://www.eclipse.org/) for working with code.  You are of course free to edit code any which way you like, but much of the documentation will be geared towards Eclipse.
 
+For specific instructions on importing OneBusAway projects into Eclipse, check out [[Import Source-Code into Eclipse|Importing-Source-Code-Into-Eclipse]]
+
 ## Code Style
 
 Check out the [[Code Style]] documentation for details on how configure your IDE to match the OneBusAway code-style conventions.
