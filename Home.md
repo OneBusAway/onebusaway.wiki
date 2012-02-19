@@ -22,7 +22,7 @@ All of our tools are open-source software, making them free to use and extend.  
 
 OneBusAway got its start as a set of tools for riders of a number of transit agencies in the Puget Sound region of the state of Washington, USA.  See http://onebusaway.org/ to get started.
 
-## For Puget Sound Developers wanting to use OneBusAway data in their applications
+## For Puget Sound Developers wanting to use OneBusAway data
 
 The transit data that powers the Puget Sound instance of OneBusAway is also available through a [REST API service](http://onebusaway.org/p/OneBusAwayApiService).
 
