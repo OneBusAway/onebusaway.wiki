@@ -2,9 +2,9 @@ We maintain a Maven repositories that collect release and snapshot artifacts of 
 
 http://nexus.onebusaway.org/content/groups/public/
 
-To add a reference to the !OneBusAway Maven repository to your Maven project simply add the following to your pom.xml `<repositories/>` section:
+To add a reference to the OneBusAway Maven repository to your Maven project simply add the following to your pom.xml `<repositories/>` section:
 
-   <repositories>
+    <repositories>
       <repository>
         <id>public.onebusaway.org</id>
         <url>http://nexus.onebusaway.org/content/groups/public/</url>
