@@ -1,0 +1,45 @@
+OneBusAway is open-source software, which means we'd love to have developers like you get involved by working with the code and contributing changes.  This document is a general guide to working with OneBusAway source-code.  Note that some individual OneBusAway projects and modules may have more specific developer documentation as well.
+
+## Licensing
+
+All OneBusAway source is provided under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0).
+
+OneBusAway is open source software in order to encourage the contributions of others to making OBA better, and also to reflect the contributions of the open source community at large in the wealth of existing code, tools, and frameworks that OBA builds on.
+
+## Getting Help
+
+If you have trouble working with OneBusAway source-code, there are a couple of ways to get help. You can ask questions in the following place:
+
+* The [onebusaway-developers](https://groups.google.com/group/onebusaway-developers) mailing list
+* Other mailing lists: see the full lists of mailing lists on the [[Contact Us page|Contact Us]].
+* IRC: #onebusaway on Freenode
+
+## Working with the Code
+
+All the source-code for the various OneBusAway modules, libraries, and application are hosted in a number of Git repositories belonging to the OneBusAway organization on GitHub:
+
+https://github.com/OneBusAway/
+
+Generally, we use the following technologies for development and project management:
+
+* [GitHub](https://github.com) and Git for source-code versioning.
+* [Apache Maven](http://maven.apache.org/) for managing the build.
+* [Eclipse](http://www.eclipse.org/) for working with code.  You are of course free to edit code any which way you like, but much of the documentation will be geared towards Eclipse.
+
+## Code Style
+
+Check out the [[Code Style]] documentation for details on how configure your IDE to match the OneBusAway code-style conventions.
+
+## Contributing Changes
+
+You can contribute code changes a in a number of ways:
+
+* Send a GitHub pull request (slightly preferred since it makes it easier to do code-reviews).
+* Send a patch over the mailing list.
+
+## Commit Access
+
+What does it take to get commit access to a project?
+
+* Make yourself know to the community by introducing yourself on the [mailing list]().
+* Have two or more changes to the code base submitted and accepted.  They don't need to be big changes, but just enough to give us an idea of how you work with the code.
