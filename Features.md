@@ -47,6 +47,7 @@ We provide a number of libraries and tools for working with working with [GTFS-r
 ### Example Code
 
 * [GTFS-realtime Alerts Producer Example Project](https://github.com/OneBusAway/onebusaway-gtfs-realtime-alerts-producer-demo/wiki)
+* [GTFS-realtime Trip Updates and Vehicle Positions Producer Example Project](https://github.com/OneBusAway/onebusaway-gtfs-realtime-trip-updates-producer-demo/wiki)
 
 ## SIRI Libraries
 
