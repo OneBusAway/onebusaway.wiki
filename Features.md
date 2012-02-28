@@ -35,7 +35,7 @@ We provide a Java-based library for reading, writing, and transforming [GTFS](ht
 
 ## GTFS-realtime Libraries
 
-Check out [all our GTFS-realtime resources](GTFS Realtime Resources).
+Check out [all our GTFS-realtime resources](GTFS-Realtime-Resources).
 
 ## SIRI Libraries
 
