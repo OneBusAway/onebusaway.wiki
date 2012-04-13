@@ -20,6 +20,10 @@ There are lots of decisions that need to be made about the project at any given 
 
 There may be times when consensus cannot be reached on an issue.  In these situations, we will take a public vote among project members with commit access to reach a final decision.  Voting should only be used as a mechanism of last resort.  Most decisions should be made through consensus.
 
+## Changes to Governance
+
+Decisions about changing the governance of OneBusAway will be made using the same process for making any other decision on the project, as described above.  If we need to make a decision about a change in the way we make decisions, hopefully the universe will not explode.
+
 # Communication
 
 Most communication about development of OneBusAway should take place on the OneBusAway Developer Mailing List:
@@ -60,7 +64,3 @@ Through this scheme, we can provide more transparency to users about the impact 
 ## Release Notes
 
 It's also critical to provide detailed release notes outlining what has changed in a given release.  Again, these notes will provide transparency to users about the impact of a new release.
-
-# Changes to Governance
-
-Decisions about changing the governance of OneBusAway will be made using the same process for making any other decision on the project, as described above.  Hopefully if we need to make a decision about a change in the way we make a decisions, our heads won't explode.
