@@ -1,4 +1,4 @@
-The OneBusAway project is composed of a number of Maven modules.  Every once in a while, when the stars and the patches align, a module is deemed ready for an official release.  This page attempts to document everything you'll need to perform an official release of a OneBusAway module.  Typically, this information will only be useful to a handful of core OneBusAway project managers.
+The OneBusAway project is composed of a number of Maven modules.  Every once in a while, when the stars and the patches align, a module is deemed ready for an official release.  This page attempts to document everything you'll need to perform an official release of a OneBusAway module.  Typically, this information will only be useful to a handful of core OneBusAway project managers.  For a general discussion of our release management philosophy, see the [[Governance]] page.
 
 The typical Maven release process looks like:
 
