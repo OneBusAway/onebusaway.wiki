@@ -24,7 +24,7 @@ There may be times when consensus cannot be reached on an issue.  In these situa
 
 Most communication about development of OneBusAway should take place on the OneBusAway Developer Mailing List:
 
-[https://groups.google.com/group/gtfs-developers](https://groups.google.com/group/gtfs-developers)
+[https://groups.google.com/group/onebusaway-developers](https://groups.google.com/group/onebusaway-developers)
 
 It's a good idea to have most discussions about OneBusAway on the list, even when the discussion is between just two developers, because it makes the decision making process more transparent and provides an archive for developers in the future.
 
@@ -60,3 +60,7 @@ Through this scheme, we can provide more transparency to users about the impact 
 ## Release Notes
 
 It's also critical to provide detailed release notes outlining what has changed in a given release.  Again, these notes will provide transparency to users about the impact of a new release.
+
+# Changes to Governance
+
+Decisions about changing the governance of OneBusAway will be made using the same process for making any other decision on the project, as described above.  Hopefully if we need to make a decision about a change in the way we make a decisions, our heads won't explode.
