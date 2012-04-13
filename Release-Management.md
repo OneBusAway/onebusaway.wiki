@@ -71,7 +71,7 @@ We sign our Maven releases with a GPG key so that others can verify that they re
 If you ever need to export the keys:
 
     gpg --export -a "OneBusAway Contact" > public.key
-    gpg --export-secret-key -a "OneBusAway Contact" > public.key
+    gpg --export-secret-key -a "OneBusAway Contact" > private.key
 
 ### Project Configuration
 
