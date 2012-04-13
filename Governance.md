@@ -41,6 +41,8 @@ Having commit access to the OneBusAway codebase and documentation is an importan
 
 # Release Management
 
+For specific details on performing a release, see [[Release Management|Release-Management]].
+
 ## When to Release
 
 We will attempt to stick to the open-source model of "[release early, release often](http://en.wikipedia.org/wiki/Release_early,_release_often)", which creates a tighter connection between the efforts of developers and the needs of users.  Fixing a bug or two is more than enough reason to cut a release.
