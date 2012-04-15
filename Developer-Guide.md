@@ -1,10 +1,5 @@
 OneBusAway is open-source software, which means we'd love to have developers like you get involved by working with the code and contributing changes.  This document is a general guide to working with OneBusAway source-code.  Note that some individual OneBusAway projects and modules may have more specific developer documentation as well.
 
-## Licensing
-
-All OneBusAway source is provided under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0).
-
-OneBusAway is open source software in order to encourage the contributions of others to making OBA better, and also to reflect the contributions of the open source community at large in the wealth of existing code, tools, and frameworks that OBA builds on.
 
 ## Getting Help
 
@@ -30,10 +25,6 @@ Generally, we use the following technologies for development and project managem
 
 For specific instructions on importing OneBusAway projects into Eclipse, check out [[Import Source-Code into Eclipse|Importing-Source-Code-Into-Eclipse]]
 
-## Code Style
-
-Check out the [[Code Style]] documentation for details on how configure your IDE to match the OneBusAway code-style conventions.
-
 ## Contributing Changes
 
 You can contribute code changes a in a number of ways:
@@ -41,9 +32,27 @@ You can contribute code changes a in a number of ways:
 * Send a GitHub pull request (slightly preferred since it makes it easier to do code-reviews).
 * Send a patch over the mailing list.
 
+When you are submitting code to OneBusAway, here are a few guidelines to go by:
+
+* For each feature request, bug, or change, someone should create an issue in the GitHub issue tracker for the appropriate project.
+* For each commit to the repository, reference the issue number in the commit message.  Something like `Issue #5: Adding this cool feature`.  This will automatically link your commit to the issue and make it easier to track changes to the codebase.
+* Code style: check out the [[Code Style]] documentation for details on how configure your IDE to match the OneBusAway code-style conventions.  In general, try to match the existing code style when adding new code.
+* Write unit tests.
+* Don't break the build.  You can run "mvn verify" to run all the unit tests and checks for a Maven project to verify that your changes haven't broken anything.  Also keep an eye on our [Continuous Integration Server](http://ci.onebusaway.org/).
+* Code reviews.  If you are new to OneBusAway development or if you are working on a core piece of OneBusAway, it's a good idea to get someone to do a codereview of your change before committing it to the master repository.  GitHub makes codereviews pretty simple with their pull request feature.
+
 ## Commit Access
 
 What does it take to get commit access to a project?
 
 * Make yourself know to the community by introducing yourself on the [mailing list]().
 * Have two or more changes to the code base submitted and accepted.  They don't need to be big changes, but just enough to give us an idea of how you work with the code.
+
+For more 
+
+
+## Licensing
+
+All OneBusAway source is provided under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0).
+
+OneBusAway is open source software in order to encourage the contributions of others to making OBA better, and also to reflect the contributions of the open source community at large in the wealth of existing code, tools, and frameworks that OBA builds on.
