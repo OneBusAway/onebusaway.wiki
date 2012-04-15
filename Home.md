@@ -16,11 +16,11 @@ Check out the [[Features page|Features]] for more details.
 
 ## For Developers wanting to improve OneBusAway
 
-All of our tools are open-source software, making them free to use and extend.  Want to help?  Check out the [[Developer Guide]] for information on how to get the source and contribute to the project.
+All of our tools are open-source software, making them free to use and extend.  Want to help?  Check out the [[Developer Guide]] for information on how to get the source and contribute to the project.  Also check out [[Project Governance|Governance]] for details on how the project is managed.
 
 ## For Puget Sound Riders
 
-OneBusAway got its start as a set of tools for riders of a number of transit agencies in the Puget Sound region of the state of Washington, USA.  See http://onebusaway.org/ to get started.
+OneBusAway got its start as a set of tools for riders of a number of transit agencies in the Puget Sound region of the state of Washington, USA.  See [http://onebusaway.org/](http://onebusaway.org/) to get started.
 
 ## For Puget Sound Developers wanting to use OneBusAway data
 
