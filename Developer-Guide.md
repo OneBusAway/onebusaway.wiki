@@ -45,7 +45,7 @@ When you are submitting code to OneBusAway, here are a few guidelines to go by:
 
 What does it take to get commit access to a project?
 
-* Make yourself know to the community by introducing yourself on the [mailing list]().
+* Make yourself know to the community by introducing yourself on the [mailing list](https://groups.google.com/group/onebusaway-developers).
 * Have two or more changes to the code base submitted and accepted.  They don't need to be big changes, but just enough to give us an idea of how you work with the code.
 
 For more info on the rights and responsibilities of commit access, check out [[Project Governance|Governance]].
