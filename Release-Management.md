@@ -7,7 +7,7 @@ The typical Maven release process looks like:
 
 and it's pretty much the same for OneBusAway.  The trick is making sure you have all the proper permissions and credentials to perform the release.
 
-## Before You Release
+## One-Time Setup
 
 ### Commit Privileges
 
@@ -76,6 +76,10 @@ If you ever need to export the keys:
 ### Project Configuration
 
 Typically, when working with an existing project, most of the project configuration will have already been taken care of.
+
+## Before you Release
+
+Make sure that you have updated any release notes for the project.
 
 ## Perform a Release
 
