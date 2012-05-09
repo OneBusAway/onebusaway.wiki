@@ -83,3 +83,14 @@ Now that you've got everything ready to go, it's time to perform a release.
 
     mvn release:prepare
     mvn release:perform
+
+## Stage Release Documentation
+
+After performing a release, it's a good idea to stage the release documentation as well.  The easiest way to do so is to start in the root project directory of the Maven project you just released, and execute the following:
+
+    cd target/checkout
+    mvn site-deploy
+
+When performing a Maven release, the `release:perform` step automatically checkouts the tagged release source code in the `target/checkout` directory and build the release binaries there.  Thus, it's usually a piece of cake to immediately deploy the site documentation from there as well.
+
+* TODO: Maybe building the release documentation and deploying it could be part of the release process automatically?  It seems like it should, but it doesn't happen by default.
