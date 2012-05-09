@@ -56,7 +56,7 @@ You'll need a couple of entries in your `~/.m2/settings.xml` Maven settings file
 This does a couple of things:
 
 * Specifies your GPG passphrase to use when signing releases (more on that later)
-* Specifies that when the `oba-distribution` profile is active, we change the distribution points to be the [OneBusAway Maven repository](http://nexus.onebusaway.org/)
+* Specifies that when the `oss-distribution` profile is active, we change the distribution points to be public SonaType open-source Maven repository, which eventual populates the world public Maven repository.
 * Specifies the username and password for deployment to the https://oss.sonatype.org/ Nexus staging repository.
 * Specifies the username and password for the [OneBusAway Maven repository](http://nexus.onebusaway.org/ )
 * Specifies the username and ssh private key for accessing the http://developer.onebusaway.org/ server for deploying site documentation.
