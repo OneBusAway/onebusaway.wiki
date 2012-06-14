@@ -31,7 +31,7 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 
 8. Right-click the repository and select *Import Maven Projects...*
 
-9. Select the projects you want—you will probably want all of them except *onebusaway-combined-webapp*. Optionally, add them to a working set. Click *Finish*.
+9. Select the projects you want—you will probably want all of them. Optionally, add them to a working set. Click *Finish*.
 
 10. Wait for the projects to be imported, and the indexing to finish.
 
