@@ -24,7 +24,7 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 
 6. Wait for the repository to be cloned—this may take a couple of minutes
 
-7. You will likely want to check out a particular tag, rather than the head. At the time of writing, 1.0.7 was the latest stable release.
+7. You will likely want to check out a particular tag, rather than the head. At the time of writing, 1.0.7 was the latest stable release, but you should check the [download](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/downloads.html) page to see if this is still current. Then:
   * Right-click the repository and select *Switch To* → *Other...*
   * Select *Tags* → *onebusaway-application-modules-1.0.7* (or whatever)
   * Click *Checkout*
