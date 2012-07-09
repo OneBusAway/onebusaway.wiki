@@ -4,10 +4,7 @@
 
 Before getting started, you'll need to have a few Eclipse plug-ins installed to help with development. Specifically, you'll need:
 
-* A git plug-in—a popular choice is EGit at http://www.eclipse.org/egit/
-* Maven plug-in—use M2Eclipse at http://m2eclipse.codehaus.org/
-  * Install the base M2Eclipse plug-in from the http://m2eclipse.sonatype.org/sites/m2e update site
-  * Install the git Maven connector ([details](http://stackoverflow.com/questions/4869815/importing-a-maven-project-into-eclipse-from-git))
+* A git plugin - a popular choice is EGit at http://www.eclipse.org/egit/
 * WST plug-ins—Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/)
 
 ## Checking Out the Source from Subversion
