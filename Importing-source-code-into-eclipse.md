@@ -8,7 +8,7 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 * The Eclipse Maven plugin - http://www.eclipse.org/m2e/
 * WST plug-ins—Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/)
 
-## Checking Out the Source from Subversion
+## Checking Out the Source from Github
 
 1. Switch to the *Git Repository Exploring* perspective in Eclipse.
 
