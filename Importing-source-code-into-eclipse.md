@@ -16,7 +16,7 @@ You can use the normal Eclipse "Help->Install New Software..." process to instal
 
 ## Checking Out the Source from Github
 
-Before checking out the source, we recommend that you check it out to a folder close to the root of your hard drive and without any spaces in the name of the folder path (long paths and spaces in folder names can cause headaches later).
+Before checking out the source, we recommend that you check it out to a folder close to the root of your hard drive and without any spaces in the name of the folder path (long paths and spaces in folder names can cause headaches later).  You can change the default Git repository folder in Eclipse via "Window->Preferences->Team->Git->Default repo folder".
 
 1. Switch to the *Git Repository Exploring* perspective in Eclipse.
 
