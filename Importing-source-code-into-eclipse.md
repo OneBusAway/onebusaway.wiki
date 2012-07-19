@@ -44,7 +44,7 @@ We recommend that you check it out to a folder close to the root of your hard dr
 
 ## Importing Existing Source into Eclipse
 
-If you have already checked out the OneBusAway source code using an external tool, such as the SVN command line, you can easily import the OneBusAway source into Eclipse. Under the menu option *File* → *Import*, browse to the *General* → *Maven Projects* element:
+If you have already checked out the OneBusAway source code using an external tool, such as the [Git command line] (http://git-scm.com/downloads), you can easily import the OneBusAway source into Eclipse. Under the menu option *File* → *Import*, browse to the *General* → *Maven Projects* element:
 
 ![Maven Project Import](http://farm4.staticflickr.com/3256/3993423308_6c4e567a89.jpg)
 
