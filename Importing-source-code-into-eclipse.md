@@ -10,7 +10,7 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 * A git plugin - a popular choice is [EGit] (http://www.eclipse.org/egit/)
 * The Eclipse Maven plugin - [m2e] (http://www.eclipse.org/m2e/)
 * WST plug-ins—Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/).  These plugins are included in the Java EE Developers version of Eclipse.
-* [Maven Integration for WTP] (http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/)
+* Maven Integration for WTP - the download site is http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/
 
 You can use the normal Eclipse "Help->Install New Software..." process to install these plug-ins.
 
