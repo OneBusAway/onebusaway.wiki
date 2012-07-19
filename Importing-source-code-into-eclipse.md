@@ -1,5 +1,8 @@
 # Instructions for importing the OneBusAway source code into Eclipse
 
+## Downloading Eclipse
+We recommend that you use the [Java EE Developers version of Eclipse] (http://www.eclipse.org/downloads/).  Make sure you grab the 32-bit or 64-bit version, depending on your machine.
+
 ## Setting Up Eclipse
 
 Before getting started, you'll need to have a few Eclipse plug-ins installed to help with development. Specifically, you'll need:
