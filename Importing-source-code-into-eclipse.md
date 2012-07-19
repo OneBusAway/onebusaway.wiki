@@ -13,6 +13,8 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 
 ## Checking Out the Source from Github
 
+Before checking out the source, we recommend that you check it out to a folder close to the root of your hard drive and without any spaces in the name of the folder path (long paths and spaces in folder names can cause headaches later).
+
 1. Switch to the *Git Repository Exploring* perspective in Eclipse.
 
 2. Click *Clone a Git Repository* and type the URI https://github.com/OneBusAway/onebusaway-application-modules.git (or the GitHub URI for whatever [repository](https://github.com/OneBusAway) you're interested in). (Make sure you check out the code with the "secure" (https) URL!)
