@@ -1,7 +1,7 @@
 # Instructions for importing the OneBusAway source code into Eclipse
 
 ## Downloading Eclipse
-We recommend that you use the [Eclipse Indigo (3.7) Java EE Developers version] (http://www.eclipse.org/downloads/packages/release/indigo/sr2).  As of this writing (July 2012), there seem to be problems with the Juno version of Eclipse and the Maven WTP plugins.  Make sure you grab the 32-bit or 64-bit version, depending on your machine.  We also suggest using JDK 6 (i.e., version 1.6) for Eclipse, since JDK 7 seems to have issues.
+We recommend that you use the [Eclipse Indigo (3.7) SR2 Java EE Developers version] (http://www.eclipse.org/downloads/packages/release/indigo/sr2).  As of this writing (July 2012), there seem to be problems with the Juno version of Eclipse and the Maven WTP plugins.  Make sure you grab the 32-bit or 64-bit version, depending on your machine.  We also suggest using JDK 6 (i.e., version 1.6) for Eclipse, since JDK 7 seems to have issues.
 
 ## Setting Up Eclipse
 
