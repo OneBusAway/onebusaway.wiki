@@ -14,6 +14,12 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 
 You can use the normal Eclipse "Help->Install New Software..." process to install these plug-ins.
 
+To make sure Eclipse is using the JDK you want, you can edit your eclipse.ini file to specify the VM it will use.  Add the path to the JDK you want to use to your eclipse.ini file, BEFORE the -vmargs line:
+
+`-vm`
+
+`C:/Program Files/Java/jdk1.6.0_27/bin/javaw.exe`
+
 ## Checking Out the Source from Github
 
 We recommend that you check it out to a folder close to the root of your hard drive and without any spaces in the name of the folder path (i.e., C:\oba) - long paths and spaces in folder names can cause headaches later.  Keep this in mind in step #5 below.
