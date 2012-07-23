@@ -20,6 +20,8 @@ To make sure Eclipse is using the JDK you want, you can edit your eclipse.ini fi
 
 `C:/Program Files/Java/jdk1.6.0_27/bin/javaw.exe`
 
+...or whatever the path to your JDK is.
+
 ## Checking Out the Source from Github
 
 We recommend that you check it out to a folder close to the root of your hard drive and without any spaces in the name of the folder path (i.e., C:\oba) - long paths and spaces in folder names can cause headaches later.  Keep this in mind in step #5 below.
