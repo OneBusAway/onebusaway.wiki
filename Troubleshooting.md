@@ -1,0 +1,18 @@
+This page contains some known issues people have had setting up OneBusAway and solutions.
+
+### Web app projects not deployable to Tomcat in Eclipse
+
+*Symptom* - The onebusaway-api-webapp, onebusaway-transit-data-federation-webapp, and onebusaway-webapp aren't recognized by Eclipse as web projects, and can't be deployed to Tomcat or other servers from within Eclipse.
+
+*Solution* - Install the Eclipse "Maven Integration for WTP" plugin using "Help->Install New Software"from [this download site] (http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/)
+
+### Tomcat times out when starting up with the OneBusAway webapps
+*Symptom* - When starting Tomcat in Eclipse with the OBA webapps, you get an error "Server Tomcat v5.5 Server at localhost was unable to start within X seconds.  If the server requires more time, try increasing the timeout in the server editor.
+
+*Solution* - Increase the startup timeout for Tomcat by double-clicking the Tomcat entry in the Server window, which should open up the Tomcat config window.  Expand the "Timeouts" section, and change the start value to a larger number (e.g., 300 seconds).
+
+### Database lock not released when running OneBusAway webapps
+
+*Symptom* - When starting Tomcat in Eclipse with the OBA webapps, you get an error like "java.sql.SQLException: Database lock acquisition failure: lockFile: org.hsqldb.persist.LockFile@dfeedeec[file =C:\OneBusAway\bundle\org_onebusaway_users.lck, exists=true, locked=false, valid=false, ] method: checkHeartbeat read: 2012-07-25 15:37:58 heartbeat - read: -1031 ms."
+
+*Solution* - This happens when OBA webapps don't cleanly shut down (e.g., if Tomcat timesout on startup with a large bundle.  Stop the Tomcat server, and wait for it to shut down.  Then, go to your bundle directory and delete the *.lck files (org_onebusaway_database.lck, org_onebusaway_users.lck).  Tomcat should start cleanly now.
