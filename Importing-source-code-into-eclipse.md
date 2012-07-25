@@ -75,6 +75,10 @@ When everything works correctly, you should see each OneBusAway Maven module che
 
 Note that on initial checkout, it may take a while to initially build all the projects in your workspace. In the background, the Maven plug-in is downloading all the project dependencies (there are a quite a few). This bulk download only happens once.
 
+## What's next?
+
+Check out the [OneBusAway Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) to configure and run your instance of OneBusAway.
+
 ## Troubleshooting
 
 Have problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
