@@ -3,8 +3,9 @@ OneBusAway is open-source software, which means we'd love to have developers lik
 
 ## Getting Help
 
-If you have trouble working with OneBusAway source-code, there are a couple of ways to get help. You can ask questions in the following place:
+If you have trouble working with OneBusAway source-code, there are a couple of ways to get help. First, check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.  
 
+You can also ask questions in the following place:
 * The [onebusaway-developers](https://groups.google.com/group/onebusaway-developers) mailing list
 * Other mailing lists: see the full lists of mailing lists on the [[Contact Us page|Contact Us]].
 * IRC: #onebusaway on Freenode
