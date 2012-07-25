@@ -28,7 +28,7 @@ The transit data that powers the Puget Sound instance of OneBusAway is also avai
 
 ## Other Places OneBusAway is working
 
-OneBusAway has expanded beyond the Seattle/Puget Sound region.  See the [OneBusAway Deployments] page for more information.
+OneBusAway has expanded beyond the Seattle/Puget Sound region.  See the [[OneBusAway Deployments]] page for more information.
 
 ## Contacting Us
 
