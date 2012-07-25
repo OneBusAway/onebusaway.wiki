@@ -42,6 +42,8 @@ In the Server Locations tab, change to "Use a custom location" and select a more
 
 Note that to update this setting, the server must not have any projects assigned to it yet (as in the next section) and the server must be published (right click on the server entry and click "Publish").
 
+We also recommend that you give Tomcat a large amount of time to startup, since loading the bundle can take a while.  Increase the startup timeout in the Tomcat configuration page by expanding the "Timeouts" section, and change the start value to a larger number (e.g., 300 seconds).
+
 ## Add Project Modules to the Server
 
 We now want to add project modules to the server so the server can host their content.  Right click on your newly created server entry and select "Add and Remove Projects..."
