@@ -83,3 +83,7 @@ I've experienced strange situations where Tomcat would silently fail on startup.
 to the following file in my Tomcat installation
 
     common/classes/log4j.properties
+
+## Troubleshooting
+
+Have problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
