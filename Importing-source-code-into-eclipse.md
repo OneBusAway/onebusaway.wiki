@@ -5,6 +5,7 @@ We recommend that you use the [Eclipse Indigo (3.7) SR2 Java EE Developers versi
 
 ## Setting Up Eclipse
 
+### Plugins
 Before getting started, you'll need to have a few Eclipse plug-ins installed to help with development. Specifically, you'll need:
 
 * A git plugin - a popular choice is [EGit] (http://www.eclipse.org/egit/)
@@ -13,6 +14,8 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 * Maven Integration for WTP - the download site is http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/
 
 You can use the normal Eclipse "Help->Install New Software..." process to install these plug-ins.
+
+### Config
 
 To make sure Eclipse is using the JDK you want, you can edit your eclipse.ini file to specify the VM it will use.  Add the path to the JDK you want to use to your eclipse.ini file, BEFORE the -vmargs line:
 
