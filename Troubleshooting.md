@@ -7,7 +7,7 @@ This page contains some known issues people have had setting up OneBusAway and s
 *Solution* - Install the Eclipse "Maven Integration for WTP" plugin using "Help->Install New Software" from [this download site] (http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/).
 
 ### Tomcat times out when starting up with the OneBusAway webapps
-*Symptom* - When starting Tomcat in Eclipse with the OBA webapps, you get an error "Server Tomcat v5.5 Server at localhost was unable to start within X seconds.  If the server requires more time, try increasing the timeout in the server editor.
+*Symptom* - When starting Tomcat in Eclipse with the OBA webapps, you get an error "Server Tomcat v5.5 Server at localhost was unable to start within X seconds.  If the server requires more time, try increasing the timeout in the server editor."
 
 *Solution* - Increase the startup timeout for Tomcat by double-clicking the Tomcat entry in the Server window, which should open up the Tomcat config window.  Expand the "Timeouts" section, and change the start value to a larger number (e.g., 300 seconds).
 
