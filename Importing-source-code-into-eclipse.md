@@ -29,6 +29,8 @@ We recommend that you show the Eclipse Error Log in your view (Window->Show View
 
 We also recommend that you expand the capacity of the output Console in Eclipse so you can see the full output of the OneBusAway applications (otherwise, it will only show the last X number of lines).  Do this via Window->Preferences->Run/Debug->Console, and uncheck "Limit console output" window" (or increase console buffer size).  Just be sure to clear the console occasionally with the button in the Console view to avoid chewing up extra memory.
 
+Finally, we recommend that you [configure Eclipse to show line numbers](http://www.mkyong.com/eclipse/how-to-display-line-numbers-in-eclipse/), so its easier to track down trouble-some errors.
+
 ## Checking Out the Source from Github
 
 We recommend that you check it out to a folder close to the root of your hard drive and without any spaces in the name of the folder path (i.e., C:\oba) - long paths and spaces in folder names can cause headaches later.  Keep this in mind in step #5 below.
