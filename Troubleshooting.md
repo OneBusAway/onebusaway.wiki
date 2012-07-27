@@ -21,4 +21,4 @@ This page contains some known issues people have had setting up OneBusAway and s
 
 *Symptom* - When starting up Tomcat, you get memory-related exceptions such as "Caused by: java.lang.OutOfMemoryError: PermGen space".
 
-*Solution* - Tweak your Tomcat VM arguments by double-clicking on the Tomcat entry in the Server window.  This should open up the Tomcat config window.  Click on the "Open launch configuration" link under the General Info tab, then click on the "Arguments" tab.  In the VM arguments window, add the following after the existing arguments:`-Xmx2000m -XX:MaxPermSize=128`.  
+*Solution* - Tweak your Tomcat VM arguments by double-clicking on the Tomcat entry in the Server window.  This should open up the Tomcat config window.  Click on the "Open launch configuration" link under the General Info tab, then click on the "Arguments" tab.  In the VM arguments window, add the following after the existing arguments:`-Xmx2000m -XX:MaxPermSize=128`.  You can up the memory sizes if you get the same error again.
