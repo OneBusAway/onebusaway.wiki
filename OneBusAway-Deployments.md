@@ -28,3 +28,7 @@ The new modules are collectively described, for now, as "OneBusAway-NYC".  They 
 OneBusAway presents an ideal platform to allow RTPI to be rolled out to the small local centres of New Zealand. Due to the small population base outside the three main centres (Auckland, Wellington and Christchurch) traditional RTPI systems have proved to be completely unaffordable - hence a solution based on OneBusAway.
 
 Using the OneBusAway-NYC branch we have a demonstration system including the web application, api and sms components. Live tracking is done via the HTTP interface within the vehicle-tracking webapp via Android handsets and a custom hardware solution. Current efforts are concentrating on running a trial live installation for one of the 14 regional councils.
+
+# (In Development - Tampa)
+
+The Center for Urban Transportation at the University of South Florida is working on a [research project](http://www.nctr.usf.edu/2012/03/moving-america-on-transit-innovation-in-real-time-transit-information/), funded by the National Center for Transit Research, based on the OneBusAway project.
