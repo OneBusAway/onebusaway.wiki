@@ -43,7 +43,7 @@ We recommend that you check it out to a folder close to the root of your hard dr
 
 4. Keep the *master* branch ticked and untick the other checkboxes. Click *Next >*
 
-5. Make any changes you wish in the Local Destination dialogue, and click *Finish*
+5. Make any changes you wish in the Local Destination dialogue (remember - short paths close to root and without spaces are recommended), and click *Finish*
 
 6. Wait for the repository to be cloned—this may take a couple of minutes
 
