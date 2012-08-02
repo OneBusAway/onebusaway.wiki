@@ -1,7 +1,7 @@
 # Instructions for importing the OneBusAway source code into Eclipse
 
 ## Downloading Eclipse
-We recommend that you use the [Eclipse Indigo (3.7) SR2 Java EE Developers version] (http://www.eclipse.org/downloads/packages/release/indigo/sr2).  Make sure you grab the 32-bit or 64-bit version, depending on your machine.  We also suggest using JDK 6 (i.e., version 1.6) for Eclipse, since JDK 7 seems to have issues.
+We recommend that you use the [Eclipse Indigo (3.7) SR2 Java EE Developers version] (http://www.eclipse.org/downloads/packages/release/indigo/sr2).  Make sure you grab the 32-bit or 64-bit version, depending on your machine.  We also suggest using JDK 6 (i.e., version 1.6) for Eclipse, since JDK 7 seems to have issues with annotations that OBA uses.
 
 ## Setting Up Eclipse
 
