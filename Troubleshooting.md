@@ -161,6 +161,17 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 *Solution* - This can be caused by running OBA with a version of Java under Java 5 (i.e., 1.5) OR by running OBA with Java 7 (i.e., 1.7)!  As of mid-2012, it is recommended that you run OBA in Java JDK 6 (i.e., 1.6), since Java 7 seems to have problems with the annotations used in OBA classes.  Check what version of Java you're running at the command line with `java -version`.  
 * In Windows, you can change what version of Java you're using by default by setting your JAVA_HOME environment variable.  If you're having problems with Java still using a different version by default after changing your JAVA_HOME variable, make sure your JAVA_HOME variable is set with a path without spaces, or use the abbreviation of the path (e.g., `C:\Progra~1\Java\jdk1.6.0_27`).  Also make sure you're pointing to the root Java directory, not the "bin" directory.  If you're still having problems, make sure that `%JAVA_HOME%\bin` is the FIRST entry in your "Path" environmental variable.
 
+### On Webapp startup, errors with 'ehCacheMBeanRegistration' or CacheManager
+
+*Symptom* - When starting up the web apps, you get the errors:
+~~~
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'ehCacheMBeanRegistration' defined in class path resource [org/onebusaway/container/application-context.xml]: Invocation of init method failed; nested exception is net.sf.ehcache.CacheException: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=CacheManager,name=org.onebusaway.cacheManager
+...
+Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=CacheManager,name=org.onebusaway.cacheManager
+~~~
+
+*Solution* - TBD
+
 ### Searching for an intersection in the web app returns the same set of results for any address
 
 *Symptom* - Searching for an intersection in the web app returns the same set of results for any address
@@ -188,4 +199,3 @@ insert into oba_nyc_raw_location(bearing, destinationsigncode, deviceid, gga, la
 ### Im running OBA in a virtualized environment, and seeing OBAs memory consumption keep going up. What can I do?
 
 On certain virtualized environments, the JDK can have trouble detecting how much memory to allocate to each webapp. The solution is to set a maximum memory limit by setting the JAVA_OPTS environment variable to: `-Xmx256M -server`. See [this page](http://forum.proxmox.com/threads/1495-Proxmox-OpenVZ-memory-Java-VMs-and-Zimbra) for more information on the specific interaction with OpenVZ and the JDK.
-
