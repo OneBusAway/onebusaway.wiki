@@ -24,7 +24,7 @@ If your transit agency does have real-time tracking equipment, the trick is ofte
 
 If you can provide the required schedule and real-time data inputs necessary to run OneBusAway, then you can run OneBusAway on your own for free.  Note that while we are working to make OneBusAway easier to use and deploy every day, running OneBusAway on your own will still require a bit of technical savvy, including some basic system administration skills.  To get started, check out:
 
-  * [The OneBusAway Quick-Start Module](https://github.com/OneBusAway/onebusaway-quickstart/wiki)
+  * [The OneBusAway Quick-Start Module](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start)
   * [The OneBusAway Application Suite Documentation](https://github.com/OneBusAway/onebusaway-application-modules/wiki)
 
 ## Commercial Support
