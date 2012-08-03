@@ -25,7 +25,7 @@ https://raw.github.com/OneBusAway/onebusaway/master/eclipse/code-style/org.onebu
 ## XML style/formatting
 
 Unfortunately, you have to manually configure XML formatting under
-XML->XML Files->Editor:
+Windows->Preferences->XML->XML Files->Editor:
 
 * Line width: 120
 * Indent using spaces
