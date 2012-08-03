@@ -2,7 +2,9 @@ OneBusAway is a collection of open-source tools and libraries designed with one 
 
 **Making public transit easier to use.**
 
-Rider information can be anything from maps and schedules to real-time arrivals and service alerts.  Our tools are sometimes designed to be used directly by riders, but some are also be used by transit agencies and developers to build tools of their own for sharing real-time public transit information.  Below, we describe the various pieces that make up OneBusAway.
+Rider information can be anything from maps and schedules to real-time arrivals and service alerts.  Check out the [YouTube video](http://www.youtube.com/watch?v=CBctcyE7Am4&feature=player_embedded) to see an example of the services OneBusAway offers.
+
+Our tools are sometimes designed to be used directly by riders, but some are also be used by transit agencies and developers to build tools of their own for sharing real-time public transit information.  Below, we describe the various pieces that make up OneBusAway.
 
 ## The OneBusAway Application Suite
 
