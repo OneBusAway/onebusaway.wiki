@@ -4,7 +4,7 @@ OneBusAway is a collection of open-source tools and libraries designed with one 
 
 Rider information can be anything from maps and schedules to real-time arrivals and service alerts.  Our tools are sometimes designed to be used directly by riders, but some are also be used by transit agencies and developers to build tools of their own for sharing real-time public transit information.  Below, we describe the various pieces that make up OneBusAway.
 
-## The Main OneBusAway Application Suite
+## The OneBusAway Application Suite
 
 The OneBusAway application suite's primary function is to share real-time public transit information with riders across a variety of interfaces:
 
@@ -22,9 +22,11 @@ The OneBusAway application suite's primary function is to share real-time public
 
 These interfaces are powered by a transit-data back-end module that combines raw transit data (GTFS, GTFS-realtime, etc) into an optimized data-bundle appropriate for application development.
 
-* Check out the [**onebusaway-application-modules**](https://github.com/OneBusAway/onebusaway-application-modules/wiki) project for more info.
-* If you are looking to quickly deploy a simple OneBusAway instance to see how it might work for you, check out our [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start).
-
+### Getting Started
+There are two ways to get started with your own OBA instance:
+* [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start) - If you are looking to quickly deploy a simple OneBusAway instance to see how it might work for you, check out our [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start).
+* [Developers Guide] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) - 
+If you're comfortable getting your hands dirty with code, check out our [Developers Guide] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) to get OBA up and running based on the source code and Eclipse.
 
 ## GTFS Libraries
 
