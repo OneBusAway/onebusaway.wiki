@@ -165,11 +165,8 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 
 *Symptom* - Searching for an intersection in the web app returns the same set of results for any address
 
-*Solution* - First, check that your geocoder implementation is set appropriately. In `data-sources.xml`, ensure the `externalGeocoderImpl` line looks like this:
-~~~
-<bean id="externalGeocoderImpl" class="org.onebusaway.geocoder.impl.GoogleGeocoderImpl" />
-~~~
-Secondly, flush the geocoder cache. To do that, connect to the OBA database and run:
-~~~
-delete * from oba_geocoder_results;
-~~~
+*Solution* - First, check that your geocoder implementation is set appropriately. In `data-sources.xml`, ensure the `externalGeocoderImpl` line looks like this: `<bean id="externalGeocoderImpl" class="org.onebusaway.geocoder.impl.GoogleGeocoderImpl" />`. Secondly, flush the geocoder cache. To do that, connect to the OBA database and run: `delete * from oba_geocoder_results;`
+
+### Im running OBA in a virtualized environment, and seeing OBAs memory consumption keep going up. What can I do?
+
+On certain virtualized environments, the JDK can have trouble detecting how much memory to allocate to each webapp. The solution is to set a maximum memory limit by setting the JAVA_OPTS environment variable to: `-Xmx256M -server`. See [this page](http://forum.proxmox.com/threads/1495-Proxmox-OpenVZ-memory-Java-VMs-and-Zimbra) for more information on the specific interaction with OpenVZ and the JDK.
