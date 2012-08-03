@@ -30,9 +30,9 @@ The library is broken up into a few key modules:
 * onebusaway-wiki-integration-file - A file-based wiki integration plugin
 * onebusaway-wiki-integration-simple - A dummy wiki integration plugin for testing
 * onebusaway-wiki-integration-xwiki - Parent module for the XWiki-based modules
-** onebusaway-wiki-integration-xwiki-impl - An XWiki-based wiki integration plugin
-** onebusaway-wiki-integration-xwiki-struts-macros - XWiki macros for simulating Struts tags with XWiki markup
-** onebusaway-wiki-integration-urlnotification-plugin - XWiki plugin that can make a request to a configurable URL every time a wiki page is edited
+    - onebusaway-wiki-integration-xwiki-impl - An XWiki-based wiki integration plugin
+    - onebusaway-wiki-integration-xwiki-struts-macros - XWiki macros for simulating Struts tags with XWiki markup
+    - onebusaway-wiki-integration-urlnotification-plugin - XWiki plugin that can make a request to a configurable URL every time a wiki page is edited
 
 ### Documentation
 
