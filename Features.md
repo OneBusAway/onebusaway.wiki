@@ -24,9 +24,9 @@ These interfaces are powered by a transit-data back-end module that combines raw
 
 ### Getting Started
 There are two ways to get started with your own OBA instance:
-* [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start) - If you are looking to quickly deploy a simple OneBusAway instance to see how it might work for you, check out our [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start).
+* [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start) - If you are looking to quickly deploy a simple OneBusAway instance to see how it might work for you without messing with code.
 * [Developers Guide] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) - 
-If you're comfortable getting your hands dirty with code, check out our [Developers Guide] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) to get OBA up and running based on the source code and Eclipse.
+If you're comfortable getting your hands dirty with code and want to get OBA up and running based on the source code and Eclipse.
 
 ## GTFS Libraries
 
