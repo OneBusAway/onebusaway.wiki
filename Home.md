@@ -10,9 +10,10 @@ Are you looking for help with deploying OneBusAway or a custom solution for your
 
 ## For Developers wanting to work with transit data
 
-OneBusAway provides a number of libraries and utilities to work with transit data, including support for many standard formats such as [GTFS](https://developers.google.com/transit/gtfs), [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime), and [SIRI](http://siri.org.uk).
+OneBusAway provides a complete open-source implementation of a web application, REST API, and many mobile apps.  Check out the [OneBusAway Features page](https://github.com/OneBusAway/onebusaway/wiki/Features) for more details on what OneBusAway has to offer.
 
-Check out the [[Features page|Features]] for more details.
+OneBusAway also provides a number of libraries and utilities to work with transit data, including support for many standard formats such as [GTFS](https://developers.google.com/transit/gtfs), [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime), and [SIRI](http://siri.org.uk).
+
 
 ## For Developers wanting to improve OneBusAway
 
@@ -33,4 +34,3 @@ OneBusAway has expanded beyond the Seattle/Puget Sound region.  See the [[OneBus
 ## Contacting Us
 
 There are a number of ways to get in touch and ask questions.  [[Check out our Contacts page|Contact Us]] for more info.
-
