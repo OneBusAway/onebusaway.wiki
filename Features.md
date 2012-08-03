@@ -8,17 +8,17 @@ Rider information can be anything from maps and schedules to real-time arrivals 
 
 The OneBusAway application suite's primary function is to share real-time public transit information with riders across a variety of interfaces:
 
-  * OneBusAway Web - A variety of web interfaces to transit data
+  * [OneBusAway Web](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web) - A variety of web interfaces to transit data
     * A standard web interface to transit data, including maps and stop pages with real-time info
     * A mobile-optimized version of the web interface for mobile browsers
     * A text-only version of the web interface for more-basic mobile browsers
-  * OneBusAway REST API - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API powers:
-    * The [iPhone application](https://github.com/OneBusAway/onebusaway-iphone/wiki)
-    * The [OneBusAway Android application](https://code.google.com/p/seattle-bus-bot/)
-    * The [OneBusAway Windows Phone 7 application](https://onebusawaywp7.codeplex.com/)
-  * OneBusAway Phone - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
-  * OneBusAway SMS - An SMS service for accessing real-time transit information
-  * OneBusAway Sign Mode - A interface mode optimized for large public displays
+  * [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API powers the:
+    * [OneBusAway iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone/wiki)
+    * [OneBusAway Android mobile app](https://code.google.com/p/seattle-bus-bot/)
+    * [OneBusAway Windows Phone 7 mobile app](https://onebusawaywp7.codeplex.com/)
+  * [OneBusAway Phone](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
+  * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
+  * [OneBusAway Sign Mode](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) - A interface mode optimized for large public displays
 
 These interfaces are powered by a transit-data back-end module that combines raw transit data (GTFS, GTFS-realtime, etc) into an optimized data-bundle appropriate for application development.
 
