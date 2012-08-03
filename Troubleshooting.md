@@ -4,11 +4,11 @@ If youve installed and configured OneBusAway, but arent sure if everything is ru
 
 For all the following examples, we assume you've deployed OneBusAway at `http://localhost:8080/`. This is the default for the OneBusAway [Quick-Start application](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start). If you've deployed OneBusAway at a different location, update the paths appropriately.
 
-## Checking the Logs for Exceptions
+### Checking the Logs for Exceptions
 
 When you start up any of the webapps, they produce a lot of logging messages. Most of the messages are just info diagnostics that you can safely ignore. Unfortunately, sometimes an exception that will prevent the application from running properly can be buried in these logs as well. It can be a good idea to go back and scan the logs to see if there were any exceptions thrown that might indicate a larger problem.
 
-## Checking the Webapp
+### Checking the Webapp
 
 First, browse to the root of the webapp:
 
@@ -38,7 +38,7 @@ http://localhost:8080/where/standard/stop.action?id=AGENCYID_STOPID
 ~~~
 where AGENCYID and STOPID are the agency id and stop id configured for the stop in your GTFS.
 
-## Checking the API Webapp
+### Checking the API Webapp
 
 First, request the set of agencies currently loaded in your system (method documentation):
 ~~~
