@@ -23,7 +23,7 @@ The OneBusAway application suite's primary function is to share real-time public
 These interfaces are powered by a transit-data back-end module that combines raw transit data (GTFS, GTFS-realtime, etc) into an optimized data-bundle appropriate for application development.
 
 * Check out the [**onebusaway-application-modules**](https://github.com/OneBusAway/onebusaway-application-modules/wiki) project for more info.
-* If you are looking to quickly deploy a simple OneBusAway instance to see how it might work for you, check out our [Quickstart Guide](https://github.com/OneBusAway/onebusaway-quickstart/wiki).
+* If you are looking to quickly deploy a simple OneBusAway instance to see how it might work for you, check out our [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start).
 
 
 ## GTFS Libraries
