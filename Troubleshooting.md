@@ -2,7 +2,9 @@
 
 If youve installed and configured OneBusAway, but arent sure if everything is running correctly, here are some things you can check.
 
-For all the following examples, we assume you've deployed OneBusAway at `http://localhost:8080/`. This is the default for the OneBusAway [Quick-Start application](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start). If you've deployed OneBusAway at a different location, update the paths appropriately.
+For all the following examples, we assume you've deployed OneBusAway at `http://localhost:8080/`. This is the default for the OneBusAway [Quick-Start application](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start). 
+
+If you've deployed OneBusAway at a different location, update the paths appropriately.  For example, if you're using the [Developer Installation Guide with Eclipse](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), you'll need to add the context path for each web app (e.g., http://localhost:8080/*onebusaway-api-webapp*/where/standard/agencies.action)
 
 ### Checking the Logs for Exceptions
 
