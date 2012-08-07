@@ -178,7 +178,9 @@ org.springframework.beans.factory.BeanCreationException: Error creating bean wit
 Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=CacheManager,name=org.onebusaway.cacheManager
 ~~~
 
-*Solution* - TBD
+*Solution* - This issue can be caused by trying to load multiple bundles in the same JVM without the proper configuration in the data-sources.xml file, or a corrupted cache.  It is suggested that you:
+* Make sure you have the `cacheManager.cacheManagerName` bean in your data-sources.xml file for all the webapps with a *unique* key value for each webapp.  See the [Developer Installation Guide page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for example data-sources.xml files that contain this bean.
+* Delete the current contents of your bundle directory, and start with a freshly built bundle
 
 ### Searching for an intersection in the web app returns the same set of results for any address
 
