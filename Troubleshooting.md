@@ -131,6 +131,12 @@ If you dont see any elements, it could indicate a problem with your transit data
 
 Below are known issues people have had setting up OneBusAway and solutions that have worked.
 
+### InvalidStopToShapeMappingException when trying to build transit bundle
+
+*Symptom* - You get a "java.lang.IllegalStateException: Multiple instances of InvalidStopToShapeMappingException thrown: count=7." error when trying to build a transit bundle.
+
+*Solution* - This is likely due to problems with your GTFS data.  Check out the ["Stop to Shape Matching" page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Stop-to-Shape-Matching) for more info on how to resolve this issue.
+
 ### Web app projects not deployable to Tomcat in Eclipse
 
 *Symptom* - The onebusaway-api-webapp, onebusaway-transit-data-federation-webapp, and onebusaway-webapp aren't recognized by Eclipse as web projects, and can't be deployed to Tomcat or other servers from within Eclipse.
