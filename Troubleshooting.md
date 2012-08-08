@@ -152,7 +152,7 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 
 *Symptom* - When starting Tomcat in Eclipse with the OBA webapps, you get an error like "java.sql.SQLException: Database lock acquisition failure: lockFile: org.hsqldb.persist.LockFile@dfeedeec[file =C:\OneBusAway\bundle\org_onebusaway_users.lck, exists=true, locked=false, valid=false, ] method: checkHeartbeat read: 2012-07-25 15:37:58 heartbeat - read: -1031 ms."
 
-*Solution* - This happens when OBA webapps or bundle builder don't cleanly shut down (e.g., if Tomcat times out on startup with a large bundle) and it leaves the database locked.  Stop the Tomcat server and/or the bundle builder, and wait for it to shut down.  Then, go to your bundle directory and delete the *.lck files (org_onebusaway_database.lck, org_onebusaway_users.lck).  Tomcat should start cleanly now.
+*Solution* - This happens when OBA webapps or bundle builder don't cleanly shut down (e.g., if Tomcat times out on startup with a large bundle) and it leaves the database locked.  Stop the Tomcat server and/or the bundle builder, and wait for it to shut down.  Then, go to your bundle directory and delete the *.lck files (org_onebusaway_database.lck, org_onebusaway_users.lck).  Tomcat should start cleanly now.  If not, it may be due to you have multiple web apps pointing to the same bundle directory when using the HSQLDB embedded database.  When using HSQLDB, each webapp should have a unique bundle directory.  Please see the ["Choosing a Database" section on the Developer Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for more details.
 
 ### Exceptions related to memory when trying to start up Tomcat with the webapps
 
