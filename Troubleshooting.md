@@ -107,7 +107,7 @@ If you dont see any elements, it could indicate a problem with your transit data
 
 For stops, use the following URL, again updating AGENCYID appropriately:
 ~~~
-http://localhost:8080/api/where/stop-ids-for-agency/AGENCYID.xml?key=TEST           (for Eclipse, use http://localhost:8080/onebusaway-api-webapp/api/where/routes-for-agency/AGENCYID.xml?key=TEST)
+http://localhost:8080/api/where/stop-ids-for-agency/AGENCYID.xml?key=TEST           (for Eclipse, use http://localhost:8080/onebusaway-api-webapp/api/where/stop-ids-for-agency/AGENCYID.xml?key=TEST)
 ~~~
 Here, you should see a list of stop ids for all the stops in your system.
 ~~~
