@@ -28,7 +28,7 @@ Assuming that you have properly built and loaded your transit data bundle, you s
 
 Next, check the main map view:
 ~~~
-http://localhost:8080/where/standard/              (for Eclipse, use http://localhost:8080/onebusaway-webapp/where/standard/
+http://localhost:8080/where/standard/              (for Eclipse, use http://localhost:8080/onebusaway-webapp/where/standard/)
 ~~~
 This should bring up a browseable map. If you get an error about your Google Maps API key, you need to specify your own API key. Check out the `defaultWebappConfigurationSource.googleMapsApiKey` parameter in the parameter config documentation.
 
