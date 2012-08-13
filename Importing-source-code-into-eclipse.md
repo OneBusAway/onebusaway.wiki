@@ -6,12 +6,15 @@ We recommend that you use the [Eclipse Indigo (3.7) SR2 Java EE Developers versi
 ## Setting Up Eclipse
 
 ### Plugins
-Before getting started, you'll need to have a few Eclipse plug-ins installed to help with development. Specifically, you'll need:
+Before getting started, you'll need to have a few Eclipse plug-ins installed to help with development. 
+
+Specifically, you'll need:
 
 * A git plugin - a popular choice is [EGit] (http://www.eclipse.org/egit/)
 * The Eclipse Maven plugin - [m2e] (http://www.eclipse.org/m2e/)
 * WST plug-ins—Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/).  These plugins are included in the Java EE Developers version of Eclipse.
 * Maven Integration for WTP - the download site is http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/
+* To deploy the OBA webapp and see the main map-based webpage, you'll also need the [Google Web Toolkit plugins and SDK](https://developers.google.com/eclipse/docs/getting_started).  When installing in Eclipse, make sure you install the "Google Plugin for Eclipse", the "GWT Designer for GPE", and the "SDKs->Google Web Toolkit".
 
 You can use the normal Eclipse "Help->Install New Software..." process to install these plug-ins.
 
