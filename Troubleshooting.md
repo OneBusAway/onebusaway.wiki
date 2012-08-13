@@ -143,6 +143,12 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 
 *Solution* - Install the Eclipse "Maven Integration for WTP" plugin using "Help->Install New Software" from [this download site] (http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/).
 
+### Blank page (/onebusaway-webapp/where/standard/) on the main OneBusAway map interface
+
+*Symptom* - When browsing to the main OBA map page (http://localhost:8080/onebusaway-webapp/where/standard/), you see a blank page with only the header.  When viewing the output of Firebug in Firefox, it may have an error like "NetworkError: 404 Not Found - http://localhost:8080/onebusaway-webapp/where/standard/05786C619C689A398ECA56880E40A801.cache.html".
+
+*Solution* - You need to generate the JavaScript for the main onebusaway-webapp using the Google Web Toolkit (GWT).  If you're setting up a first OBA instance in Eclipse, make sure you've followed the steps in the [OBA Developer Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) to generate the GWT output.  If you're editing the GWT content in OBA, check out the [OBA Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide) to see additional pointers when using GWT with OBA.
+
 ### Tomcat times out when starting up with the OneBusAway webapps
 *Symptom* - When starting Tomcat in Eclipse with the OBA webapps, you get an error "Server Tomcat v5.5 Server at localhost was unable to start within X seconds.  If the server requires more time, try increasing the timeout in the server editor."
 
