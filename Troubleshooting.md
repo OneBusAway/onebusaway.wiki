@@ -175,7 +175,7 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 *Solution* - This can be caused by running OBA with a version of Java under Java 5 (i.e., 1.5) OR by running OBA with Java 7 (i.e., 1.7)!  As of mid-2012, it is recommended that you run OBA in Java JDK 6 (i.e., 1.6), since Java 7 seems to have problems with the annotations used in OBA classes.  Check what version of Java you're running at the command line with `java -version`.  
 * In Windows, you can change what version of Java you're using by default by setting your JAVA_HOME environment variable.  If you're having problems with Java still using a different version by default after changing your JAVA_HOME variable, make sure your JAVA_HOME variable is set with a path without spaces, or use the abbreviation of the path (e.g., `C:\Progra~1\Java\jdk1.6.0_27`).  Also make sure you're pointing to the root Java directory, not the "bin" directory.  If you're still having problems, make sure that `%JAVA_HOME%\bin` is the FIRST entry in your "Path" environmental variable.
 
-### On any Webapp startup, errors with 'ehCacheMBeanRegistration' or CacheManager
+### On webapp startup, errors with 'ehCacheMBeanRegistration' or CacheManager
 
 *Symptom* - When starting up the web apps, you get the errors:
 ~~~
