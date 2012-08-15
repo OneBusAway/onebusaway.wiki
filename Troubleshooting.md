@@ -175,7 +175,7 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 *Solution* - This can be caused by running OBA with a version of Java under Java 5 (i.e., 1.5) OR by running OBA with Java 7 (i.e., 1.7)!  As of mid-2012, it is recommended that you run OBA in Java JDK 6 (i.e., 1.6), since Java 7 seems to have problems with the annotations used in OBA classes.  Check what version of Java you're running at the command line with `java -version`.  
 * In Windows, you can change what version of Java you're using by default by setting your JAVA_HOME environment variable.  If you're having problems with Java still using a different version by default after changing your JAVA_HOME variable, make sure your JAVA_HOME variable is set with a path without spaces, or use the abbreviation of the path (e.g., `C:\Progra~1\Java\jdk1.6.0_27`).  Also make sure you're pointing to the root Java directory, not the "bin" directory.  If you're still having problems, make sure that `%JAVA_HOME%\bin` is the FIRST entry in your "Path" environmental variable.
 
-### On Webapp startup, errors with 'ehCacheMBeanRegistration' or CacheManager
+### On any Webapp startup, errors with 'ehCacheMBeanRegistration' or CacheManager
 
 *Symptom* - When starting up the web apps, you get the errors:
 ~~~
@@ -188,7 +188,7 @@ Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=
 * Make sure you have the `cacheManager.cacheManagerName` bean in your data-sources.xml file for all the webapps with a *unique* key value for each webapp.  See the [Developer Installation Guide page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for example data-sources.xml files that contain this bean.
 * Delete the current contents of your bundle directory, and start with a freshly built bundle
 
-### In Webapp, error that Google has disabled your Maps API key for your application
+### In OBA main website webapp, error that Google has disabled your Maps API key for your application
 
 *Symptom* - When browsing to the map pages in the onebusaway-webapp, the map tiles disappear and you get the popup "Error: Google has disabled use of the Maps API for this application. The provided key is not a valid Google API Key, or it is not authorized for the Google Maps Javascript API v2 on this site. If you are the owner of this application, you can learn about obtaining a valid key here: http://code.google.com/apis/maps/documentation/javascript/v2/introduction.html#Obtaining_key"
 
