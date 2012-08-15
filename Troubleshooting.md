@@ -188,7 +188,7 @@ Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=
 * Make sure you have the `cacheManager.cacheManagerName` bean in your data-sources.xml file for all the webapps with a *unique* key value for each webapp.  See the [Developer Installation Guide page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for example data-sources.xml files that contain this bean.
 * Delete the current contents of your bundle directory, and start with a freshly built bundle
 
-### Error that the Google has disabled your Maps API key for your application
+### In Webapp, error that Google has disabled your Maps API key for your application
 
 *Symptom* - When browsing to the map pages in the onebusaway-webapp, the map tiles disappear and you get the popup "Error: Google has disabled use of the Maps API for this application. The provided key is not a valid Google API Key, or it is not authorized for the Google Maps Javascript API v2 on this site. If you are the owner of this application, you can learn about obtaining a valid key here: http://code.google.com/apis/maps/documentation/javascript/v2/introduction.html#Obtaining_key"
 
