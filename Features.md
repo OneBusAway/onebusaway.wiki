@@ -17,7 +17,7 @@ The OneBusAway application suite's primary function is to share real-time public
     * A text-only version of the web interface for more-basic mobile browsers
   * [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API powers the:
     * [OneBusAway iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone/wiki)
-    * [OneBusAway Android mobile app](https://code.google.com/p/seattle-bus-bot/)
+    * [OneBusAway Android mobile app](https://github.com/paulcwatts/onebusaway-android)
     * [OneBusAway Windows Phone 7 mobile app](https://onebusawaywp7.codeplex.com/)
   * [OneBusAway Phone](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
   * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
