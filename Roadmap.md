@@ -2,7 +2,13 @@ This page discusses the Roadmap for the near- and mid-term development and suppo
 
 # Introduction/Context
 
-Something about original OBA, MTA/NYC project, etc...
+To understand where we're going, it's important to understand how we got to where we are today.  Very briefly:
+* OneBusAway started as an experimental university research project in the Seattle area for aggregating low-level real-time data from the numerous Seattle-area transit agencies (with existing AVL systems) and making it available to riders and developers through a number of internet and mobile channels.  It was a smashing success.
+* The public transport provider of New York City, with no AVL system to speak of, began a project (later known as MTA Bus Time) to deliver real-time customer information to the riders of its 6,000-vehicle bus network.  A key strategy in this project was the use of open technologies -- open standards interfaces whenever possible, and open source software when appropriate.  OneBusAway was a natural fit for the back end of this project, but required many enhancements to support NYC's requirements.
+* Some of the enhancements for the NYC project were complementary to the original project in Seattle, either in the form of new modules or fixes to the core.  Others, such as new user interfaces and standards-based web services, represent substantive changes to the project.
+
+
+
 
 ## Disclaimer
 To be very clear: this Roadmap represents a shared understanding amongst the OBA community and its stakeholders about where we all believe the project should go (from a software perspective).  It does not imply any commitment whatsoever from any party as to where the resources to go in that direction will come from, nor the timeframe under which we expect to get there.
@@ -38,7 +44,7 @@ In general: focus on open standards-based API's and highly intuitive, usable, an
 * Improve, extend, and/or otherwise adapt the SIRI API's from onebusaway-nyc to meet the general needs of other OBA deployments.
 * Improve, extend, and/or otherwise adapt the UI's from onebusaway-nyc to meet the general needs of other OBA deployments.
 
-The final 2 items likely require making certain behaviors (eg inclusion of schedule deviation, inclusion of real-time predictions, so-called "wrap-around" behavior) configurable/pluggable/etc.
+Some likely examples of the types of changes referred to in the final 2 above items are the inclusion of real-time arrival predictions (NYC's UI's are just showing distance of the bus to the stop) and the display of scheduled arrival times when real-time data is lacking.  To include such features and meet the needs of a broad range of deployments likely requires making these behaviors and others (eg inclusion of schedule deviation, so-called "wrap-around" behavior) configurable/pluggable/etc.
 
 
 ## Native Mobile Applications and other API Clients
