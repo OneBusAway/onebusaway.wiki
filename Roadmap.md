@@ -7,6 +7,7 @@ To understand where we're going, it's important to understand how we got to wher
 * The public transport provider of New York City, with no AVL system to speak of, began a project (later known as MTA Bus Time) to deliver real-time customer information to the riders of its 6,000-vehicle bus network.  A key strategy in this project was the use of open technologies -- open standards interfaces whenever possible, and open source software when appropriate.  OneBusAway was a natural fit for the back end of this project, but required many enhancements to support NYC's requirements.
 * Some of the enhancements for the NYC project were complementary to the original project in Seattle, either in the form of new modules or fixes to the core.  Others, such as new user interfaces and standards-based web services, represent substantive changes to the project.
 
+Given the rapid pace of change that the project has undergone recently, a Roadmap such as is described here is needed to ensure coordinated and effective evolution of the project.
 
 
 
