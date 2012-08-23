@@ -4,7 +4,7 @@ If you're non-profit organization or individual and interested in trying out you
 
 ## XWiki configuration
 
-As a quick example, if you have an [XWiki installation](http://www.xwiki.org/xwiki/bin/view/Main/WebHome) available at the url `http://wiki.mydomain.org`, you can configure your onebusaway-webapp to use the wiki by adding the following elements to your `data-sources.xml` config file:
+If you have an [XWiki installation](http://www.xwiki.org/xwiki/bin/view/Main/WebHome) available at the url `http://wiki.mydomain.org`, you can configure your onebusaway-webapp to use the wiki by adding the following elements to your `data-sources.xml` config file:
 ~~~
 <bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
     <property name="xwikiUrl" value="http://wiki.mydomain.org" />
