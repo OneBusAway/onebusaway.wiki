@@ -21,7 +21,7 @@ The Roadmap proposal is thus as follows:
 ## OneBusAway vs OneBusAway-NYC
 
 * In general, produce more documentation about what has been done as part of the onebusaway-nyc project.
-* Move these new modules into one or more repositories under the main onebusaway github account.
+* Move these new modules into one or more repositories under the main OneBusAway github account.
 * Use the main onebusaway github account as the single location for publicly accessible and community-driven documentation, issue/bug tracking, etc.
 
 
@@ -29,7 +29,7 @@ The Roadmap proposal is thus as follows:
 
 In general: focus on open standards-based API's and highly intuitive, usable, and beautiful user experiences.
 
-* Deprecate the existing onebusaway web-based UI's (including SMS, IVR which integrate via HTTP).
+* Deprecate the existing OneBusAway web-based UI's (including SMS and IVR which integrate via HTTP).
 * Deprecate the use of the RESTful OBA API for any real-time information (but not for 'discovery' functions based on static GTFS data).
 * Adopt SIRI as the standard for real-time information, incorporating the recent changes to SIRI to allow for RESTful requeses and non-XML (eg JSON) encodings.
 * Improve, extend, and/or otherwise adapt the SIRI API's from onebusaway-nyc to meet the general needs of other OBA deployments.
@@ -49,7 +49,7 @@ The final 2 items likely require making certain behaviors (eg inclusion of sched
  * distributed architecture for failover/high availability
  * hot-swap of bundles for live automated/scheduled changes of bundle files
  * bundle building and deployment UI's
-* Publish the currently non-public scripts, programs, configurations, and documentation used in nyc to deploy OBA in a highly available manner using Amazon's AWS cloud-based infrastructure services.  This depends on suitable refactoring of those artifacts so as not to compromise the security or stability of the nyc deployment.
+* Publish the currently non-public scripts, programs, configurations, and documentation used in NYC to deploy OBA in a highly available manner using Amazon's AWS cloud-based infrastructure services.  This depends on suitable refactoring of those artifacts so as not to compromise the security or stability of the NYC deployment.
 
 
 ## Teardown/Cleanup
