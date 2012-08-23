@@ -1,5 +1,9 @@
 To make it easier to customize the content and look-and-feel of your onebusaway-webapp installation, we provide a content configuration option that we call wiki integration. The idea is that you can point your onebusaway-webapp installation at a wiki or some other content management system, allowing you to control the various content pages that are included in the webapp.
 
+If you're non-profit organization or individual and interested in trying out your own custom wiki with OneBusAway, we suggest that you try signing up for a free [XWiki Community Farm site](http://www.myxwiki.org/xwiki/bin/view/Main/WebHome).  You can then import the [existing OBA XWiki content](https://docs.google.com/open?id=0B8oU647elPShczdQWXJpT3F2cEk) via Admin->Content->Import to start with an exact duplicate of the Puget Sound OBA wiki.
+
+## XWiki configuration
+
 As a quick example, if you have an [XWiki installation](http://www.xwiki.org/xwiki/bin/view/Main/WebHome) available at the url `http://wiki.mydomain.org`, you can configure your onebusaway-webapp to use the wiki by adding the following elements to your `data-sources.xml` config file:
 ~~~
 <bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
