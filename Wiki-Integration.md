@@ -26,7 +26,7 @@ onebusaway-wiki-integration
 
 *Latest Version:* 1.0.0
 
-Details on all releases can be found in the [Release Notes](http://developer.onebusaway.org/modules/onebusaway-wiki-integration/1.0.0/release-notes.html).
+The OneBusAway Wiki Integration dependency is included in the onebusaway-webapp by default, but you can also use it with other projects.  Details on all releases can be found in the [Release Notes](http://developer.onebusaway.org/modules/onebusaway-wiki-integration/1.0.0/release-notes.html).
 
 The library is broken up into a few key modules:
 
