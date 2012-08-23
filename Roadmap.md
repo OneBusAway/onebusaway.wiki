@@ -4,6 +4,7 @@
 # Objectives
 
 The objectives driving the Roadmap are to:
+
 1. Minimize long-term development/maintenance/support costs for all parties through unification of the codebase
 1. Allow other parties to take advantage of the work done in the onebusaway-nyc project
 1. Minimize the barriers to new deployments of OneBusAway globally
