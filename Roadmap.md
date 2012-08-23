@@ -1,6 +1,8 @@
+This page discusses the Roadmap for the near- and mid-term development and support of OneBusAway by the OneBusAway community.
+
 # Introduction/Context
 
-Something about OBA, NYC, etc...
+Something about original OBA, NYC, etc...
 
 # Objectives
 
