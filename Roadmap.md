@@ -1,5 +1,6 @@
-# Introduction
+# Introduction/Context
 
+Something about OBA, NYC, etc...
 
 # Objectives
 
