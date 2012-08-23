@@ -2,7 +2,7 @@ To make it easier to customize the content and look-and-feel of your onebusaway-
 
 If you're non-profit organization or individual and interested in trying out your own custom wiki with OneBusAway, you might want to try signing up for a free [XWiki Community Farm site](http://www.myxwiki.org/xwiki/bin/view/Main/WebHome) (NOTE - don't use this for production).  You can then import the [existing OBA XWiki content XAR file](https://docs.google.com/open?id=0B8oU647elPShczdQWXJpT3F2cEk) via Admin->Content->Import to start with an exact duplicate of the [Puget Sound OBA wiki](http://wiki.onebusaway.org/bin/view/Main/).  Password for all wiki content is "OneBusAway".
 
-## onebusaway-webapp XWiki configuration
+## XWiki configuration for onebusaway-webapp
 
 If you have an [XWiki installation](http://www.xwiki.org/xwiki/bin/view/Main/WebHome) available at the url `http://wiki.mydomain.org`, you can configure your onebusaway-webapp to use the wiki by adding the following elements to your `data-sources.xml` config file:
 ~~~
