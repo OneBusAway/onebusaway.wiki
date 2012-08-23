@@ -2,7 +2,7 @@ This page discusses the Roadmap for the near- and mid-term development and suppo
 
 # Introduction/Context
 
-Something about original OBA, NYC, etc...
+Something about original OBA, MTA/NYC project, etc...
 
 # Objectives
 
