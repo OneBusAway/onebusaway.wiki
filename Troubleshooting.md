@@ -207,11 +207,11 @@ Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=
 * Make sure you have the `cacheManager.cacheManagerName` bean in your data-sources.xml file for all the webapps with a *unique* key value for each webapp.  See the [Developer Installation Guide page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for example data-sources.xml files that contain this bean.
 * Delete the current contents of your bundle directory, and start with a freshly built bundle
 
-### Get 404 error when trying to connect to Tomcat instance deployed from Eclipse using web browser, Tomcat Server Config server locations is grayed out
+### When trying to connect to Tomcat instance deployed from Eclipse using web browser, you get an HTTP 404 error and Tomcat Server Config server locations is grayed out
 
 *Symptom* - You start up the Tomcat server with the onebusaway-transit-data-federation-webapp and onebusaway-webapp in Eclipse, everything looks fine from the Console log but when you browse to `http://localhost:8080/onebusaway-webapp/` you get an HTTP 404 Not found error.  When trying to change the Tomcat Server Config page "Server Locations" section, its grayed out.
 
-*Solution* - Eclipse occasionally loses touch with the Tomcat instance, especially if you try to rebuild the app while Tomcat is still started.  First, you need to clear the current Tomcat instance.  Do this by stopping the server, removing all webapps, and then right-click on Server node and do "Publish" without any webapps installed.  This will clean Tomcat (more [here](http://stackoverflow.com/questions/4919846/why-tomcat-server-location-property-is-greyed-in-eclipse) on this.  Then, in the Tomcat Server Config file change the Server Location to "Use Tomcat installation", instead of "Use workspace metadata" (more [here](http://ozinisle.blogspot.com/2011/12/error-starting-tomcat-server-in-eclipse.html).
+*Solution* - Eclipse occasionally loses touch with the Tomcat instance, especially if you try to rebuild the app while Tomcat is still started.  First, you need to clear the current Tomcat instance.  Do this by stopping the server, removing all webapps, and then right-click on Server node and do "Publish" without any webapps installed.  This will clean Tomcat (more [here](http://stackoverflow.com/questions/4919846/why-tomcat-server-location-property-is-greyed-in-eclipse) on this).  Then, in the Tomcat Server Config file change the Server Location to "Use Tomcat installation", instead of "Use workspace metadata" (more [here](http://ozinisle.blogspot.com/2011/12/error-starting-tomcat-server-in-eclipse.html)).
 
 ### Hibernate complains that a duplicate key value violates unique constraints
 
