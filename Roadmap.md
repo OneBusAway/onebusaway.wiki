@@ -42,9 +42,9 @@ The final 2 items likely require making certain behaviors (eg inclusion of sched
 ## 'Enterprise' Suitability and Deployment
 
 * As part of the general move of modules from onebusaway-nyc to onebusaway, document all of the 'enterprise' functions that have been developed for the nyc project, including:
-* * distributed architecture for failover/high availability
-* * hot-swap of bundles for live automated/scheduled changes of bundle files
-* * bundle building and deployment UI's
+ * distributed architecture for failover/high availability
+ * hot-swap of bundles for live automated/scheduled changes of bundle files
+ * bundle building and deployment UI's
 * Publish the currently non-public scripts, programs, configurations, and documentation used in nyc to deploy OBA in a highly available manner using Amazon's AWS cloud-based infrastructure services.  This depends on suitable refactoring of those artifacts so as not to compromise the security or stability of the nyc deployment.
 
 
