@@ -194,11 +194,24 @@ Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=
 
 *Solution* - Make sure your Maps key is active for v2 of the Maps API, not v3.  Google is now managing the creation and maintenance of all Google API keys using the centralized [Google APIs Console](https://code.google.com/apis/console/).  Go to your Google API console, and click on the "Services" link in the left hand column to display all the Google services.  Make sure that the "Google Maps API v2" is turned **ON**, and the "Google Maps API v3" is turned **OFF**.  You'll get the above error if the v3 API is turned on and the v2 API is not.
 
-### Searching for an intersection in the web app returns the same set of results for any address
+### On webapp startup, errors with 'ehCacheMBeanRegistration' or CacheManager
 
-*Symptom* - Searching for an intersection in the web app returns the same set of results for any address
+*Symptom* - When starting up the web apps, you get the errors:
+~~~
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'ehCacheMBeanRegistration' defined in class path resource [org/onebusaway/container/application-context.xml]: Invocation of init method failed; nested exception is net.sf.ehcache.CacheException: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=CacheManager,name=org.onebusaway.cacheManager
+...
+Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=CacheManager,name=org.onebusaway.cacheManager
+~~~
 
-*Solution* - First, check that your geocoder implementation is set appropriately. In `data-sources.xml`, ensure the `externalGeocoderImpl` line looks like this: `<bean id="externalGeocoderImpl" class="org.onebusaway.geocoder.impl.GoogleGeocoderImpl" />`. Secondly, flush the geocoder cache. To do that, connect to the OBA database and run: `delete * from oba_geocoder_results;`
+*Solution* - This issue can be caused by trying to load multiple bundles in the same JVM without the proper configuration in the data-sources.xml file, or a corrupted cache.  It is suggested that you:
+* Make sure you have the `cacheManager.cacheManagerName` bean in your data-sources.xml file for all the webapps with a *unique* key value for each webapp.  See the [Developer Installation Guide page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for example data-sources.xml files that contain this bean.
+* Delete the current contents of your bundle directory, and start with a freshly built bundle
+
+### Get 404 error when trying to connect to Tomcat instance deployed from Eclipse using web browser, Tomcat Server Config server locations is grayed out
+
+*Symptom* - You start up the Tomcat server with the onebusaway-transit-data-federation-webapp and onebusaway-webapp in Eclipse, everything looks fine from the Console log but when you browse to `http://localhost:8080/onebusaway-webapp/` you get an HTTP 404 Not found error.  When trying to change the Tomcat Server Config page "Server Locations" section, its grayed out.
+
+*Solution* - Eclipse occasionally loses touch with the Tomcat instance, especially if you try to rebuild the app while Tomcat is still started.  First, you need to clear the current Tomcat instance.  Do this by stopping the server, removing all webapps, and then right-click on Server node and do "Publish" without any webapps installed.  This will clean Tomcat (more [here](http://stackoverflow.com/questions/4919846/why-tomcat-server-location-property-is-greyed-in-eclipse) on this.  Then, in the Tomcat Server Config file change the Server Location to "Use Tomcat installation", instead of "Use workspace metadata" (more [here](http://ozinisle.blogspot.com/2011/12/error-starting-tomcat-server-in-eclipse.html).
 
 ### Hibernate complains that a duplicate key value violates unique constraints
 
