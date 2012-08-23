@@ -4,6 +4,7 @@ This page discusses the Roadmap for the near- and mid-term development and suppo
 
 Something about original OBA, MTA/NYC project, etc...
 
+## Disclaimer
 To be very clear: this Roadmap represents a shared understanding amongst the OBA community and its stakeholders about where we all believe the project should go (from a software perspective).  It does not imply any commitment whatsoever from any party as to where the resources to go in that direction will come from, nor the timeframe under which we expect to get there.
 
 # Objectives
