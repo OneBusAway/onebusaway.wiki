@@ -1,7 +1,7 @@
 # Instructions for importing the OneBusAway source code into Eclipse
 
 ## Downloading Eclipse
-We recommend that you use the [Eclipse Juno (4.2) Java EE Developers version] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also suggest using JDK 6 (i.e., version 1.6) for Eclipse, since JDK 7 seems to have issues with annotations that OBA uses.
+We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also suggest using JDK 6 (i.e., version 1.6) for Eclipse, since JDK 7 seems to have issues with annotations that OBA uses (todo: is this still true?)
 
 ## Setting Up Eclipse
 
@@ -11,7 +11,6 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 Specifically, you'll need:
 
 * A git plugin - a popular choice is [EGit] (http://www.eclipse.org/egit/)
-* The Eclipse Maven plugin - [m2e] (http://www.eclipse.org/m2e/)
 * Maven Integration for WTP - the download site is http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/
 * To deploy the OBA webapp and see the main map-based webpage, you'll also need the [Google Web Toolkit plugins and SDK](https://developers.google.com/eclipse/docs/getting_started).  When installing in Eclipse, make sure you install the "Google Plugin for Eclipse", the "GWT Designer for GPE", and the "SDKs->Google Web Toolkit".
 * Web Standards Tools (WST) plugins - Part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/).  These plugins don't need to be installed if you're using the Java EE Developers version of Eclipse, since they're included by default.
