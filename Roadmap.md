@@ -45,7 +45,12 @@ In general: focus on open standards-based API's and highly intuitive, usable, an
 * Improve, extend, and/or otherwise adapt the SIRI API's from onebusaway-nyc to meet the general needs of other OBA deployments.
 * Improve, extend, and/or otherwise adapt the UI's from onebusaway-nyc to meet the general needs of other OBA deployments.
 
-Some likely examples of the types of changes referred to in the final 2 above items are the inclusion of real-time arrival predictions (NYC's UI's are just showing distance of the bus to the stop) and the display of scheduled arrival times when real-time data is lacking.  To include such features and meet the needs of a broad range of deployments likely requires making these behaviors and others (eg inclusion of schedule deviation, so-called "wrap-around" behavior) configurable/pluggable/etc.
+Some likely examples of the types of changes referred to in the final 2 above items are the following: 
+* inclusion of real-time arrival predictions (NYC's UI's are just showing distance of the bus to the stop) 
+* the display of scheduled arrival times when real-time data is lacking
+* the inclusion of explicit data and indications of schedule deviation
+
+To include such features and meet the needs of a broad range of deployments likely requires making these new behaviors and others that currently exist (eg so-called "wrap-around" behavior) configurable/pluggable/etc.
 
 
 ## Native Mobile Applications and other API Clients
