@@ -14,10 +14,11 @@ OneBusAway provides a complete open-source implementation of a web application, 
 
 OneBusAway also provides a number of libraries and utilities to work with transit data, including support for many standard formats such as [GTFS](https://developers.google.com/transit/gtfs), [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime), and [SIRI](http://siri.org.uk).
 
-
 ## For Developers wanting to improve OneBusAway
 
 All of our tools are open-source software, making them free to use and extend.  Want to help?  Check out the [[Developer Guide]] for information on how to get the source and contribute to the project.  Also check out [[Project Governance|Governance]] for details on how the project is managed.
+
+(And we'd like to take a second to specially thank EJ Technologies for their support of open source software by making JProfiler free to use for our team--check out JProfiler at: http://www.ej-technologies.com/products/jprofiler/overview.html)
 
 ## For Puget Sound Riders
 
