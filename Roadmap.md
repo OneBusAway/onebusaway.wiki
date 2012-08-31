@@ -80,3 +80,8 @@ Thus, the specific items would be:
 ## Teardown/Cleanup
 * Strip out of the core OBA codebase all methods, services, interfaces, modules, etc. that will not be used in support of the roadmap.
 
+## Documentation
+As with any good open source project, as much good, clear, concise documentation as is possible and necessary for people to:
+* Understand what the project is/does
+* Get started from a use/configuration/deployment perspective
+* Get started from a development/hacking perspective
