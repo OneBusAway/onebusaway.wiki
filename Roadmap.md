@@ -19,7 +19,7 @@ To be very clear: this Roadmap represents a shared understanding amongst the OBA
 The objectives driving the Roadmap are to:
 
 1. Minimize long-term development/maintenance/support costs for all parties through unification of the codebase
-1. Allow other parties to take advantage of the work done in the onebusaway-nyc project
+1. Allow other parties to take advantage of the new work done in the onebusaway-nyc project
 1. Minimize the barriers to new deployments of OneBusAway globally
 1. Through supporting the provision of real-time information to transit riders via web and mobile channels, encourage the use of public transit with all concomitant economic, social, and environmental benefits.
 
@@ -51,6 +51,15 @@ Some likely examples of the types of changes referred to in the final 2 above it
 * the inclusion of explicit data and indications of schedule deviation
 
 To include such features and meet the needs of a broad range of deployments likely requires making these new behaviors and others that currently exist (eg so-called "wrap-around" behavior) configurable/pluggable/etc.
+
+## Flexible Deployment With and Without Existing AVL Systems
+In general: support the use of OneBusAway both with and without an existing CAD/AVL system.
+
+One of the major additions of the onebusaway-nyc project is the so-called "Inference Engine" (aka "IE") -- a set of mathematical/probabilistic models and algorithms that transform fairly raw, noisy, incomplete, and often contradictory information directly from buses into a best guess as to what a given bus is actually doing.  In the NYC case, this fulfills the role that a CAD/AVL system plays in the existing/traditional OneBusAway deployment use case.
+
+Thus, the specific items would be:
+* generalize the Inference Engine, as needed, to handle scenarios of data flows directly from individual buses that are different from NYC
+* maintain support in the existing OneBusAway core for bulk real-time imports in standard (eg GTFS-realtime) and non-standard formats (as they currently exist, or as needed)
 
 
 ## Native Mobile Applications and other API Clients
