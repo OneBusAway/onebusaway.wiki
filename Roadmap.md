@@ -57,8 +57,7 @@ For a full list of changes that are planned for the OBA RESTful APIs, please see
 
 ## Native Mobile Applications and other API Clients
 
-* Support the transition of the existing OBA API clients (eg native iPhone and Android applications) to use the SIRI API's for real-time information (but still use the OBA API for static/discovery functions).
-
+* Support the transition of the existing OBA API clients (eg native iPhone and Android applications) to use the SIRI API's for real-time information (but still use the OBA API for static/discovery functions).  See the [RESTful API Roadmap page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap) for details.
 
 ## 'Enterprise' Suitability and Deployment
 
