@@ -52,6 +52,8 @@ Some likely examples of the types of changes referred to in the final 2 above it
 
 To include such features and meet the needs of a broad range of deployments likely requires making these new behaviors and others that currently exist (eg so-called "wrap-around" behavior) configurable/pluggable/etc.
 
+For a full list of changes that are planned for the OBA RESTful APIs, please see the [RESTful API Roadmap page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap).
+
 
 ## Native Mobile Applications and other API Clients
 
