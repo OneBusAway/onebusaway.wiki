@@ -41,7 +41,7 @@ In general: focus on open standards-based API's and highly intuitive, usable, an
 
 * Deprecate the existing OneBusAway web-based UI's (including SMS and IVR which integrate via HTTP).
 * Deprecate the use of the RESTful OBA API for any real-time information (but not for 'discovery' functions based on static GTFS data).
-* Adopt SIRI as the standard for real-time information coming out of the system, incorporating the recent changes to SIRI to allow for RESTful requeses and non-XML (eg JSON) encodings.
+* Adopt SIRI as the standard for real-time information coming out of the system, incorporating the recent changes to SIRI to allow for RESTful requests and non-XML (eg JSON) encodings.
 * Improve, extend, and/or otherwise adapt the SIRI API's from onebusaway-nyc to meet the general needs of other OBA deployments.
 * Improve, extend, and/or otherwise adapt the UI's from onebusaway-nyc to meet the general needs of other OBA deployments.
 
