@@ -48,7 +48,7 @@ In general: focus on open standards-based API's and highly intuitive, usable, an
 Some likely examples of the types of changes referred to in the final 2 above items are the following. 
 * inclusion of real-time arrival predictions (NYC's API's and UI's are just showing distance of the bus to the stop) 
 * inclusion of scheduled arrival times when real-time data is lacking
-* inclusion of explicit data and indications of schedule deviation
+* inclusion of explicit schedule deviation information
 
 
 To include such features and meet the needs of a broad range of deployments likely requires making these new behaviors and others that currently exist (eg so-called "wrap-around" behavior) configurable/pluggable/etc.
