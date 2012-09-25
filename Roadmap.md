@@ -56,6 +56,9 @@ For a full list of changes that are planned for the OBA RESTful APIs, please see
 
 One additional note: the UI's in the existing OneBusAway UI's, which are built using [GWT](https://developers.google.com/web-toolkit/), do not use the RESTful API.  As such, the deprecation and migration described above can happen independently for the UI's and for the RESTful API's.
 
+### Input API's
+To be perfectly clear, the above applies only to data _coming out_ of OneBusAway in the customer-facing UI's and API's.  While there are some standards ways of feeding information _into_ OneBusAway (e.g. from existing CAD/AVL systems) it is expected that any given implementation may have its own special requirements for integrating from existing real-time systems into OneBusAway.
+
 ## Native Mobile Applications and other API Clients
 
 * Support the transition of the existing OBA API clients (eg native iPhone and Android applications) to use the SIRI API's for real-time information (but still use the OBA API for static/discovery functions).  See the [RESTful API Roadmap page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap) for details.
