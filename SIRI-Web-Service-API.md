@@ -20,4 +20,13 @@ The [[RoadMap]] discusses a number of features that are lacking from the SIRI AP
 * inclusion of scheduled arrival times when real-time data is lacking
 * inclusion of explicit schedule deviation information
 
-From a purely interface perspective, these can all be accomplished through the (optional/configurable) inclusion of a number of elements in the MonitoredVehicleJourney element (and sub-elements) in the SIRI API.
+From a purely interface perspective, these can all be accomplished through the (optional/configurable) inclusion of a number of elements in the MonitoredVehicleJourney element (and sub-elements) in the SIRI API, as illustrated below.
+
+
+`
+<MonitoredVehicleJourney>
+
+
+</MonitoredVehicleJourney>
+
+`
