@@ -42,13 +42,14 @@ In general: focus on open standards-based API's and highly intuitive, usable, an
 * Deprecate the existing OneBusAway web-based UI's (including SMS and IVR which integrate via HTTP).
 * Deprecate the use of the RESTful OBA API for any real-time information (but not for 'discovery' functions based on static GTFS data).
 * Adopt SIRI as the standard for real-time information _coming out_ of the system, incorporating the recent changes to SIRI to allow for RESTful requests and non-XML (eg JSON) encodings.
-* Improve, extend, and/or otherwise adapt the SIRI API's from onebusaway-nyc to meet the general needs of other OBA deployments.
+* Improve, extend, and/or otherwise adapt the SIRI API's from onebusaway-nyc to meet the general needs of other OBA deployments.  This is described on the [[SIRI Web Service API]] page.
 * Improve, extend, and/or otherwise adapt the UI's from onebusaway-nyc to meet the general needs of other OBA deployments.
 
-Some likely examples of the types of changes referred to in the final 2 above items are the following: 
-* inclusion of real-time arrival predictions (NYC's UI's are just showing distance of the bus to the stop) 
-* the display of scheduled arrival times when real-time data is lacking
-* the inclusion of explicit data and indications of schedule deviation
+Some likely examples of the types of changes referred to in the final 2 above items are the following. 
+* inclusion of real-time arrival predictions (NYC's API's and UI's are just showing distance of the bus to the stop) 
+* inclusion of scheduled arrival times when real-time data is lacking
+* inclusion of explicit data and indications of schedule deviation
+
 
 To include such features and meet the needs of a broad range of deployments likely requires making these new behaviors and others that currently exist (eg so-called "wrap-around" behavior) configurable/pluggable/etc.
 
