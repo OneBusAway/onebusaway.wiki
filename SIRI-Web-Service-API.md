@@ -14,3 +14,10 @@ The OBA SIRI API exposes real-time data in SIRI format using a RESTful API that 
 
 # Changes/Improvements
 
+The [[RoadMap]] discusses a number of features that are lacking from the SIRI API which is part of the [onebusaway-nyc](https://github.com/camsys/onebusaway-nyc) modules.  These include:
+
+* inclusion of real-time arrival predictions (NYC's API's and UI's are just showing distance of the bus to the stop)
+* inclusion of scheduled arrival times when real-time data is lacking
+* inclusion of explicit schedule deviation information
+
+From a purely interface perspective, these can all be accomplished through the (optional/configurable) inclusion of a number of elements in the MonitoredVehicleJourney element (and sub-elements) in the SIRI API.
