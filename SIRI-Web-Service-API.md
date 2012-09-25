@@ -20,13 +20,24 @@ The [[RoadMap]] discusses a number of features that are lacking from the SIRI AP
 * inclusion of scheduled arrival times when real-time data is lacking
 * inclusion of explicit schedule deviation information
 
-From a purely interface perspective, these can all be accomplished through the (optional/configurable) inclusion of a number of elements in the MonitoredVehicleJourney element (and sub-elements) in the SIRI API, as illustrated below.
+From a purely interface perspective, these can all be accomplished through the (optional/configurable) inclusion of a number of elements in the [MonitoredVehicleJourney](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney) element (and sub-elements) in the SIRI API as illustrated below.
 
+	<MonitoredVehicleJourney>
+	
+		... standard/existing elements of the MonitoredVehicleJourney
+		
+		<!-- predicted and scheduled arrival and/or departure times are illustrated here in the context of the MonitoredCall, but can be included the same way for OnwardCall elements -->
+		<MonitoredCall>
+			<!-- to show predicted arrival and/or departure times -->
+			
+			<!-- to show scheduled arrival and/or departure times -->
+		</MonitoredCall>
+		
+		<!-- to indicate that the vehicle/trip in question is not actually being tracked -->
 
-`
-<MonitoredVehicleJourney>
+		<!-- the bus's deviation from schedule -->
 
+		...
 
-</MonitoredVehicleJourney>
+		</MonitoredVehicleJourney>
 
-`
