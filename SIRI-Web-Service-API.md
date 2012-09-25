@@ -30,7 +30,7 @@ From a purely interface perspective, these can all be accomplished through the (
 			 but can be included the same way for OnwardCall elements -->
 		<MonitoredCall>
 			<!-- To show predicted arrival and/or departure times used Expected[Arrival|Departure]Time-->
-			<ExpectedArrivalTime>2010-08-24T13:24:15.000</ExpectedDepartureTime>
+			<ExpectedArrivalTime>2010-08-24T13:23:15</ExpectedDepartureTime>
 			
 			<!-- To show scheduled arrival and/or departure times use Aimed[Arrival|Departure]Time-->
 			<AimedArrivalTime>2010-08-24T13:23:00</AimedArrivalTime>
@@ -43,7 +43,7 @@ From a purely interface perspective, these can all be accomplished through the (
 		<Monitored>false</Monitored>		
 		
 		<!-- The bus's deviation from schedule, this is in a weird format per XML conventions -->
-
+		<Delay>P0Y0M0DT0H0M15S</Delay>
 		...
 		
 	</MonitoredVehicleJourney>
