@@ -20,24 +20,30 @@ The [[RoadMap]] discusses a number of features that are lacking from the SIRI AP
 * inclusion of scheduled arrival times when real-time data is lacking
 * inclusion of explicit schedule deviation information
 
-From a purely interface perspective, these can all be accomplished through the (optional/configurable) inclusion of a number of elements in the [MonitoredVehicleJourney](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney) element (and sub-elements) in the SIRI API as illustrated below.
+From a purely interface perspective, these can all be accomplished through the (optional/configurable) inclusion of a number of elements in the [MonitoredVehicleJourney](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney) element (and sub-elements) in the SIRI API as illustrated below (in XML format).
 
 	<MonitoredVehicleJourney>
 	
 		... standard/existing elements of the MonitoredVehicleJourney
 		
-		<!-- predicted and scheduled arrival and/or departure times are illustrated here in the context of the MonitoredCall, but can be included the same way for OnwardCall elements -->
+		<!-- Predicted and scheduled arrival and/or departure times are illustrated here in the context of the MonitoredCall, 
+			 but can be included the same way for OnwardCall elements -->
 		<MonitoredCall>
-			<!-- to show predicted arrival and/or departure times -->
+			<!-- To show predicted arrival and/or departure times used Expected[Arrival|Departure]Time-->
+			<ExpectedArrivalTime>2010-08-24T13:24:15.000</ExpectedDepartureTime>
 			
-			<!-- to show scheduled arrival and/or departure times -->
+			<!-- To show scheduled arrival and/or departure times use Aimed[Arrival|Departure]Time-->
+			<AimedArrivalTime>2010-08-24T13:23:00</AimedArrivalTime>
+			
 		</MonitoredCall>
 		
-		<!-- to indicate that the vehicle/trip in question is not actually being tracked -->
-
-		<!-- the bus's deviation from schedule -->
+		
+		<!-- To indicate that the vehicle/trip in question is not actually being tracked
+			(presumably this is used if you are showing scheduled-only values -->
+		<Monitored>false</Monitored>		
+		
+		<!-- The bus's deviation from schedule, this is in a weird format per XML conventions -->
 
 		...
-
-		</MonitoredVehicleJourney>
-
+		
+	</MonitoredVehicleJourney>
