@@ -2,7 +2,11 @@ Many people have asked about the difference between OneBusAway and OneBusAway-NY
 
 # The History
 
-As we all know, OneBusAway has its origins as an awesome university-managed project in the Seattle/Puget Sound region.  For more on that, see [onebusaway.org](http://onebusaway.org).
+As we all know, OneBusAway has its origins as an awesome project in the Seattle/Puget Sound region managed by the [University of Washington](http://www.washington.edu/).  For more details on that project, see [onebusaway.org](http://onebusaway.org).  Critically, OneBusAway was/is released under an open source license.
+
+When the [MTA](http://www.mta.info/) (of New York) began its real-time bus tracking and customer information system initiative, now called "[MTA Bus Time](http://bustime.mta.info)," it chose to have the server side of this project implemented as an extension to OneBusAway.  This resulted in the project referred to as [OneBusAway-NYC](https://github.com/camsys/onebusaway-nyc/).
+
+
 
 # What OneBusAway-NYC Is and Is Not
 
