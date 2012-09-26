@@ -18,7 +18,7 @@ It uses some parts of the OneBusAway core, but has extended it substantially to 
 
 # Detroit
 
-The Detroit Department of Transportation uses OneBusAway to power its new [TextMyBus](http://codeforamerica.org/2012/09/11/text-my-bus-transit-info-for-detroiters/) application.
+The Detroit Department of Transportation uses OneBusAway to power its new [TextMyBus](http://www.detroitmi.gov/Portals/0/docs/deptoftransportation/pdfs/TextMyBusBroch2_5_3.pdf) application and to provide an [open developer API](http://appsfordetroit.org/ddot.html).  This was executed through a partnership with [Code For America](http://codeforamerica.org/2012/09/11/text-my-bus-transit-info-for-detroiters/)
 
 # (In Development - New Zealand)
 
