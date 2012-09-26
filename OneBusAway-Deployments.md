@@ -1,4 +1,3 @@
-This is a stub page.  It is intended to hold a list of OneBusAway deployments/installations, either successful or in development.
 
 # Puget Sound Region
 
