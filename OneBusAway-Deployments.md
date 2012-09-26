@@ -4,9 +4,7 @@ This page describes and links to the various OneBusAway deployments around the w
 
 [http://onebusaway.org](http://onebusaway.org)
 
-This is the original OneBusAway installation, for the Seattle/Puget Sound region.  It accepts data from all of the transit operators in the area, but at this time is hosted/supported/maintained by the University of Washington.
-
-It uses the core OneBusAway code/modules only.
+This is the original OneBusAway installation, for the Seattle/Puget Sound region.  It accepts data from all of the transit operators in the area, but at this time is hosted/supported/maintained by the University of Washington.  It uses the core OneBusAway code/modules only.
 
 
 # New York City
