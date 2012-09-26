@@ -2,6 +2,8 @@ Many people have asked about the difference between OneBusAway and OneBusAway-NY
 
 # The History
 
+As we all know, OneBusAway has its origins as an awesome university-managed project in the Seattle/Puget Sound region.  For more on that, see [onebusaway.org](http://onebusaway.org).
+
 # What OneBusAway-NYC Is and Is Not
 
 * Architecture and Algorithms to receive raw data from buses, make sense of it, and feed it into the OneBusAway core.
