@@ -2,11 +2,15 @@
 
 The goal of OneBusAway is to improve the usability of public transit.  To help achieve that goal, we provide a number of open-source [[tools and applications|Features]] to help transit agencies, riders, and developers work with public transit systems. 
 
+## What's Happening with the OneBusAway Project?
+
 The open source OneBusAway project is in a period of flux as it grows beyond the initial Puget Sound implementation.  Please see the [[RoadMap]] to read about what's planned.
 
 ## For Agencies and Users wanting to run OneBusAway
 
 The main OneBusAway application suite is designed share real-time public transit information with riders across a variety of interfaces, including Web, Developer APIs, Apps for smart-phones, SMS, and Phone IVR.  Are you interested in deploying OneBusAway for your own transit agency?  Start with a look at [[the features provided by OneBusAway|Features]] and our general guide about [[what it takes to run OneBusAway|Running Onebusaway]].  If OneBusAway looks like it might be a good fit for you, move on to the [quick-start guide](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html) and the [general application documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/).
+
+All current and potential users/deployers of OneBusAway should consider the [[RoadMap]].
 
 Are you looking for help with deploying OneBusAway or a custom solution for your agency?  Feel free to [[contact us|Contact Us]] for more information.
 
@@ -20,7 +24,7 @@ OneBusAway also provides a number of libraries and utilities to work with transi
 
 All of our tools are open-source software, making them free to use and extend.  Want to help?  Check out the [[Developer Guide]] for information on how to get the source and contribute to the project.  Also check out [[Project Governance|Governance]] for details on how the project is managed.
 
-All current and potential developers should use the [[RoadMap]]
+All current and potential developers should use the [[RoadMap]].
 
 (And we'd like to take a second to specially thank EJ Technologies for their support of open source software by making JProfiler free to use for our team--check out JProfiler at: http://www.ej-technologies.com/products/jprofiler/overview.html)
 
