@@ -4,7 +4,7 @@ The goal of OneBusAway is to improve the usability of public transit.  To help a
 
 ## What's Happening with the OneBusAway Project?
 
-The open source OneBusAway project is in a period of flux as it grows beyond the initial Puget Sound implementation.  Please see the page [explaining the relationship](OneBusAway and OneBusAway NYC) of the OneBusAway and OneBusAway-NYC projects to see what's going on, and also see the [[RoadMap]] to read about what's planned.
+The open source OneBusAway project is in a period of flux as it grows beyond the initial Puget Sound implementation.  Please see the page [[explaining the relationship|OneBusAway and OneBusAway NYC]] of the OneBusAway and OneBusAway-NYC projects to see what's going on, and also see the [[RoadMap]] to read about what's planned.
 
 ## For Agencies and Users wanting to run OneBusAway
 
