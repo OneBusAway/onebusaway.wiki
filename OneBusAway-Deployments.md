@@ -14,7 +14,7 @@ It uses the core OneBusAway code/modules only.
 
 The Metropolitan Transportation Authority, by partnering with a team of contractors, is using OneBusAway as the server/back-end at the heart of its real-time bus tracking and customer information initiative, dubbed "MTA Bus Time".
 
-It uses some parts of the OneBusAway core, but has extended it substantially to handle a wide range of new requirements, as described at [[OneBusAwayAndOneBusAwayNYC]]
+It uses some parts of the OneBusAway core, but has extended it substantially to handle a wide range of new requirements, as described at [[OneBusAway and OneBusAway NYC]]
 
 
 
