@@ -14,14 +14,9 @@ It uses the core OneBusAway code/modules only.
 
 The Metropolitan Transportation Authority, by partnering with a team of contractors, is using OneBusAway as the server/back-end at the heart of its real-time bus tracking and customer information initiative, dubbed "MTA Bus Time".
 
-It uses some parts of the OneBusAway core, but has extended it substantially to handle a wide range of new requirements, including:
-* Architecture and Algorithms to receive raw data from buses, make sense of it, and feed it into the OneBusAway core.
-* New user interfaces and standards-based developer API's which pull data from the OneBusAway core.
-* Other administrative and supportive functions to manage data, both real-time (and archived real-time) and schedule/baseline data provided by the transit agency
-* Real-time hot/swapping of transit data bundles to support live schedule changeovers
-* Many other things as well.
+It uses some parts of the OneBusAway core, but has extended it substantially to handle a wide range of new requirements, as described at [[OneBusAwayAndOneBusAwayNYC]]
 
-The new modules are collectively described, for now, as "OneBusAway-NYC".  They can be found at [https://github.com/camsys/onebusaway-nyc/](https://github.com/camsys/onebusaway-nyc/)
+
 
 # (In Development - New Zealand)
 
