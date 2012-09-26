@@ -1,4 +1,4 @@
-Many people have asked about the difference between OneBusAway and OneBusAway-NYC.  This page attempts to explain what's going on.
+Many people have asked about the difference between OneBusAway and OneBusAway-NYC.  This page attempts to explain what's going on.  It is still undergoing its first draft.
 
 # The History
 
