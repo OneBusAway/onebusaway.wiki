@@ -16,7 +16,9 @@ The Metropolitan Transportation Authority, by partnering with a team of contract
 
 It uses some parts of the OneBusAway core, but has extended it substantially to handle a wide range of new requirements, as described at [[OneBusAway and OneBusAway NYC]]
 
+# Detroit
 
+The Detroit Department of Transportation uses OneBusAway to power its new [TextMyBus](http://codeforamerica.org/2012/09/11/text-my-bus-transit-info-for-detroiters/) application.
 
 # (In Development - New Zealand)
 
