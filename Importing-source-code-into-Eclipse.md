@@ -12,7 +12,9 @@ Specifically, you'll need:
 
 * A git plugin - a popular choice is [EGit] (http://www.eclipse.org/egit/)
 * The Eclipse Maven plugin - [m2e] (http://www.eclipse.org/m2e/)
-* Maven Integration for WTP - the download site is http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/
+* Maven Integration for WTP
+  * Download from http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/
+  * Or install from the M2E Marketplace (Settings => Maven => Discovery => Open Catalog => Search for "wtp")
 * To deploy the OBA webapp and see the main map-based webpage, you'll also need the [Google Web Toolkit plugins and SDK](https://developers.google.com/eclipse/docs/getting_started).  When installing in Eclipse, make sure you install the "Google Plugin for Eclipse", the "GWT Designer for GPE", and the "SDKs->Google Web Toolkit".
 * Web Standards Tools (WST) plugins - Part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/).  These plugins don't need to be installed if you're using the Java EE Developers version of Eclipse, since they're included by default.
 
