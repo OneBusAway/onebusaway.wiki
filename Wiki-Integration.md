@@ -2,11 +2,13 @@ To make it easier to customize the content and look-and-feel of your onebusaway-
 
 If you're non-profit organization or individual and interested in trying out your own custom wiki with OneBusAway, you might want to try signing up for a free [XWiki Community Farm site](http://www.myxwiki.org/xwiki/bin/view/Main/WebHome) (NOTE - don't use this for production, its unstable).
 
-Once you have an Xwiki instance, you can then import the [existing OBA XWiki content XAR file](https://docs.google.com/open?id=0B8oU647elPShczdQWXJpT3F2cEk).
+Once you have an Xwiki instance, you can then import the existing OBA XWiki contents via an [XAR backup file](https://docs.google.com/open?id=0B8oU647elPShczdQWXJpT3F2cEk) of the Puget Sound instance.
 
 **IMPORTANT** - When importing this OBA content, its important that you DO NOT import the "XWiki" directory (i.e., Uncheck the "XWiki" directory during the import process).  Otherwise, this will interfere with your current XWiki installation by altering some of the main administration pages. It is recommended that you *only* important the contents of the "Main" folder.
 
-To start the import, in your XWiki instance go to "Admin->Content->Import" to start with an exact duplicate of the [Puget Sound OBA wiki](http://wiki.onebusaway.org/bin/view/Main/).  Password for all wiki content in the OBA export file is `OneBusAway`.
+To start the import, in your XWiki instance go to "Admin->Content->Import".  This should give you an exact duplicate of the [Puget Sound OBA wiki](http://wiki.onebusaway.org/bin/view/Main/).  Password for all wiki content in the OBA export file is `OneBusAway`.
+
+For more information about how OneBusAway fetches XWiki content, please see this [OBA dev. list post](https://groups.google.com/forum/#!msg/onebusaway-developers/U9iR90np5IQ/oHdi5PX_6WIJ).
 
 ## XWiki configuration for onebusaway-webapp
 
