@@ -26,7 +26,7 @@ If you have an [XWiki installation](http://www.xwiki.org/xwiki/bin/view/Main/Web
 ~~~
 The two components are a wiki document service and a wiki rendering service that control the source of pages and how they are rendered.  There is a fair amount of flexibility in how you configure wiki integration. 
 
-Note that if you have the OBA webapp deployed to "/onebusaway-webapp" instead of the root directly, the "wikiDocumentViewUrl" element should instead be `<property name="wikiDocumentViewUrl" value="/onebusaway-webapp/p/%{documentName}.action" />`.
+Note that if you have the OBA webapp deployed to "/onebusaway-webapp" instead of the root URL, the "wikiDocumentViewUrl" element should instead be `<property name="wikiDocumentViewUrl" value="/onebusaway-webapp/p/%{documentName}.action" />`.
 
 ## OneBusAway Wiki Integration project
 
