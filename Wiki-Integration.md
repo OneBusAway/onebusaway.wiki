@@ -1,8 +1,6 @@
 To make it easier to customize the content and look-and-feel of your onebusaway-webapp installation, we provide a content configuration option that we call wiki integration. The idea is that you can point your onebusaway-webapp installation at a wiki or some other content management system, allowing you to control the various content pages that are included in the webapp.
 
-If you're non-profit organization or individual and interested in trying out your own custom wiki with OneBusAway, you might want to try signing up for a free [XWiki Community Farm site](http://www.myxwiki.org/xwiki/bin/view/Main/WebHome) (NOTE - don't use this for production, it's unstable).
-
-Once you have an Xwiki instance, you can then import the existing OBA XWiki contents via an [XAR backup file](https://docs.google.com/open?id=0B8oU647elPShczdQWXJpT3F2cEk) of the Puget Sound instance.
+OBA deployments have used [XWiki](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download) so far.  Once you have a new XWiki instance set up, you can then import the existing OBA XWiki contents via an [XAR backup file](https://docs.google.com/open?id=0B8oU647elPShczdQWXJpT3F2cEk) of the Puget Sound instance.
 
 **IMPORTANT** - When importing this OBA content, its important that you DO NOT import the "XWiki" directory (i.e., Uncheck the "XWiki" directory during the import process).  Otherwise, this will interfere with your current XWiki installation by altering some of the main administration pages. It is recommended that you *only* important the contents of the "Main" folder.
 
