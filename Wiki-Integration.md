@@ -26,6 +26,20 @@ The two components are a wiki document service and a wiki rendering service that
 
 Note that if you have the OBA webapp deployed to "/onebusaway-webapp" instead of the root URL, the "wikiDocumentViewUrl" element should instead be `<property name="wikiDocumentViewUrl" value="/onebusaway-webapp/p/%{documentName}.action" />`.
 
+Also, please be sure to change the configuration to take any ports into account for both the XWiki server and your OBA instance.  For example, here's an example configuration for an OBA instance running on port 8080 in the context path "/onebusaway-webapp", and an XWiki server running locally on port 8081:
+
+~~~
+<bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
+    <property name="xwikiUrl" value="http://localhost:8081/xwiki" />
+  </bean>
+
+<bean id="wikiRenderingService" class="org.onebusaway.wiki.xwiki.impl.XWikiRenderingServiceImpl">
+    <property name="wikiDocumentViewUrl" value="/onebusaway-webapp/p/%{documentName}.action" />
+    <property name="wikiDocumentEditUrl" value="http://localhost:8081/xwiki/bin/edit/Main/%{documentName}" />
+    <property name="wikiAttachmentUrl" value="http://localhost:8081/xwiki/bin/download/Main/%{documentName}/%{attachmentName}" />
+</bean>
+~~~
+
 ## OneBusAway Wiki Integration project
 
 onebusaway-wiki-integration
