@@ -15,18 +15,18 @@ For more information about how OneBusAway fetches XWiki content, please see this
 If you have an [XWiki installation](http://www.xwiki.org/xwiki/bin/view/Main/WebHome) available at the url `http://wiki.mydomain.org`, you can configure your onebusaway-webapp to use the wiki by adding the following elements to your `data-sources.xml` config file:
 ~~~
 <bean id="wikiDocumentService" class="org.onebusaway.wiki.xwiki.impl.XWikiDocumentServiceImpl">
-    <property name="xwikiUrl" value="http://wiki.mydomain.org" />
+    <property name="xwikiUrl" value="http://wiki.mydomain.org/xwiki" />
 </bean>
 
 <bean id="wikiRenderingService" class="org.onebusaway.wiki.xwiki.impl.XWikiRenderingServiceImpl">
     <property name="wikiDocumentViewUrl" value="/p/%{documentName}.action" />
-    <property name="wikiDocumentEditUrl" value="http://wiki.mydomain.org/bin/edit/Main/%{documentName}" />
-    <property name="wikiAttachmentUrl" value="http://wiki.mydomain.org/bin/download/Main/%{documentName}/%{attachmentName}" />
+    <property name="wikiDocumentEditUrl" value="http://wiki.mydomain.org/xwiki/bin/edit/Main/%{documentName}" />
+    <property name="wikiAttachmentUrl" value="http://wiki.mydomain.org/xwiki/bin/download/Main/%{documentName}/%{attachmentName}" />
 </bean>
 ~~~
-The two components are a wiki document service and a wiki rendering service that control the source of pages and how they are rendered.
+The two components are a wiki document service and a wiki rendering service that control the source of pages and how they are rendered.  There is a fair amount of flexibility in how you configure wiki integration. 
 
-There is a fair amount of flexibility in how you configure wiki integration. 
+Note that if you have the OBA webapp deployed to "/onebusaway-webapp" instead of the root directly, the "wikiDocumentViewUrl" element should instead be `<property name="wikiDocumentViewUrl" value="/onebusaway-webapp/p/%{documentName}.action" />`.
 
 ## OneBusAway Wiki Integration project
 
