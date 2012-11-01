@@ -27,3 +27,7 @@ Using the OneBusAway-NYC branch we have a demonstration system including the web
 # (In Development - Tampa)
 
 The Center for Urban Transportation at the University of South Florida is working on a [research project](http://www.nctr.usf.edu/2012/03/moving-america-on-transit-innovation-in-real-time-transit-information/), funded by the National Center for Transit Research, based on the OneBusAway project.
+
+# (In Development - Atlanta)
+
+Information coming soon...
