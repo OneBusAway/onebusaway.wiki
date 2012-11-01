@@ -165,7 +165,7 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 *Symptom* - When starting up Tomcat, you get memory-related exceptions such as "Caused by: java.lang.OutOfMemoryError: PermGen space".
 
 *Solution* - Tweak your Tomcat VM arguments:
-* In Eclipse, do this by double-clicking on the Tomcat entry in the Servers window (Window → Show View → Servers).  This should open up the Tomcat config window.  Click on the "Open launch configuration" link under the General Info tab, then click on the "Arguments" tab.  In the VM arguments window, add the following after the existing arguments:`-Xmx2000m -XX:MaxPermSize=128`.  You can up the memory sizes if you get the same error again.
+* In Eclipse, do this by double-clicking on the Tomcat entry in the Servers window (Window → Show View → Servers).  This should open up the Tomcat config window.  Click on the "Open launch configuration" link under the General Info tab, then click on the "Arguments" tab.  In the VM arguments window, add the following after the existing arguments:`-Xmx2000m -XX:MaxPermSize=128m`.  You can up the memory sizes if you get the same error again.
 * In a stand-alone Tomcat instance, do this by changing the `CATALINA_OPTS` environment variable in `bin/setenv.sh` or `bin\setenv.bat`. Refer to the chapter 'Configuring Tomcat' for your version of Tomcat for more information.
 
 ### Problem starting the QuickStart bundle with "annotations only supported at Java 5 compliance level or above"
