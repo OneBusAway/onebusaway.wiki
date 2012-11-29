@@ -213,6 +213,12 @@ Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=
 
 *Solution* - Eclipse occasionally loses touch with the Tomcat instance, especially if you try to rebuild the app while Tomcat is still started.  First, you need to clear the current Tomcat instance.  Do this by stopping the server, removing all webapps, and then right-click on Server node and do "Publish" without any webapps installed.  This will clean Tomcat (more [here](http://stackoverflow.com/questions/4919846/why-tomcat-server-location-property-is-greyed-in-eclipse) on this).  Then, in the Tomcat Server Config file change the Server Location to "Use Tomcat installation", instead of "Use workspace metadata" (more [here](http://ozinisle.blogspot.com/2011/12/error-starting-tomcat-server-in-eclipse.html)).
 
+### Can't add new REST API keys using the admin console in the main OBA webapp
+
+*Symptom* - You add a new API key via the admin console in the webapp and test it with the api-webapp REST API, but you get a "permission denied" response from the API.
+
+*Solution* - This can be a symptom resulting from having multiple HSQLDB databases, one for onebusaway-transit-data-federation-webapp, onebusaway-api-webapp, and onebusaway-webapp, which is required for HSQLDB databases according to limitations discussed [here] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide). The onebusaway-webappis inserting the keys into its HSQLDB instance, which is separate from the HSQLDB instance that onebusaway-api-webapp sees.  To support adding REST API keys via the webapp admin console, you'll need to use a database provider that supports simultaneous access by multiple webapps (i.e., onebusaway-webapp and onebusaway-api-webapp).  See the [Database Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Database-Guide) page for more information on using a different database provider such as MySQL with OneBusAway. 
+
 ### Hibernate complains that a duplicate key value violates unique constraints
 
 *Symptom* - After upgrading from a previous version, hibernate didnt update my DB schema, and now its complaining that duplicate key value violates unique constraint oba_nyc_raw_location_pkey.
