@@ -219,6 +219,12 @@ Caused by: javax.management.InstanceAlreadyExistsException: net.sf.ehcache:type=
 
 *Solution* - This can be a symptom resulting from having multiple HSQLDB databases, one for onebusaway-transit-data-federation-webapp, onebusaway-api-webapp, and onebusaway-webapp, which is required for HSQLDB databases according to limitations discussed [here] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide). The onebusaway-webappis inserting the keys into its HSQLDB instance, which is separate from the HSQLDB instance that onebusaway-api-webapp sees.  To support adding REST API keys via the webapp admin console, you'll need to use a database provider that supports simultaneous access by multiple webapps (i.e., onebusaway-webapp and onebusaway-api-webapp).  See the [Database Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Database-Guide) page for more information on using a different database provider such as MySQL with OneBusAway. 
 
+### On bundle/GTFS update for a OBA server, "Complete timetable" calendar in onebusaway-webapp is blank or has old dates
+
+*Symptom* - After updating OBA with new bundle info from new GTFS data, the "Complete timetable" calendar doesn't show any information on scheduled stops, or shows old information from the previous GTFS dataset.
+
+*Solution* - This can happen if you copy new bundle information into the server directory while the Tomcat instance for OBA is still running.  Tomcat retains file locks on some data that needs to be updated with a new bundle, and these files aren't updated if you copy in the new bundle info while Tomcat is running.  If this happens,  wipe the directory you’re using to build the transit bundle in, re-build the bundle, shut down Tomcat, and copy and overwrite the old server bundle folder with the new bundle info, and then startup Tomcat again.
+
 ### Hibernate complains that a duplicate key value violates unique constraints
 
 *Symptom* - After upgrading from a previous version, hibernate didnt update my DB schema, and now its complaining that duplicate key value violates unique constraint oba_nyc_raw_location_pkey.
