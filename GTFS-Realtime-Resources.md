@@ -13,6 +13,14 @@ We provide a number of libraries and tools for working with working with [GTFS-r
 * [**onebusaway-gtfs-realtime-munin-plugin**](https://github.com/OneBusAway/onebusaway-gtfs-realtime-munin-plugin/wiki) provides a [Munin](http://munin-monitoring.org/) plugin for logging information about a GTFS-realtime feed.
 * [**onebusaway-gtfs-realtime-nagios-plugin**](https://github.com/OneBusAway/onebusaway-gtfs-realtime-nagios-plugin/wiki) provides a [Nagios](http://www.nagios.org/) plugin for monitoring a GTFS-realtime feed:
 
+## Tutorials
+
+* A brief intro to GTFS-realtime and show how to produce a GTFS-realtime alerts feed: http://goo.gl/zS7ti
+* How to produce GTFS-realtime trip update and vehicle position feeds: http://goo.gl/y1er7
+* How to consume a GTFS-realtime feed, with a simple visualization of vehicle positions: http://goo.gl/odBJP
+* GTFS-realtime's place in the API ecosystem and using GTFS-realtime to power OneBusAway: http://goo.gl/eTaag
+* A number of other GTFS-realtime resources, including various adapters and plugins that work with the spec: http://goo.gl/onUpw
+
 ## Example Code
 
 We also provide a number of demonstration projects with example code designed to get your up and running with GTFS-realtime.
