@@ -105,3 +105,13 @@ We additionally release a few specific OneBusAway modules to the global Maven re
 
     cd target/checkout
     mvn -P oss-distribution,onebusaway-release -DperformRelease=true source:jar javadoc:jar deploy
+
+The current list of globally-released modules includes:
+* [onebusaway](https://github.com/OneBusAway/onebusaway)
+* [onebusaway-collections](https://github.com/OneBusAway/onebusaway-collections)
+* [onebusaway-csv-entities](https://github.com/OneBusAway/onebusaway-csv-entities)
+* [onebusaway-gtfs-modules](https://github.com/OneBusAway/onebusaway-gtfs-modules)
+* [onebusaway-cli](https://github.com/OneBusAway/onebusaway-cli)
+* [onebusaway-maven-skin](https://github.com/OneBusAway/onebusaway-maven-skin)
+
+You can also see what's actually made it into the public repository at [search.maven.org](http://search.maven.org/#search%7Cga%7C1%7Corg.onebusaway).
