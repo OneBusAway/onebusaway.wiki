@@ -115,3 +115,5 @@ The current list of globally-released modules includes:
 * [onebusaway-maven-skin](https://github.com/OneBusAway/onebusaway-maven-skin)
 
 You can also see what's actually made it into the public repository at [search.maven.org](http://search.maven.org/#search%7Cga%7C1%7Corg.onebusaway).
+
+The command above deploys the release artifacts to the Sonatype OSS staging repository at https://oss.sonatype.org/.  To complete the release, login to the Nexus repository management interface, select "Stating Repositories" and look for the recent `org.onebusaway` entry.  It should have the release artifacts (jar, javadoc, source) for the released module.  Assuming it all looks good, first **Close** the staging repository instance and then **Release** the staging repository.  Only then will the modules actually be released to the global Maven repository.
