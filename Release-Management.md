@@ -98,3 +98,10 @@ After performing a release, it's a good idea to stage the release documentation 
 When performing a Maven release, the `release:perform` step automatically checkouts the tagged release source code in the `target/checkout` directory and build the release binaries there.  Thus, it's usually a piece of cake to immediately deploy the site documentation from there as well.
 
 * TODO: Maybe building the release documentation and deploying it could be part of the release process automatically?  It seems like it should, but it doesn't happen by default.
+
+## Release Modules to Global Maven Repository
+
+We additionally release a few specific OneBusAway modules to the global Maven repository such that they can be imported right into projects without requiring the use of the OneBusAway-specific Maven repository.
+
+    cd target/checkout
+    mvn -P oss-distribution,onebusaway-release -DperformRelease=true source:jar javadoc:jar deploy
