@@ -12,12 +12,12 @@ The 'branding' branch of camsys/onebusaway-nyc introduces a new module, onebusaw
 
 Other issues:
 * All vehicles are treated as buses: camsys/onebusaway-nyc#5
+* `stop_id` and `stop_code` are assumed to be the same: camsys/onebusaway-nyc#6
+* "Show Subway" button on map: camsys/onebusaway-nyc#7
 * Agency names are not displayed
 * All routes are assumed to have both a `route_short_name` and a `route_long_name` (while the GTFS spec only requires one or the other)
 * Stop IDs are not disambiguated
-* `stop_id` and `stop_code` are assumed to be the same: camsys/onebusaway-nyc#6
 * Five-digit stop codes (exact match) mask ZIP code results
-* "Show Subway" button on map
 * Agency ID is hard-coded in sign mode; probably should just take an agency-and-id instead.
 
 About stop ID disambiguation:  If you enter a search query which results in more than one route match, you get a "Did you mean?" list.  If you enter a search query which results in more than one stop match, the UI dead-ends in `Sidebar.js` around line 600.  There are actually two separate issues here.  If an end-user manually enters a stop code which is used by more than one agency (which is, of course, a usability nightmare by itself), then we really do need to disambiguate.  However, when a stop search fires as a result of the user clicking on a route link in a stop popup, we should not show them a disambiguation list; instead, we should include the agency ID or some other context in the search so that we go straight to the results for the stop the user clicked on.
