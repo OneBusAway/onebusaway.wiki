@@ -14,7 +14,7 @@ Other issues:
 * All vehicles are treated as buses: camsys/onebusaway-nyc#5
 * `stop_id` and `stop_code` are assumed to be the same: camsys/onebusaway-nyc#6
 * "Show Subway" button on map: camsys/onebusaway-nyc#7
-* Agency names are not displayed
+* Agency names are not displayed: camsys/onebusaway-nyc#8
 * All routes are assumed to have both a `route_short_name` and a `route_long_name` (while the GTFS spec only requires one or the other)
 * Stop IDs are not disambiguated
 * Five-digit stop codes (exact match) mask ZIP code results
