@@ -11,11 +11,11 @@ The much larger task is making the OBANYC user interface suitable for generic de
 The 'branding' branch of camsys/onebusaway-nyc introduces a new module, onebusaway-nyc-acta-webapp, which removes most of the MTA branding, making it the bare minimum necessary for generic deployment.
 
 Other issues:
-* All vehicles are treated as buses
+* All vehicles are treated as buses: camsys/onebusaway-nyc#5
 * Agency names are not displayed
 * All routes are assumed to have both a `route_short_name` and a `route_long_name` (while the GTFS spec only requires one or the other)
 * Stop IDs are not disambiguated
-* `stop_id` and `stop_code` are assumed to be the same
+* `stop_id` and `stop_code` are assumed to be the same: camsys/onebusaway-nyc#6
 * Five-digit stop codes (exact match) mask ZIP code results
 * "Show Subway" button on map
 * Agency ID is hard-coded in sign mode; probably should just take an agency-and-id instead.
