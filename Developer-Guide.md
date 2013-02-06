@@ -25,17 +25,17 @@ Generally, we use the following technologies for development and project managem
 * [Apache Maven](http://maven.apache.org/) for managing the build.
 * [Eclipse](http://www.eclipse.org/) for working with code.  You are of course free to edit code any which way you like, but much of the documentation will be geared towards Eclipse.
 
-**NOTE:**  If you're thinking about making changes/improvements to the OneBusAway code, we **STRONGLY** recommend you create your own copy of the project on Github by creating a Github account, and then clicking the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page (or the page of the project you're interested in modifying).  This will make it easier for you to contribute any changes (via "Pull Requests") back to the main OBA project later.  See below for more on contributing changes.
+**NOTE:**  If you're thinking about making changes/improvements to the OneBusAway code, we **STRONGLY** recommend you create your own copy of the project on Github by creating a Github account, and then clicking the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page (or the page of the project you're interested in modifying).  This will make it easier for you to contribute any changes (via ["Pull Requests"](https://help.github.com/articles/using-pull-requests)) back to the main OBA project later.  See below for more on contributing changes.
 
 For specific instructions on importing OneBusAway projects into Eclipse, check out [[Import Source-Code into Eclipse|Importing-Source-Code-Into-Eclipse]]
 
 ## Contributing Changes
 
-As mentioned above, we recommend that you fork the main OBA project by clicking on the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page so you can use Github's Pull Request feature to submit changes.  More on pull requests and Github [here](https://help.github.com/articles/using-pull-requests).
+As mentioned above, we recommend that you fork the main OBA project by clicking on the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page so you can use Github's [Pull Request](https://help.github.com/articles/using-pull-requests) feature to submit changes.
 
 You can contribute code changes in a number of ways:
 
-* Send a GitHub Pull Request (preferred since it makes it easier to do code-reviews).
+* Send a GitHub [Pull Request](https://help.github.com/articles/using-pull-requests) (Preferred, since it makes it easier to do code-reviews).
 * Send a patch over the mailing list.
 
 When you are submitting code to OneBusAway, here are a few guidelines to go by:
