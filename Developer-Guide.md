@@ -1,6 +1,5 @@
 OneBusAway is open-source software, which means we'd love to have developers like you get involved by working with the code and contributing changes.  This document is a general guide to working with OneBusAway source-code.  Note that some individual OneBusAway projects and modules may have more specific developer documentation as well.
 
-
 ## Getting Help
 
 If you have trouble working with OneBusAway source-code, there are a couple of ways to get help. 
@@ -41,7 +40,8 @@ You can contribute code changes in a number of ways:
 
 When you are submitting code to OneBusAway, here are a few guidelines to go by:
 
-* If you're looking at fixing a few specific problems (e.g., to fix a bug), we suggest you create a Git `branch` in your repository for each specific fix (see [this page](https://openshift.redhat.com/community/wiki/github-workflow-for-submitting-pull-requests) for a general suggested process). 
+* If you're looking at fixing a few specific problems (e.g., to fix a bug), we suggest you create a Git `branch` in your repository for each specific fix.  This allows you to submit multiple pull requests at a time, and separates commits you don't want to share (on your master branch) with ones you do.  See [this page](https://openshift.redhat.com/community/wiki/github-workflow-for-submitting-pull-requests) for a general suggested process.
+* Try to keep your copy of OBA in sync with the main OBA repository.  This reduces the chance of conflicts between the two copies of code.  See the "Keeping updated" section on [this page](https://openshift.redhat.com/community/wiki/github-workflow-for-submitting-pull-requests) for details.
 * For each feature request, bug, or change, someone should create an issue in the GitHub issue tracker for the appropriate project.
 * For each commit to the repository, reference the issue number in the commit message.  Something like `Issue #5: Adding this cool feature`.  This will automatically link your commit to the issue and make it easier to track changes to the codebase.
 * Code style: check out the [[Code Style]] documentation for details on how configure your IDE to match the OneBusAway code-style conventions.  In general, try to match the existing code style when adding new code.
