@@ -26,7 +26,7 @@ Generally, we use the following technologies for development and project managem
 * [Apache Maven](http://maven.apache.org/) for managing the build.
 * [Eclipse](http://www.eclipse.org/) for working with code.  You are of course free to edit code any which way you like, but much of the documentation will be geared towards Eclipse.
 
-**NOTE:**  If you're thinking about making changes/improvements to the OneBusAway code, we **STRONGLY** recommend you create your own copy of the project on Github by creating a Github account, and then clicking the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page.  This will make it easier for you to contribute any changes back to the main OBA project later.
+**NOTE:**  If you're thinking about making changes/improvements to the OneBusAway code, we **STRONGLY** recommend you create your own copy of the project on Github by creating a Github account, and then clicking the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page.  This will make it easier for you to contribute any changes (via "Pull Requests") back to the main OBA project later.  If you're looking at fixing a few specific problems (e.g., to fix a bug), we suggest you create a Git `branch` in your repository for each specific fix.  More on pull requests and Github [here](https://help.github.com/articles/using-pull-requests).
 
 For specific instructions on importing OneBusAway projects into Eclipse, check out [[Import Source-Code into Eclipse|Importing-Source-Code-Into-Eclipse]]
 
