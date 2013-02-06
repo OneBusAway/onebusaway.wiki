@@ -26,15 +26,15 @@ Generally, we use the following technologies for development and project managem
 * [Apache Maven](http://maven.apache.org/) for managing the build.
 * [Eclipse](http://www.eclipse.org/) for working with code.  You are of course free to edit code any which way you like, but much of the documentation will be geared towards Eclipse.
 
-**NOTE:**  If you're thinking about making changes/improvements to the OneBusAway code, we **STRONGLY** recommend you create your own copy of the project on Github by creating a Github account, and then clicking the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page.  This will make it easier for you to contribute any changes (via "Pull Requests") back to the main OBA project later.  If you're looking at fixing a few specific problems (e.g., to fix a bug), we suggest you create a Git `branch` in your repository for each specific fix.  More on pull requests and Github [here](https://help.github.com/articles/using-pull-requests).
+**NOTE:**  If you're thinking about making changes/improvements to the OneBusAway code, we **STRONGLY** recommend you create your own copy of the project on Github by creating a Github account, and then clicking the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page.  This will make it easier for you to contribute any changes (via "Pull Requests") back to the main OBA project later.  If you're looking at fixing a few specific problems (e.g., to fix a bug), we suggest you create a Git `branch` in your repository for each specific fix (see [this page](https://openshift.redhat.com/community/wiki/github-workflow-for-submitting-pull-requests) for a general suggested process).  More on pull requests and Github [here](https://help.github.com/articles/using-pull-requests).
 
 For specific instructions on importing OneBusAway projects into Eclipse, check out [[Import Source-Code into Eclipse|Importing-Source-Code-Into-Eclipse]]
 
 ## Contributing Changes
 
-You can contribute code changes a in a number of ways:
+You can contribute code changes in a number of ways:
 
-* Send a GitHub pull request (slightly preferred since it makes it easier to do code-reviews).
+* Send a GitHub pull request (preferred since it makes it easier to do code-reviews).
 * Send a patch over the mailing list.
 
 When you are submitting code to OneBusAway, here are a few guidelines to go by:
