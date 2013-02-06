@@ -32,9 +32,7 @@ For specific instructions on importing OneBusAway projects into Eclipse, check o
 
 ## Contributing Changes
 
-As mentioned above, we recommend that you fork the main OBA project by clicking on the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page so you can use Github's Pull Request feature to submit changes.
-
-More on pull requests and Github [here](https://help.github.com/articles/using-pull-requests).
+As mentioned above, we recommend that you fork the main OBA project by clicking on the `Fork` button in the upper right-hand corner of the [`onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules/wiki) page so you can use Github's Pull Request feature to submit changes.  More on pull requests and Github [here](https://help.github.com/articles/using-pull-requests).
 
 You can contribute code changes in a number of ways:
 
