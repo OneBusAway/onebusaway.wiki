@@ -111,6 +111,7 @@ The current list of globally-released modules includes:
 * [onebusaway-collections](https://github.com/OneBusAway/onebusaway-collections)
 * [onebusaway-csv-entities](https://github.com/OneBusAway/onebusaway-csv-entities)
 * [onebusaway-gtfs-modules](https://github.com/OneBusAway/onebusaway-gtfs-modules)
+* [onebusaway-gtfs-realtime-api](https://github.com/OneBusAway/onebusaway-gtfs-realtime-api)
 * [onebusaway-cli](https://github.com/OneBusAway/onebusaway-cli)
 * [onebusaway-maven-skin](https://github.com/OneBusAway/onebusaway-maven-skin)
 
