@@ -7,10 +7,10 @@ To make the existing official OBA mobile apps aware of other cities, the apps wi
 ### Multi-Region App Implementation Status
 
 The status of the multi-region implementation for each app can be found at each of the tickets below:
-* iPhone - Github [issue 11](https://github.com/OneBusAway/onebusaway-iphone/issues/11)
-* Android - Github [issue 37](https://github.com/OneBusAway/onebusaway-android/issues/37)
-* Windows Phone - CodePlex [issue 19392](https://onebusawaywp7.codeplex.com/workitem/19392#)
-* Windows 8 - TBD
+* **iPhone** - Github [issue 11](https://github.com/OneBusAway/onebusaway-iphone/issues/11)
+* **Android** - Github [issue 37](https://github.com/OneBusAway/onebusaway-android/issues/37)
+* **Windows Phone** - CodePlex [issue 19392](https://onebusawaywp7.codeplex.com/workitem/19392#)
+* **Windows 8** - TBD
 
 ## Supporting “Multi-region" Apps
 
