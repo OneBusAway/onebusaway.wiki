@@ -36,9 +36,9 @@ We have designed this architecture to direct most user feedback to OBA Server Ad
 * Windows Phone - wp7@onebusaway.org
 * Windows 8 - onebusaway@outlook.com
 
-### App Developers - Access to API
+### App Developers - Regions REST API
 
-A REST API serving up multi-region data is hosted at the server `regions.onebusaway.org`.
+A Regions REST API serving up multi-region data is hosted at the server `regions.onebusaway.org`.
 
 The contents of the OBA Server Directory is served in both JSON and XML format at the URLs:
 
