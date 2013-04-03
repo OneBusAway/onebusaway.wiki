@@ -2,6 +2,8 @@ To support “multi-region” apps, we are using a “OBA Server Directory” ap
 
 We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that OBA Server admins can easily add their server information.
 
+For more information on the "multi-region" concept, please see the [Multi-Region page](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region).
+
 ### Field Definitions
 
 The following fields are defined for every OBA server instance included in the OBA Server Directory, so these fields will accessible by OBA mobile applications:
