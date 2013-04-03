@@ -4,7 +4,7 @@ Currently, the [official OneBusAway (OBA) Android, iPhone, and Windows Phone mob
 
 To make the existing official OBA mobile apps aware of other cities, the apps will need to be modified and re-deployed to support multiple “regions” - using this design Puget Sound will be one region, while Tampa another, etc.
 
-### Multi-Region App Implementation Status
+### Multi-Region Apps Status
 
 The status of the multi-region implementation for each app can be found at each of the tickets below:
 * **iPhone** - Github [issue 11](https://github.com/OneBusAway/onebusaway-iphone/issues/11)
