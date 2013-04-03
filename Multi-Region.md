@@ -1,5 +1,3 @@
-# OBA Server Directory and Mobile App Changes
-
 ## Background
 
 Currently, the [official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations) only function in Puget Sound with the original OBA deployment, onebusaway.org, using the REST API interface there - http://api.onebusaway.org/.  The official OBA mobile apps are all currently hard-coded to this URL.  The official OBA REST API documentation is available [online](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).
@@ -8,7 +6,7 @@ Currently, the [official OneBusAway (OBA) Android, iPhone, and Windows Phone mob
 
 To make the existing official OBA mobile apps aware of other cities, the apps will need to be modified and re-deployed to support multiple “regions” - using this design Puget Sound will be one region, while Tampa another, etc.
 
-## OBA Server Directory for “Multi-region Apps”
+## Supporting “Multi-region" Apps
 
 To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory.  This architecture design allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.
 
