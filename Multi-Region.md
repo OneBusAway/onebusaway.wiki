@@ -12,9 +12,9 @@ To make the existing official OBA mobile apps aware of other cities, the apps wi
 
 To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory.  This architecture design allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.
 
-This document is intended to define the fields available in the OBA Server Directory for each OBA server, and outline the expected responsibilities and actions of two groups:
-* **App Developers** - _More information on how mobile apps are expected to use this directory can be found in the “Mobile App Changes” section later in this document._
-* **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “Data Entry for OBA Server Admins” section later in this document._
+This document is intended to define the fields available in the OBA Server Directory for each OBA server, and outline the expected roles of two groups:
+* **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “OBA Server Admins - Data Entry and User Feedback” section later in this document._
+* **App Developers** - _More information on how mobile apps are expected to use this directory can be found in the “App Developers - Access to API" and "Existing Apps - Expected Changes” sections later in this document._
 
 ### Field Definitions
 
@@ -41,7 +41,7 @@ We propose that the following fields be defined for every OBA server instance in
 * **Supports_SIRI_Realtime_APIs?** - TRUE if this OBA instance supports using the SIRI Real-time APIs to find out real-time information about the transit system (e.g., how long until my bus arrives?), FALSE if it does not.  Valid values are only TRUE or FALSE.   If the value is TRUE, the field "SIRI Base URL" must be populated.  If the value is False, the field "SIRI Base URL" should NOT be populated.
 * **Active?** - TRUE if this OBA instance is active (i.e., it will respond to requests), and FALSE if this OBA instance is inactive (i.e., it will not respond to requests).
 
-### Data Entry for OBA Server Admins
+### OBA Server Admins - Data Entry and User Feedback
 
 We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that OBA Server admins can easily add their server information.
 
@@ -51,7 +51,13 @@ Please contact the OneBusAway Developers list (onebusaway-developers@googlegroup
 
 As an OBA Server Admin, you will need to give the existing official OBA apps access to your server by adding their API keys.  Additionally, you will likely want to distribute API keys to new apps that are being developer in your region.  Instructions for these two processes are found on the [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide).
 
-### Access for App Developers
+We have designed this architecture to direct most user feedback to OBA Server Admins, since reported issues are typically data-related.  If you receive user feedback that is related to the mobile app itself (e.g., it crashes on certain devices) you should forward this information to the respective mobile app developer:
+* iPhone - iphone-app@onebusaway.org
+* Android - android-app@onebusaway.org
+* Windows Phone - wp7@onebusaway.org
+* Windows 8 - onebusaway@outlook.com
+
+### App Developers - Access to API
 
 A REST API serving up multi-region data is hosted at the server `regions.onebusaway.org`.
 
@@ -332,7 +338,7 @@ No API keys are required to access the OBA Server Directory REST API.
         </data>
     </response>
 
-## Mobile App Changes
+## Existing Apps - Expected Changes
 
 There will need to be changes made to the existing Android, iPhone, and Windows Phone apps to access the OBA directory.  The following sub-sections outline the expected general behavior of the apps so the user experience is consistent over the multiple apps.
 
