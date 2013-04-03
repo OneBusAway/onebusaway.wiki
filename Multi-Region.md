@@ -18,7 +18,7 @@ To support “multi-region” apps, we are using a “OBA Server Directory” ap
 
 This document is intended to outline the expected roles of two groups:
 * **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “OBA Server Admins - Data Entry and User Feedback” section in this document._
-* **App Developers** - _More information on how mobile apps are expected to use this directory can be found in the “App Developers - Access to API" and "Existing Apps - Expected Changes” sections in this document._
+* **App Developers** - _More information on how mobile apps are expected to use this directory can be found in the “Regions REST API" and "Existing Apps - Expected Changes” sections in this document._
 
 ### OBA Server Admins - Data Entry and User Feedback
 
@@ -36,7 +36,7 @@ We have designed this architecture to direct most user feedback to OBA Server Ad
 * Windows Phone - wp7@onebusaway.org
 * Windows 8 - onebusaway@outlook.com
 
-### App Developers - Regions REST API
+### Regions REST API
 
 A Regions REST API serving up multi-region data is hosted at the server `regions.onebusaway.org`.
 
