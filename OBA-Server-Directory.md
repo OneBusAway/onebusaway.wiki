@@ -1,5 +1,7 @@
 To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory.  This architecture design allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.
 
+We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that OBA Server admins can easily add their server information.
+
 ### Field Definitions
 
 The following fields are defined for every OBA server instance included in the OBA Server Directory, so these fields will accessible by OBA mobile applications:
