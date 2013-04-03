@@ -14,7 +14,7 @@ This document is intended to outline the expected roles of two groups:
 * **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “OBA Server Admins - Data Entry and User Feedback” section in this document._
 * **App Developers** - _More information on how mobile apps are expected to use this directory can be found in the “App Developers - Access to API" and "Existing Apps - Expected Changes” sections in this document._
 
-### Directory Field Definitions
+#### Directory Field Definitions
 
 Please see the [OBA Server Directory page](https://github.com/OneBusAway/onebusaway/wiki/OBA-Server-Directory) for field definitions. 
 
