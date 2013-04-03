@@ -10,9 +10,9 @@ To make the existing official OBA mobile apps aware of other cities, the apps wi
 
 To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory.  This architecture design allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.
 
-This document is intended to define the fields available in the OBA Server Directory for each OBA server, and outline the expected roles of two groups:
-* **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “OBA Server Admins - Data Entry and User Feedback” section later in this document._
-* **App Developers** - _More information on how mobile apps are expected to use this directory can be found in the “App Developers - Access to API" and "Existing Apps - Expected Changes” sections later in this document._
+This document is intended to outline the expected roles of two groups:
+* **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “OBA Server Admins - Data Entry and User Feedback” section in this document._
+* **App Developers** - _More information on how mobile apps are expected to use this directory can be found in the “App Developers - Access to API" and "Existing Apps - Expected Changes” sections in this document._
 
 ### Directory Field Definitions
 
