@@ -1,10 +1,16 @@
-## Background
-
 Currently, the [official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations) only function in Puget Sound with the original OBA deployment, onebusaway.org, using the REST API interface there - http://api.onebusaway.org/.  The official OBA mobile apps are all currently hard-coded to this URL.  The official OBA REST API documentation is available [online](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).
 
 [New OBA server instances](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments) are emerging in cities such as New York, Tampa, and Atlanta, and these cities would also like to leverage the existing official OBA mobile apps and make them available to their riders.
 
 To make the existing official OBA mobile apps aware of other cities, the apps will need to be modified and re-deployed to support multiple “regions” - using this design Puget Sound will be one region, while Tampa another, etc.
+
+### Multi-Region App Implementation Status
+
+The status of the multi-region implementation for each app can be found at each of the tickets below:
+* iPhone - Github [issue 11](https://github.com/OneBusAway/onebusaway-iphone/issues/11)
+* Android - Github [issue 37](https://github.com/OneBusAway/onebusaway-android/issues/37)
+* Windows Phone - CodePlex [issue 19392](https://onebusawaywp7.codeplex.com/workitem/19392#)
+* Windows 8 - TBD
 
 ## Supporting “Multi-region" Apps
 
