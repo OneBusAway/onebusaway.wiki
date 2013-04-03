@@ -153,80 +153,48 @@ The contents of the OBA Server Directory is served in both JSON and XML format a
                                        latSpan: 0.68796117128,
                                        lon: -121.993246104,
                                        lonSpan: 0.784555996061
+                                    }
+                                  ],
+                          supportsObaDiscoveryApis: true,
+                          contactEmail: "contact@onebusaway.org",
+                          active: true,
+                          obaBaseUrl: "http://api.onebusaway.org/",
+                          id: 1,
+                          regionName: "Puget Sound"
+                       },
+                       {
+                          siriBaseUrl: "http://bustime.mta.info/api/",
+                          obaVersionInfo: "",
+                          supportsSiriRealtimeApis: true,
+                          language: "en_US",
+                          supportsObaRealtimeApis: false,
+                          bounds: [
+                                    {
+                                       lat: 40.707678,
+                                       latSpan: 0.4093900000000019,
+                                       lon: -74.01768100000001,
+                                       lonSpan: 0.4686659999999989
+                                    },
+                                    {
+                                       lat: 40.8192825,
+                                       latSpan: 0.228707,
+                                       lon: -73.89908199999999,
+                                       lonSpan: 0.23146799999999246
+                                    } 
+                                  ],
+                          supportsObaDiscoveryApis: true,
+                          contactEmail: "MTABusTime@mtahq.org",
+                          active: true,
+                          obaBaseUrl: "http://bustime.mta.info/",
+                          id: 2,
+                          regionName: "MTA New York"
+                       }
+                     ]
+              }
+    }
 
-}
+#### Sample Request (XML)
 
-],
+`http://regions.onebusaway.org/regions.xml`
 
-supportsObaDiscoveryApis: true,
-
-contactEmail: "contact@onebusaway.org",
-
-active: true,
-
-obaBaseUrl: "http://api.onebusaway.org/",
-
-id: 1,
-
-regionName: "Puget Sound"
-
-},
-
-{
-
-siriBaseUrl: "http://bustime.mta.info/api/",
-
-obaVersionInfo: "",
-
-supportsSiriRealtimeApis: true,
-
-language: "en_US",
-
-supportsObaRealtimeApis: false,
-
-bounds: [
-
-{
-
-lat: 40.707678,
-
-latSpan: 0.4093900000000019,
-
-lon: -74.01768100000001,
-
-lonSpan: 0.4686659999999989
-
-},
-
-{
-
-lat: 40.8192825,
-
-latSpan: 0.228707,
-
-lon: -73.89908199999999,
-
-lonSpan: 0.23146799999999246
-
-}
-
-],
-
-supportsObaDiscoveryApis: true,
-
-contactEmail: "MTABusTime@mtahq.org",
-
-active: true,
-
-obaBaseUrl: "http://bustime.mta.info/",
-
-id: 2,
-
-regionName: "MTA New York"
-
-}
-
-]
-
-}
-}
+#### Sample Response (XML)
