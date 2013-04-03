@@ -14,6 +14,8 @@ To support “multi-region” apps, we propose using a “OBA Server Directory�
 
 _More information on how mobile apps are expected to use this directory can be found in the “Mobile App Changes” section later in this document._
 
+_More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “Data Entry for OBA Server Admins” section later in this document._
+
 ### Field Definitions
 
 We propose that the following fields be defined for every OBA server instance included in the OBA Server Directory, so these fields will accessible by OBA mobile applications:
