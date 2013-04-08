@@ -36,7 +36,7 @@ We have designed this architecture to direct most user feedback to OBA Server Ad
 * Windows Phone - wp7@onebusaway.org
 * Windows 8 - onebusaway@outlook.com
 
-It should be noted that updates to the OBA Server Directory are **NOT** immediately reflected in the Regions REST API response (see the section "Multi-Region Administration" below).  It may take up to one week for mobile applications to be updated with new regional server information, and therefore we strongly suggest that OBA Server Admins have contingency plans in place for major changes to the server (e.g., actively maintain the original server address as long as possible if the URL changes to a new server name).  If there is an emergency and you require an change that must be immediately reflected in the mobile apps, please email the OneBusAway Developers list (onebusaway-developers@googlegroups.com) with this request.
+It should be noted that updates to the OBA Server Directory are **NOT** immediately reflected in the Regions REST API response.  It may take up to one week for mobile applications to be updated with new regional server information, and therefore we strongly suggest that OBA Server Admins have contingency plans in place for major changes to the server (e.g., actively maintain the original server address as long as possible if the URL changes to a new server name).  If there is an emergency and you require an change that must be immediately reflected in the mobile apps, please email the OneBusAway Developers list (onebusaway-developers@googlegroups.com) with this request.
 
 ### Regions REST API
 
