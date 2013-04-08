@@ -341,7 +341,7 @@ For example, the current Android app has a _Menu->Help->Email the Developer_ ite
 
 #### App Developer Contact Info
 
-Contact information for the app developer should only be accessible to end users through the respective App stores, in the portal where the app is downloaded.  Per the app store policies, a centralized contact email and website for each app must be listed here.  The website listed for each app should be http://www.onebusaway.org.
+Contact information for the app developer should only be accessible to end users through the respective App stores, in the portal where the app is downloaded.  Per the app store policies, a centralized contact email and website for each app must be listed here.  The website listed for each app should be http://onebusaway.org/.
 
 If the OBA server maintainer receives any feedback that is specific to the mobile app, they should forward this information to the respective mobile app developer:
 * iPhone - iphone-app@onebusaway.org
