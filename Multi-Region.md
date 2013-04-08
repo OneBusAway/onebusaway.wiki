@@ -73,7 +73,6 @@ No API keys are required to access the OBA Server Directory REST API.
                                        lon: 82.445851,
                                        lonSpan: 0.576357999999999
                                    }
-
                                   ],
                           supportsObaDiscoveryApis: true,
                           contactEmail: "barbeau@cutr.usf.edu",
