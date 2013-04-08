@@ -344,7 +344,7 @@ _Note that this section refers to manual feedback typed out by the user in a “
 
 When the user is inside the mobile app, only one set of contact information should be accessible to the user via a “Contact Us” button - the **Contact_Email** field from the OBA Server Directory.  This design ensures that most casual user feedback is directly to the OBA server maintainer for the selected region, and not the app developer.  
 
-For example, the current Android app has a _Menu->Help->Email the Developer_ item that sends the user to an Email activity with `android-app@onebusaway.org` in the _To_ field.  In the new multi-region design, the menu name would be changed to _Menu->Help->Contact Us_, and the email in the _To_ field would be the **Contact_Email** from the OBA Directory.
+For example, the current Android app has a _Menu->Help->Email the Developer_ item that sends the user to an Email activity with `android-app@onebusaway.org` in the _To_ field.  In the new multi-region design, the menu name would be changed to _Menu->Help->Contact Us_, and the email in the _To_ field would be the **contactEmail** value for the appropriate region from the Regions REST API response.
 
 #### App Developer Contact Info
 
