@@ -7,7 +7,7 @@ For more information on the "multi-region" concept, as well as sample requests a
 ### Field Definitions
 
 The following fields are defined for every OBA server instance included in the OBA Server Directory, so these fields will accessible by OBA mobile applications:
-* **Region_Name** - This is the general name of the region your OBA server handles. Mobile app users will be able to select your server and this will be the name of the server shown.  This value **MUST** be unique - it cannot be the same as any other OBA region Region_Name, as users would not be able to distinguish between the regions
+* **Region_Name** - This is the general name of the region your OBA server handles. Mobile app users will be able to select your server and this will be the name of the server shown.  This value **MUST** be unique - it cannot be the same as any other OBA region Region_Name, as users would not be able to distinguish between the regions.
 * **OBA_Version_Info** - This is the Maven version number of the onebusaway-application-modules suite (onebusaway-webapp, etc.) for this OBA server.  It is used for troubleshooting to trace possible differences in server behavior/responses due to internal software differences (even if the API definition is the same).  It is anticipated that another REST API method will be added to the OBA server software that will allow this information to be retrieved programmatically (See [this issue](https://github.com/OneBusAway/onebusaway-application-modules/issues/47))  _[Note that the <version> tag in the REST API response is used to track actual API definition changes, just like the other OBA REST API methods]_.  This field includes the following sub-elements:
   * `<version>0.9.1-SNAPSHOT</version>`
   * `<major>0</major>`
