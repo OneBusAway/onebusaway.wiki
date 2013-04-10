@@ -336,6 +336,10 @@ To handle this situation, the mobile app installation bundle is expected to incl
 
 To reduce the burden on mobile app developers and avoid spamming users with frequent app updates, this bundled file is **not** expected to be updated frequently (e.g., on every OBA Server Directory change).  Instead, the bundled file should be updated on every production release of an update to the mobile application.
 
+### Error Handling
+
+We do some validation server-side in an attempt to avoid outputting bad or incomplete region data via the Regions REST API.  However, OBA clients are **strongly** encouraged to implement their own error handling when processing the Regions REST API response to avoid presenting bad information to the end-user.  Suggested error handling includes graceful failures and user-readable error messages for empty region fields, bad latitudes or longitudes for Bounds, etc.
+
 ### Contact Info
 
 _Note that this section refers to manual feedback typed out by the user in a “Contact Us” context - automated feedback generated via the “Report Problem” menu options for trips and routes will automatically be directed to the current regional OBA server._
