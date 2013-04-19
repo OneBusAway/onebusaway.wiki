@@ -10,7 +10,7 @@ The status of the multi-region implementation for each app can be found at each 
 * **iPhone** - Github [issue 11](https://github.com/OneBusAway/onebusaway-iphone/issues/11)
 * **Android** - Github [issue 37](https://github.com/OneBusAway/onebusaway-android/issues/37)
 * **Windows Phone** - CodePlex [issue 19392](https://onebusawaywp7.codeplex.com/workitem/19392#)
-* **Windows 8** - TBD
+* **Windows 8** - In progress (private developer - project is not open-source)
 
 ## Supporting “Multi-region" Apps
 
