@@ -15,7 +15,7 @@ The following fields are defined for every OBA server instance included in the O
   * `<incremental>1</incremental>`
   * `<qualifier>SNAPSHOT</qualifier>`
   * `<commit>de91d05ef4bff7d22ef0b3bec8991625b3b2c797</commit>`
-* **OBA_Base_URL** - This is the root public base URL for the entry point of the Directory and real-time APIs of your OBA server (e.g., http://onebusaway.forest.usf.edu/api).  If this field contains a value, either (or both) "Supports_OBA_Discovery_APIs?" and "Supports_OBA_Realtime_APIs?" fields should be set to TRUE, depending on what the API supports.
+* **OBA_Base_URL** - This is the root public base URL for the entry point of the Directory and real-time APIs of your OBA server (e.g., http://onebusaway.forest.usf.edu/api).  The base URL should *ALWAYS* include the ending `/` - apps will append `api/where` to the given URL.  If this field contains a value, either (or both) "Supports_OBA_Discovery_APIs?" and "Supports_OBA_Realtime_APIs?" fields should be set to TRUE, depending on what the API supports.
 * **SIRI_Base_URL** - This is the root public base URL for the entry point of your SIRI real-time APIs (e.g., http://bustime.mta.info/api/).  If this field contains a value, ""Supports_SIRI_Realtime_APIs?"" should be set to TRUE.
 * **Bounds** - These are the geographic bounds of your OBA server. This partially matches the output of the `<agencyWithCoverage>` element from http://your.oba.server/api/where/agencies-with-coverage.xml?key=TEST.  See the [agencyWithCoverage doc](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/agencies-with-coverage.html) for more documentation on this method.  This field includes the following sub-elements:
   * `<lat>27.976910500000002</lat>`
