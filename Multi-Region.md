@@ -28,7 +28,7 @@ Tab 1 definitions how the above fields are mapped into spreadsheet cells (includ
 
 Please contact the OneBusAway Developers list (onebusaway-developers@googlegroups.com) to obtain permission to add your OBA server to this directory.
 
-As an OBA Server Admin, you will need to give the existing official OBA apps access to your server by adding their API keys.  Additionally, you will likely want to distribute API keys to new apps that are being developer in your region.  Instructions for these two processes are found on the [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide).
+As an OBA Server Admin, you will need to give the existing official OBA apps access to your server by adding their API keys.  Additionally, you will likely want to distribute API keys to new apps that are being developed in your region.  Instructions for these two processes are found on the [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide).
 
 We have designed this architecture to direct most user feedback to OBA Server Admins, since reported issues are typically data-related.  If you receive user feedback that is related to the mobile app itself (e.g., it crashes on certain devices) you should forward this information to the respective mobile app developer:
 * iPhone - iphone-app@onebusaway.org
