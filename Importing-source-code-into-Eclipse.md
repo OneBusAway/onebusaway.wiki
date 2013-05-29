@@ -10,15 +10,16 @@ Before getting started, you'll need to have a few Eclipse plug-ins installed to 
 
 Specifically, you'll need:
 
-* A git plugin - a popular choice is [EGit] (http://www.eclipse.org/egit/)
-* The Eclipse Maven plugin - [m2e] (http://www.eclipse.org/m2e/)
+* A git plugin—a popular choice is [EGit](http://www.eclipse.org/egit/)
+* The Eclipse Maven plugin—[m2e] (http://www.eclipse.org/m2e/)
+* The Maven SCM handler—refer to [this StackOverflow post](http://stackoverflow.com/questions/11707971/cant-install-maven-scm-handler-for-egit-for-juno) for tips on installing it in Juno
 * Maven Integration for WTP
   * Download from http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/
-  * Or install from the M2E Marketplace (Settings => Maven => Discovery => Open Catalog => Search for "wtp")
+  * Or install from the M2E Marketplace (*Settings* → *Maven* → *Discovery* → *Open Catalog* and search for "wtp")
 * To deploy the OBA webapp and see the main map-based webpage, you'll also need the [Google Web Toolkit plugins and SDK](https://developers.google.com/eclipse/docs/getting_started).  When installing in Eclipse, make sure you install the "Google Plugin for Eclipse", the "GWT Designer for GPE", and the "SDKs->Google Web Toolkit".
-* Web Standards Tools (WST) plugins - Part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/).  These plugins don't need to be installed if you're using the Java EE Developers version of Eclipse, since they're included by default.
+* Web Standards Tools (WST) plugins—Part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/).  These plugins don't need to be installed if you're using the Java EE Developers version of Eclipse, since they're included by default.
 
-You can use the normal Eclipse "Help->Install New Software..." process to install these plug-ins.
+You can use the normal Eclipse *Help* → *Install New Software...* process to install these plug-ins.
 
 ### Config
 
@@ -57,7 +58,7 @@ We recommend that you check it out to a folder close to the root of your hard dr
   * Select *Tags* → *onebusaway-application-modules-1.0.7* (or whatever)
   * Click *Checkout*
 
-8. Right-click the repository and select *Import Maven Projects...*.  (NOTE - As of Eclipse Juno, there is no longer a *Import Maven Projects...* option when right-clicking the repository.  Instead, do File->Import->Maven->Existing Maven Projects and select the Git download directory).
+8. In Eclipse Indigo, right-click the repository and select *Import Maven Projects...*.  In Eclipse Juno, there is no longer a *Import Maven Projects...* option when right-clicking the repository, so select *File* → *Import* → *Maven* → *Existing Maven Projects* and select the Git download directory, or just right-click the project and select the appropriate *Import...* option.
 
 9. Select the projects you want—you will probably want all of them. Optionally, add them to a working set. Click *Finish*.
 
