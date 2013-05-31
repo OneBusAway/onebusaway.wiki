@@ -12,7 +12,6 @@ Specifically, you'll need:
 
 * A git plugin—a popular choice is [EGit](http://www.eclipse.org/egit/)
 * The Eclipse Maven plugin—[m2e] (http://www.eclipse.org/m2e/)
-* The Maven SCM handler—refer to [this StackOverflow post](http://stackoverflow.com/questions/11707971/cant-install-maven-scm-handler-for-egit-for-juno) for tips on installing it in Juno
 * Maven Integration for WTP
   * Download from http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/
   * Or install from the M2E Marketplace (*Settings* → *Maven* → *Discovery* → *Open Catalog* and search for "wtp")
