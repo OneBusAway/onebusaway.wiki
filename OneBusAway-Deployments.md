@@ -28,9 +28,11 @@ Using the OneBusAway-NYC branch we have a demonstration system including the web
 
 The Center for Urban Transportation at the University of South Florida is working on a [research project](http://www.nctr.usf.edu/2012/03/moving-america-on-transit-innovation-in-real-time-transit-information/), funded by the National Center for Transit Research, based on the OneBusAway project.  An early version of the site is available at http://www.usf.edu/onebusaway, which provides real-time data for Hillsborough Area Regional Transit (HART) in Tampa, FL.  A GTFS-realtime feed is powering this OneBusAway instance, implemented in the [HART-GTFS-realtimeGenerator project](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki).   This software does the HART Orbital OrbCAD AVL-to-GTFS-realtime conversion, and is open-source on Github.  Full technical details on the Tampa OBA deployment are available on the [OBA Tampa wiki page](https://github.com/CUTR-at-USF/onebusaway-application-modules/wiki).
 
-# (In Development - Atlanta)
+# Atlanta
 
-Information coming soon...
+http://atlanta.onebusaway.org
+
+OneBusAway Atlanta was launched from the [Urban Transportation Information Lab (UTIL)](http://util.gatech.edu), run by Dr. Kari Watkins at [Georgia Tech](http://gatech.edu).  Near-term goals for this implementation are to include real-time information (schedules for those agencies without AVL) for multiple agencies within the Atlanta region including Cobb Community Transit, GRTA Xpress, GCT, CATS and shuttle operators (such as universities and the Atlantic Station shuttle).
 
 # (In Development - Bahia Blanca, Argentina)
 
