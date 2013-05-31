@@ -57,7 +57,7 @@ We recommend that you check it out to a folder close to the root of your hard dr
   * Select *Tags* → *onebusaway-application-modules-1.0.7* (or whatever)
   * Click *Checkout*
 
-8. In Eclipse Indigo, right-click the repository and select *Import Maven Projects...*.  In Eclipse Juno, there is no longer a *Import Maven Projects...* option when right-clicking the repository, so select *File* → *Import* → *Maven* → *Existing Maven Projects* and select the Git download directory, or just right-click the project and select the appropriate *Import...* option.
+8. In Eclipse Indigo, right-click the repository and select *Import Maven Projects...*.  In Eclipse Juno, there is no appropriate option when right-clicking the repository, so select *File* → *Import* → *Maven* → *Existing Maven Projects* and select the Git download directory.
 
 9. Select the projects you want—you will probably want all of them. Optionally, add them to a working set. Click *Finish*.
 
