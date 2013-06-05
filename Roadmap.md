@@ -1,5 +1,7 @@
 This page discusses the Roadmap for the near- and mid-term development and support of OneBusAway by the OneBusAway community.
 
+_Note: this Roadmap is currently under active discussion on the onebusaway-developers list, and may change in the future._
+
 # Introduction/Context
 
 To understand where we're going, it's important to understand how we got to where we are today.  Very briefly:
