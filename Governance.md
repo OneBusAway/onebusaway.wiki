@@ -1,6 +1,15 @@
-As the number of stakeholders who share a common interest in the future of OneBusAway continues to grow, it's important to establish some guidelines for the general governance of the project.
+As the number of stakeholders who share a common interest in the future of OneBusAway continues to grow, it's important to establish some guidelines for the general governance of the project. We want a governance structure that is light­weight, that doesn’t involve a lot of extra administrivia, but that gets the job done (in particular, that gives transit agencies contemplating using OneBusAway confidence in the project). The governance model should accommodate two different purposes:
 
-# Goals
+* furthering OneBusAway as a stable platform that transit agencies can use
+* providing a platform for additional research in transit traveler information systems
+
+We think these can be quite compatible -- there should be a stable core system, and experimental additions that build on it. When the experiments are successful and tested they can be added to the core. This will help keep the project vibrant, among other things.
+
+At the OneBusAway project meeting, held adjacent to TRB in Washington DC in January 2013, the group decided to move to a slightly more formal governance structure with a board of directors.  This is described in a [OneBusAway governance document](http://new.onebusaway.org/governance/OneBusAwayGovernance.pdf).  The current board members are (in alphabetical order) Sean Barbeau (University of South Florida), Alan Borning (University of Washington), De Meyers (Sound Transit), and Kari Watkins (Georgia Tech).  There are two additional slots awaiting members representing other transit agencies using OneBusAway.
+
+The rest of this document concerns how technical decisions are made.  Normally, these will continue to be made by the developers active on that part of the project, although ultimate authority rests with the board. In the longer term, there may be a number of separate technical projects (as with the Apache project), for example, for the server, the app for a particular mobile device, and so on; but for now, there is a single project, with the associated mailing list [https://groups.google.com/group/onebusaway-developers](https://groups.google.com/group/onebusaway-developers).
+
+# Technical Goals
 
 OneBusAway has one simple goal in mind:
 
@@ -16,9 +25,9 @@ We can hopefully achieve these goals through the guidelines described in the rem
 
 # Making Decisions
 
-There are lots of decisions that need to be made about the project at any given time.  Some may be uncontroversial ("should I fix this minor but annoying bug?").  Others might need more discussion ("We should rename the project to TwoBusesAway!").  OneBusAway follows a simple consensus-based decision making model.  When faced with a decision, the project stakeholders will have an open discussion on the developer mailing list and attempt to reach a consensus decision.  Consensus is typically reached when someone says "I think we've reached the following consensus on the issue..." and no one disagrees.
+There are lots of decisions that need to be made about the project at any given time.  Some may be uncontroversial ("should I fix this minor but annoying bug?").  Others might need more discussion ("We should convert all the server code to Python!").  OneBusAway follows a simple consensus-based decision making model for technical decisions.  When faced with a decision, the project stakeholders will have an open discussion on the developer mailing list and attempt to reach a consensus decision.  Consensus is typically reached when someone says "I think we've reached the following consensus on the issue..." and no one disagrees.
 
-There may be times when consensus cannot be reached on an issue.  In these situations, we will take a public vote among project members with commit access to reach a final decision.  Voting should only be used as a mechanism of last resort.  Most decisions should be made through consensus.
+There may be times when consensus cannot be reached on an issue.  In these situations, we will take a public vote among project members with commit access.  Voting should only be used as a mechanism of last resort.  Most decisions should be made through consensus.
 
 ## Changes to Governance
 
