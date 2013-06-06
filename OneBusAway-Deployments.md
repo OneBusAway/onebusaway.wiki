@@ -2,9 +2,9 @@ This page describes and links to the various OneBusAway deployments around the w
 
 # Puget Sound Region
 
-[http://onebusaway.org](http://onebusaway.org)
+[http://pugetsound.onebusaway.org](http://pugetsound.onebusaway.org)
 
-This is the original OneBusAway installation, for the Seattle/Puget Sound region.  It accepts data from all of the transit operators in the area, but at this time is hosted/supported/maintained by the University of Washington.  It uses the core OneBusAway code/modules only.
+This is the original OneBusAway installation, for the Seattle/Puget Sound region, which provides real-time data for several of the transit operators in the area.  As of June 2013, it has transitioned to being hosted and maintained by [Sound Transit](http://soundtransit.org), one of the regional agencies, after being at the University of Washington for the first 5 years of its life.  It uses the core OneBusAway code/modules only.
 
 
 # New York City
