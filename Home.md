@@ -4,7 +4,7 @@ The goal of OneBusAway is to improve the usability of public transit.  To help a
 
 ## What's Happening with the OneBusAway Project?
 
-The open source OneBusAway project is in a period of flux as it grows beyond the initial Puget Sound implementation to New York City and other places.  Please see the page [[explaining the relationship|OneBusAway and OneBusAway NYC]] of the OneBusAway and OneBusAway-NYC projects to see what's going on, and also see the [[RoadMap]] to read about what's planned.
+The open source OneBusAway project started with an initial deployment in the Puget Sound region of Washington State, then was extended for the OneBusAway-NYC deployment in New York, and is now also available in Atlanta, Tampa, and Detroit. At the OneBusAway project meeting, held adjacent to TRB in Washington DC in January 2013, the group decided to move to a slightly more formal governance structure with a board of directors. This is described in a [OneBusAway governance document](http://new.onebusaway.org/governance/OneBusAwayGovernance.pdf). Also see the page [[explaining the relationship|OneBusAway and OneBusAway NYC]] of the OneBusAway and OneBusAway-NYC projects, and the [[RoadMap]] to read about other plans.
 
 ## For Agencies and Users wanting to run OneBusAway
 
@@ -30,7 +30,7 @@ All current and potential developers should use the [[RoadMap]].
 
 ## For Puget Sound Riders
 
-OneBusAway got its start as a set of tools for riders of a number of transit agencies in the Puget Sound region of the state of Washington, USA.  See [http://onebusaway.org/](http://onebusaway.org/) to get started.
+OneBusAway got its start as a set of tools for riders of a number of transit agencies in the Puget Sound region of the state of Washington, USA.  See [http://pugetsound.onebusaway.org/](http://pugetsound.onebusaway.org/) to get started.
 
 ## For Puget Sound Developers wanting to use OneBusAway data
 
