@@ -27,11 +27,7 @@ We can hopefully achieve these goals through the guidelines described in the rem
 
 There are lots of decisions that need to be made about the project at any given time.  Some may be uncontroversial ("should I fix this minor but annoying bug?").  Others might need more discussion ("We should convert all the server code to Python!").  OneBusAway follows a simple consensus-based decision making model for technical decisions.  When faced with a decision, the project stakeholders will have an open discussion on the developer mailing list and attempt to reach a consensus decision.  Consensus is typically reached when someone says "I think we've reached the following consensus on the issue..." and no one disagrees.
 
-There may be times when consensus cannot be reached on an issue.  In these situations, we will take a public vote among project members with commit access.  Voting should only be used as a mechanism of last resort.  Most decisions should be made through consensus.
-
-## Changes to Governance
-
-Decisions about changing the governance of OneBusAway will be made using the same process for making any other decision on the project, as described above.  If we need to make a decision about a change in the way we make decisions, hopefully the universe will not explode.
+There may be times when consensus cannot be reached on an issue.  In these situations, the board will make a decision, after consulting with all the relevant stakeholders.  However, whenever possible technical decisions should be made through consensus.
 
 # Communication
 
