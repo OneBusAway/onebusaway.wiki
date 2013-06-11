@@ -8,9 +8,9 @@ To make the existing official OBA mobile apps aware of other cities, the apps wi
 
 The status of the multi-region implementation for each app can be found at each of the tickets below:
 * **iPhone** - Github [issue 11](https://github.com/OneBusAway/onebusaway-iphone/issues/11)
-* **Android** - Github [issue 37](https://github.com/OneBusAway/onebusaway-android/issues/37)
+* **Android** - in Alpha testing - see [this OBA dev thread](https://groups.google.com/forum/?fromgroups#!topic/onebusaway-developers/GmteSlCGQP4) for how to join test group.
 * **Windows Phone** - CodePlex [issue 19392](https://onebusawaywp7.codeplex.com/workitem/19392#)
-* **Windows 8** - In progress (private developer - project is not open-source)
+* **Windows 8** - in Alpha testing - Multiregion version is live on [Windows Store](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7), but unadvertised
 
 ## Supporting “Multi-region" Apps
 
@@ -369,7 +369,7 @@ We are not proposing any changes to existing methods of the [main OBA REST API](
 
 Since a [Google Doc spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) is used for OBA Server Directory data entry, we need a defined process to update the Regions REST API response with changes to the OBA Server Directory content.
 
-[A Python "OBA Server Directory Serialization Script"](https://github.com/paulcwatts/onebusaway-multiregion-support) is used to read the CSV output of the OBA Server Directory Google Doc and write it to separate JSON and XML files, which are the files that are retrieved by mobile apps from the Regions REST API request URLs.
+[A Python "OBA Server Directory Serialization Script"](https://github.com/OneBusAway/onebusaway-multiregion-support) is used to read the CSV output of the OBA Server Directory Google Doc and write it to separate JSON and XML files, which are the files that are retrieved by mobile apps from the Regions REST API request URLs.
 
 Here's the process for updating the Regions REST API response, using the above-mentioned script:
 
