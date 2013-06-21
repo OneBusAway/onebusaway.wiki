@@ -1,8 +1,8 @@
-Currently (May 2013), the official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps only function in Puget Sound with the original OBA deployment, onebusaway.org, using the REST API interface there - http://api.onebusaway.org/.  The official OBA mobile apps are all currently hard-coded to this URL.
+Historically, the official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps have only functioned in Puget Sound with the original OBA deployment, onebusaway.org, using the REST API interface there - http://api.onebusaway.org/.
 
 [New OBA server instances](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments) are emerging in cities such as New York, Tampa, and Atlanta, and these cities would also like to leverage the existing official OBA mobile apps and make them available to their riders.
 
-To make the existing official OBA mobile apps aware of other cities, the apps will need to be modified and re-deployed to support multiple “regions” - using this design Puget Sound will be one region, while Tampa another, etc.
+To make the existing official OBA mobile apps aware of other cities, the apps are in the process of being modified and re-deployed to support multiple “regions” - using this design Puget Sound will be one region, while Tampa another, etc.
 
 *Note - if you're interested in how multiple areas of Puget Sound (e.g., King County Metro, Sound Transit) are supported within the Puget Sound OneBusAway instance, see the [OBA Puget Sound Architecture page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Architecture)*
 
@@ -13,6 +13,8 @@ The status of the multi-region implementation for each app can be found below:
 * **Android** - in Alpha testing via test group on Google Play - See [this OBA dev thread](https://groups.google.com/forum/?fromgroups#!topic/onebusaway-developers/GmteSlCGQP4) for how to join test group.
 * **Windows Phone** - CodePlex [issue 19392](https://onebusawaywp7.codeplex.com/workitem/19392#)
 * **Windows 8** - in Alpha testing - Multiregion version is live on [Windows Store](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7), but unadvertised as "multiregion"
+
+Interested in testing these new apps?  See our Multi-Region Testing page for instructions.
 
 ## Supporting “Multi-region" Apps
 
