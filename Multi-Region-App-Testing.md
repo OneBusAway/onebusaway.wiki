@@ -10,11 +10,12 @@ Preferred method - Enroll in the official Android test program:
 * First, join the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers).
 * Then, make sure you are logged into your browser with the Google Account that you use on your phone (e.g., log into Gmail in your  browser with your account).
 * After you've logged into your browser with the Google Account you use on your phone, click on the following link - [Enroll in OBA Android Testing](https://play.google.com/apps/testing/com.joulespersecond.seattlebusbot).  You'll be prompted with a button to opt in to receiving test versions of OneBusAway Android.
-* Finally, go to the [OneBusAway Android Google Play listing](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot) on your phone or via the above testing enroll page.  You should see a new update available.  Download and install it!  If there are newer test versions released in the futire, you'll also get prompted to download those just like a normal app update.
+* Finally, go to the [OneBusAway Android Google Play listing](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot) on your phone or via the above testing enroll page.  You should see a new update available.  Download and install it!
+* If there are newer test versions released in the future, you'll automatically get prompted to download it just like a normal app update.
 
 Secondary method - Download the file directly to your phone:
 * If the above process doesn't work, you can also click on the following link from your Android phone to download and install the file directly to your phone - https://s3.amazonaws.com/oba-android/apks/SeattleBusBot-v1.6.0a1.apk
-* However, note that you won't get new updates of early versions using this method.
+* However, note that you won't get new updates of early versions using this method and will need to revisit this site to see if a new version has been posted.
 
 ## Windows 8
 
