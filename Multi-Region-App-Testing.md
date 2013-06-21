@@ -1,12 +1,23 @@
 This page has instructions for how to download and install the new multi-region apps on your device.
 
-**WARNING** - These apps are still in Alpha/Beta stages of testing, and likely still contain bugs.  If you're not ok with that, please use the existing apps on the respective app stores!  Also, please report any bugs that you find in the multi-region versions via the internal bug reporting features of the app, or on the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers).
+**WARNING** - These apps are still in early Alpha/Beta stages of testing, and likely still contain bugs.  If you're not ok with that, please use the existing apps on the respective app stores!  
+
+Please report any bugs that you find in the multi-region apps via the internal bug reporting features of the app, or on the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers).
 
 ## Android
+
+Preferred method:
+* First, join the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers).
+* Then, make sure you are logged into your browser with the Google Account that you use on your phone (e.g., log into Gmail in your  browser with your account).
+* After you've logged into your browser with the Google Account you use on your phone, click on the following link - [Enroll in OBA Android Testing](https://play.google.com/apps/testing/com.joulespersecond.seattlebusbot).  You'll be prompted with a button to opt in to receiving test versions of OneBusAway Android.
+* Finally, go to the [OneBusAway Android Google Play listing](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot) on your phone.  You should see a new update available.  Download and install it!  If there are newer test versions released, you'll also get prompted to download those just like a normal app update.
+
+Secondary method:
+* If the above process doesn't work, you can also click on the following link from your Android phone to download and install the file directly to your phone - https://s3.amazonaws.com/oba-android/apks/SeattleBusBot-v1.6.0a1.apk
+* However, note that you won't get new updates of early versions using this method.
 
 ## Windows 8
 
 ## iPhone
 
 ## Windows Phone
-
