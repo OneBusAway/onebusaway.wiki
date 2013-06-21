@@ -1,6 +1,6 @@
 This page has instructions for downloading and installing the new [OneBusAway Multi-Region](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) apps on your device.  Supported regions are Puget Sound, Tampa, and Atlanta.
 
-**WARNING** - These apps are still in early Alpha/Beta stages of testing, and likely still contain bugs.  If you're not ok with that, please use the existing apps on the respective app stores!  
+**WARNING** - These apps are in early Alpha/Beta stages of testing, and likely still contain bugs.  If you're not ok with that, please use the existing apps on the respective app stores!  
 
 Please report any bugs that you find in the multi-region apps via the internal bug reporting features of the app, or on the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers).
 
