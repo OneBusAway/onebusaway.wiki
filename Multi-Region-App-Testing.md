@@ -6,7 +6,7 @@ Please report any bugs that you find in the multi-region apps via the internal b
 
 ## Android
 
-Preferred method - Enroll in the official Android test program:
+Preferred method - Enroll in the official Android test program for OneBusAway:
 * First, join the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers).
 * Then, make sure you are logged into your browser with the Google Account that you use on your phone (e.g., log into Gmail in your  browser with your account).
 * After you've logged into your browser with the Google Account you use on your phone, click on the following link - [Enroll in OBA Android Testing](https://play.google.com/apps/testing/com.joulespersecond.seattlebusbot).  You'll be prompted with a button to opt in to receiving test versions of OneBusAway Android.
