@@ -18,6 +18,14 @@ Secondary method - Download the file directly to your phone:
 
 ## Windows 8
 
+Just download the normal Windows 8 app from the [Windows 8 store](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7).
+
+That's it!  Its already multi-region, but we're still keeping that quiet until testing is finished!
+
 ## iPhone
 
+Nothing available yet
+
 ## Windows Phone
+
+Nothing available yet
