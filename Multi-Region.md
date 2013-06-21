@@ -1,6 +1,6 @@
-Historically, the official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps have only functioned in Puget Sound with the original OBA deployment, onebusaway.org, using the REST API interface there - http://api.onebusaway.org/.
+Historically, the official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps have only functioned in Puget Sound with the original OBA deployment, onebusaway.org.
 
-[New OBA server instances](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments) are emerging in cities such as New York, Tampa, and Atlanta, and these cities would also like to leverage the existing official OBA mobile apps and make them available to their riders.
+[New OBA server instances](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments) are emerging in cities such as Tampa, Atlanta, and New York, and these cities would also like to leverage the existing official OBA mobile apps and make them available to their riders.
 
 To make the existing official OBA mobile apps aware of other cities, the apps are in the process of being modified and re-deployed to support multiple “regions” - using this design Puget Sound will be one region, while Tampa another, etc.
 
