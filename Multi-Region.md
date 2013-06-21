@@ -14,7 +14,7 @@ The status of the multi-region implementation for each app can be found below:
 * **Windows Phone** - CodePlex [issue 19392](https://onebusawaywp7.codeplex.com/workitem/19392#)
 * **Windows 8** - in Alpha testing - Multiregion version is live on [Windows Store](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7), but unadvertised as "multiregion"
 
-Interested in testing these new apps?  See our Multi-Region Testing page for instructions.
+Interested in testing these new apps?  See our [Multi-Region Testing page](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region-App-Testing) for instructions.
 
 ## Supporting “Multi-region" Apps
 
