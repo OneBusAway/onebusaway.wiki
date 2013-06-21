@@ -6,6 +6,8 @@ Please report any bugs that you find in the multi-region apps via the internal b
 
 ## Android
 
+<img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-Android.png" width="87" height="87" align=left/>
+
 Preferred method - Enroll in the official Android test program for OneBusAway:
 * First, join the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers).
 * Then, make sure you are logged into your browser with the Google Account that you use on your phone (e.g., log into Gmail in your  browser with your account).
@@ -19,14 +21,20 @@ Secondary method - Download the file directly to your phone:
 
 ## Windows 8
 
+<img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-WindowsPhone7.png" width="87" height="87" align=left/>
+
 Just download the normal Windows 8 app from the [Windows 8 store](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7).
 
 That's it!  The app is already multi-region, but we're keeping that quiet until testing is finished!
 
 ## iPhone
 
+<img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-iPhone.png" width="87" height="87" align=left/>
+
 Nothing available yet
 
 ## Windows Phone
+
+<img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-WindowsPhone7.png" width="87" height="87" align=left/>
 
 Nothing available yet
