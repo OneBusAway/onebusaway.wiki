@@ -19,7 +19,7 @@ Secondary method - Download the file directly to your phone:
 * If the above process doesn't work, you can also click on the following link from your Android phone to download and install the file directly to your phone - https://s3.amazonaws.com/oba-android/apks/SeattleBusBot-v1.6.0a1.apk
 * However, using this method you won't get new updates of early versions and you will need to revisit this site to see if a new file version has been posted.
 
-## Windows 8
+## Windows 8 (Desktops and Tablets)
 
 <img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-WindowsPhone7.png" width="87" height="87" align=left/>
 
@@ -33,7 +33,7 @@ That's it!  The app is already multi-region, but we're keeping that quiet until 
 
 Nothing available yet
 
-## Windows Phone
+## Windows Phone (Mobile Phones)
 
 <img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-WindowsPhone7.png" width="87" height="87" align=left/>
 
