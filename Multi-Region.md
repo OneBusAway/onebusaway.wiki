@@ -18,7 +18,7 @@ Interested in testing these new apps?  See our [Multi-Region App Testing page](h
 
 ## Supporting “Multi-region" Apps
 
-To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory (please see the [OBA Server Directory page](https://github.com/OneBusAway/onebusaway/wiki/OBA-Server-Directory) for more information about the directory contents, including field definitions).  The contents of this directory is made available to mobile apps via a Regions API.  
+To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory (please see the [OBA Server Directory page](https://github.com/OneBusAway/onebusaway/wiki/OBA-Server-Directory) for more information about the directory contents, including field definitions).  The contents of this directory is made available to mobile apps via the Regions API.  
 
 This architecture allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.  
 
@@ -52,7 +52,7 @@ It should be noted that updates to the OBA Server Directory are **NOT** immediat
 
 ### Regions REST API
 
-A Regions REST API serving up multi-region data is hosted at the server `regions.onebusaway.org`.
+The Regions REST API serving up multi-region data is hosted at the server `regions.onebusaway.org`.
 
 The contents of the OBA Server Directory is served in both JSON and XML format at the URLs:
 
