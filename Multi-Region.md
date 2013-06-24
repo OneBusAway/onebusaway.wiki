@@ -1,8 +1,8 @@
 Historically, the official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps have only functioned in Puget Sound with the original OBA deployment, onebusaway.org.
 
-[New OBA server instances](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments) are emerging in cities such as Tampa, Atlanta, and New York, and these cities would also like to leverage the existing official OBA mobile apps and make them available to their riders.
+[New OBA server instances](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments) are emerging in cities such as Tampa, Atlanta, and New York, and these cities would also like to make the existing official OBA mobile apps available to their riders.
 
-To make the existing official OBA mobile apps aware of other cities, the apps are in the process of being modified and re-deployed to support multiple “regions” - using this design Puget Sound will be one region, while Tampa another, etc.
+To make the existing official OBA mobile apps aware of other cities, the apps are in the process of being modified to support multiple “regions” - using this design Puget Sound will be one region, while Tampa another, etc.
 
 *Note - if you're interested in how multiple areas of Puget Sound (e.g., King County Metro, Sound Transit) are supported within the Puget Sound OneBusAway instance, see the [OBA Puget Sound Architecture page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Architecture)*
 
@@ -18,7 +18,15 @@ Interested in testing these new apps?  See our [Multi-Region App Testing page](h
 
 ## Supporting “Multi-region" Apps
 
-To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory.  This architecture design allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.  Please see the [OBA Server Directory page](https://github.com/OneBusAway/onebusaway/wiki/OBA-Server-Directory) for more information about the directory contents, including field definitions.
+To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory (please see the [OBA Server Directory page](https://github.com/OneBusAway/onebusaway/wiki/OBA-Server-Directory) for more information about the directory contents, including field definitions).  The contents of this directory is made available to mobile apps via a Regions API.  
+
+This architecture allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.  
+
+Here is a typical use case of the Regions API that allows an OBA mobile app to serve users in multiple regions:
+
+![OBA Multiregion Architecture](https://docs.google.com/drawings/d/1ViCq8Vw-0pqYeKqjtN43LrdzB94IudxNKkO_mbNtD-Q/pub?w=959&h=713)
+
+Google Doc Drawing for above image is [here](https://docs.google.com/drawings/d/1ViCq8Vw-0pqYeKqjtN43LrdzB94IudxNKkO_mbNtD-Q/edit?usp=sharing).
 
 This document is intended to outline the expected roles of two groups:
 * **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “OBA Server Admins - Data Entry and User Feedback” section in this document._
