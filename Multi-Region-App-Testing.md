@@ -8,14 +8,14 @@ Please report any bugs that you find in the multi-region apps via the internal b
 
 <img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-Android.png" width="87" height="87" align=left/>
 
-Preferred method - Enroll in the official Android test program for OneBusAway:
+**Preferred method** - Enroll in the official Android test program for OneBusAway:
 * First, join the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers).
 * Then, make sure you are logged into your browser with the Google Account that you use on your phone (e.g., log into Gmail in your  browser with your account).
 * After you've logged into your browser with the Google Account you use on your phone, click on the following link - [Enroll in OBA Android Testing](https://play.google.com/apps/testing/com.joulespersecond.seattlebusbot).  You'll be prompted with a button to opt in to receiving test versions of OneBusAway Android.
 * Finally, go to the [OneBusAway Android Google Play listing](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot).  You should see a new update available.  Download and install it!
 * If there are new test versions released in the future, you'll automatically get prompted to download the new version just like a normal app update!
 
-Secondary method - Download the file directly to your phone:
+**Secondary method** - Download the file directly to your phone:
 * If the above process doesn't work, you can also click on the following link from your Android phone to download and install the file directly to your phone - https://s3.amazonaws.com/oba-android/apks/SeattleBusBot-v1.6.0a1.apk
 * However, using this method you won't get new updates of early versions and you will need to revisit this site to see if a new file version has been posted.
 
