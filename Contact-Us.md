@@ -16,4 +16,4 @@ We have a number of mailing lists for asking questions about OneBusAway.  Mailin
 OneBusAway developers occasionally hang out at `#onebusaway` on FreeNode.
 ## Other
 
-If one of the mailing lists isn't appropriate for your question, you can always send us an email at contact@onebusaway.org.
+If one of the mailing lists isn't appropriate for your question, you can always send us an email at info@onebusaway.org.
