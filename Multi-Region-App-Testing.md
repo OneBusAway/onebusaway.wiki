@@ -37,4 +37,14 @@ Nothing available yet
 
 <img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-WindowsPhone7.png" width="87" height="87" align=left/>
 
-Nothing available yet
+The Windows Phone app .xap file can be downloaded here:
+ 
+http://sdrv.ms/13KEgMH
+ 
+Here are instructions on how to sideload apps to your phone:
+ 
+1) You have to register your phone for development. Instructions can be found here:
+http://msdn.microsoft.com/en-us/library/windowsphone/develop/ff769508(v=vs.105).aspx
+ 
+2) You can use any of the methods on this FAQ to deploy the app to your phone:
+http://msdn.microsoft.com/en-US/library/windowsphone/develop/ff402565(v=vs.105).aspx#BKMK_tool
