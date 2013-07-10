@@ -158,9 +158,9 @@ No API keys are required to access the OBA Server Directory REST API.
                                     }
                                   ],
                           supportsObaDiscoveryApis: true,
-                          contactEmail: "contact@onebusaway.org",
+                          contactEmail: "onebusaway@soundtransit.org",
                           active: true,
-                          obaBaseUrl: "http://api.onebusaway.org/",
+                          obaBaseUrl: "http://api.pugetsound.onebusaway.org/",
                           id: 1,
                           regionName: "Puget Sound"
                        },
@@ -291,9 +291,9 @@ No API keys are required to access the OBA Server Directory REST API.
                         </bound>
                     </bounds>
                     <supportsObaDiscoveryApis>true</supportsObaDiscoveryApis>
-                    <contactEmail>contact@onebusaway.org</contactEmail>
+                    <contactEmail>onebusaway@soundtransit.org</contactEmail>
                     <active>true</active>
-                    <obaBaseUrl>http://api.onebusaway.org/</obaBaseUrl>
+                    <obaBaseUrl>http://api.pugetsound.onebusaway.org/</obaBaseUrl>
                     <id>1</id>
                     <regionName>Puget Sound</regionName>
                 </region>
