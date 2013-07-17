@@ -28,7 +28,7 @@ Google Doc Drawing for above image is [here](https://docs.google.com/drawings/d/
 
 This architecture allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.  
 
-Here is a more detailed use case and protocol of mobile device interacting with the Regions API to discover servers and retrieve information from regional servers:
+Here is a more detailed use case and protocol of a mobile device interacting with the Regions API to discover and retrieve information from regional servers:
 
 ![OBA Multiregion Protocol](https://docs.google.com/drawings/d/1ViCq8Vw-0pqYeKqjtN43LrdzB94IudxNKkO_mbNtD-Q/pub?w=959&h=713)
 
