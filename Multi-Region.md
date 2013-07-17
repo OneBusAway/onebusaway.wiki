@@ -20,11 +20,17 @@ Interested in testing these new apps?  See our [Multi-Region App Testing page](h
 
 To support “multi-region” apps, we are using a “OBA Server Directory” approach, where a list of OBA servers will be maintained in a centralized directory (please see the [OBA Server Directory page](https://github.com/OneBusAway/onebusaway/wiki/OBA-Server-Directory) for more information about the directory contents, including field definitions).  The contents of this directory is made available to mobile apps via the Regions API.  
 
+Here is a high-level view of the architecture, including the mobile app, Regions API, and OneBusAway regional servers:
+
+![OBA Multiregion Architecture](https://docs.google.com/drawings/d/1s0ov5ZSR_VmRgw4rtyOfM-Ct_Pni_Fw27P-aikQutLk/pub?w=616&h=443)
+
+Google Doc Drawing for above image is [here](https://docs.google.com/drawings/d/1s0ov5ZSR_VmRgw4rtyOfM-Ct_Pni_Fw27P-aikQutLk/edit?usp=sharing).
+
 This architecture allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.  
 
 Here is a typical use case of the Regions API that allows an OBA mobile app to serve users in multiple regions:
 
-![OBA Multiregion Architecture](https://docs.google.com/drawings/d/1ViCq8Vw-0pqYeKqjtN43LrdzB94IudxNKkO_mbNtD-Q/pub?w=959&h=713)
+![OBA Multiregion Protocol](https://docs.google.com/drawings/d/1ViCq8Vw-0pqYeKqjtN43LrdzB94IudxNKkO_mbNtD-Q/pub?w=959&h=713)
 
 Google Doc Drawing for above image is [here](https://docs.google.com/drawings/d/1ViCq8Vw-0pqYeKqjtN43LrdzB94IudxNKkO_mbNtD-Q/edit?usp=sharing).
 
