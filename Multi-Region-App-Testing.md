@@ -55,5 +55,5 @@ http://msdn.microsoft.com/en-US/library/windowsphone/develop/ff402565(v=vs.105).
 
 1) Contact the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers) and say that you're interested in testing the OneBusAway Windows Phone app.  Either include your Microsoft account email address (e.g., xxxxxxx@hotmail.com) that you are logged into your Windows Phone with, or include a contact email or phone number where you can be reached for this information.
 
-2) After your Microsoft account is registered as a beta tester, download the beta version from this link:
+2) After your Microsoft account is registered as a beta tester, download the beta version from this link on your Windows Phone:
 http://www.windowsphone.com/s?appid=04206c1c-5a27-476a-8b37-77f3b4726950
