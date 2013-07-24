@@ -37,6 +37,8 @@ Nothing available yet
 
 <img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-WindowsPhone7.png" width="87" height="87" align=left/>
 
+**Method 1** - Sideload the Windows Phone app on your phone (requires a Windows Developer Account):
+
 The Windows Phone app .xap file can be downloaded here:
  
 http://sdrv.ms/13KEgMH
@@ -48,3 +50,10 @@ http://msdn.microsoft.com/en-us/library/windowsphone/develop/ff769508(v=vs.105).
  
 2) You can use any of the methods on this FAQ to deploy the app to your phone:
 http://msdn.microsoft.com/en-US/library/windowsphone/develop/ff402565(v=vs.105).aspx#BKMK_tool
+
+**Method 2** - Register your Microsoft Phone account with the Windows Phone developer to receive access to a beta version.
+
+1) Contact the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers) and say that you're interested in testing the OneBusAway Windows Phone app.  Either include your Microsoft account email address (e.g., xxxxxxx@hotmail.com) that you are logged into your Windows Phone with, or include a contact email or phone number where you can be reached for this information.
+
+2) After your Microsoft account is registered as a beta tester, download the beta version from this link:
+http://www.windowsphone.com/s?appid=04206c1c-5a27-476a-8b37-77f3b4726950
