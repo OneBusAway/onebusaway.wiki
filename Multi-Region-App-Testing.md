@@ -17,6 +17,7 @@ Please report any bugs that you find in the multi-region apps via the internal b
 
 **Secondary method** - Download the file directly to your phone:
 * If the above process doesn't work, you can also click on the following link from your Android phone to download and install the file directly to your phone - https://s3.amazonaws.com/oba-android/apks/SeattleBusBot-v1.6.0a1.apk
+* Note that you'll need to allow the installation of apps from "Unknown Sources" (i.e., not Google Play).  This can typically be enabled via "Settings->Applications->Unknown Sources" or "Settings->Security->Unknown Sources"
 * However, using this method you won't get new updates of early versions and you will need to revisit this site to see if a new file version has been posted.
 
 ## Windows 8 (Desktops and Tablets)
@@ -37,7 +38,14 @@ Nothing available yet
 
 <img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-WindowsPhone7.png" width="87" height="87" align=left/>
 
-**Method 1** - Sideload the Windows Phone app on your phone (requires a Windows Developer Account):
+**Preferred method** - Register your Microsoft Phone account with the Windows Phone developer to receive access to a beta version.
+
+1) Contact the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers) and say that you're interested in testing the OneBusAway Windows Phone app.  Either include your Microsoft account email address (e.g., xxxxxxx@hotmail.com) that you are logged into your Windows Phone with, or include a contact email or phone number where you can be reached for this information.
+
+2) After your Microsoft account is registered as a beta tester, download the beta version from this link on your Windows Phone:
+http://www.windowsphone.com/s?appid=04206c1c-5a27-476a-8b37-77f3b4726950
+
+**Secondary method - for developers only** - Sideload the Windows Phone app on your phone (requires a Windows Developer Account):
 
 The Windows Phone app .xap file can be downloaded here:
  
@@ -50,10 +58,3 @@ http://msdn.microsoft.com/en-us/library/windowsphone/develop/ff769508(v=vs.105).
  
 2) You can use any of the methods on this FAQ to deploy the app to your phone:
 http://msdn.microsoft.com/en-US/library/windowsphone/develop/ff402565(v=vs.105).aspx#BKMK_tool
-
-**Method 2** - Register your Microsoft Phone account with the Windows Phone developer to receive access to a beta version.
-
-1) Contact the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers) and say that you're interested in testing the OneBusAway Windows Phone app.  Either include your Microsoft account email address (e.g., xxxxxxx@hotmail.com) that you are logged into your Windows Phone with, or include a contact email or phone number where you can be reached for this information.
-
-2) After your Microsoft account is registered as a beta tester, download the beta version from this link on your Windows Phone:
-http://www.windowsphone.com/s?appid=04206c1c-5a27-476a-8b37-77f3b4726950
