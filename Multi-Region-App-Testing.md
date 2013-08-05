@@ -24,7 +24,7 @@ That's it!  The app is already multi-region!
 
 <img src="http://wiki.onebusaway.org/bin/download/Main/Tools/Tool-iPhone.png" width="87" height="87" align=left/>
 
-Nothing available yet - [current status](https://github.com/OneBusAway/onebusaway-iphone/issues/11)
+Nothing available yet
 
 ## Windows Phone (Mobile Phones)
 
