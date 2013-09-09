@@ -12,7 +12,7 @@ The multi-region versions of all the official OBA apps (iPhone, Android, Windows
 
 ## Supporting “Multi-region" Apps
 
-To support “multi-region” apps, we are using a centralized “OBA Server Directory” directory to hold a list of OBA servers (please see the [OBA Server Directory page](https://github.com/OneBusAway/onebusaway/wiki/OBA-Server-Directory) for more information about the directory contents, including field definitions).  The contents of this directory is made available to mobile apps via a "Regions API".  
+To support “multi-region” apps, we are using a centralized [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=0) to hold a list of OBA servers.  The contents of this directory is made available to mobile apps via the "Regions API".  
 
 Here is a high-level view of the architecture, including the mobile app, Regions API, and OneBusAway regional servers:
 
