@@ -38,7 +38,7 @@ We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs
 
 Tab 1 definitions how the above fields are mapped into spreadsheet cells (including required formatting of the data for each field), and Tab 2 contains the actual data.
 
-Please contact the [OneBusAway Developers list](https://groups.google.com/forum/#!forum/onebusaway-developers) (onebusaway-developers@googlegroups.com) to obtain permission to add your OBA server to this directory.
+Please contact the [OneBusAway Developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) (onebusaway-developers@googlegroups.com) to obtain permission to add your OBA server to this directory.
 
 As an OBA Server Admin, you will need to give the existing official OBA apps access to your server by adding their API keys.  Additionally, you will likely want to distribute API keys to new apps that are being developed in your region.  Instructions for these two processes are found on the [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide).
 
