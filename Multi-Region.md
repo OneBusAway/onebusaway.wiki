@@ -8,7 +8,7 @@ To make the existing official OBA mobile apps aware of other cities, the apps ar
 
 ### Multi-Region Apps Status
 
-The multi-region versions of all the official OBA apps (iPhone, Android, Windows Phone, Windows 8) have been launched!  Simply download the apps from their respective app stores to use them in any supported city.
+The multi-region versions of all the official OBA apps (iPhone, Android, Windows Phone, Windows 8/RT) have been launched!  Simply download the apps from their respective app stores to use them in any supported city.
 
 ## Supporting “Multi-region" Apps
 
