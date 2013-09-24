@@ -27,7 +27,7 @@ If you can provide the required schedule and real-time data inputs necessary to 
   * [The OneBusAway Quick-Start Module](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start)
   * [The OneBusAway Application Suite Documentation](https://github.com/OneBusAway/onebusaway-application-modules/wiki)
 
-## OneBusAway Multi-region Apps
+## OneBusAway Apps
 
 Want to make the OneBusAway iPhone, Android, Windows Phone, and Windows 8/RT apps available in your city?  After you've set up a OneBusAway server, the [multi-region initiative](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) makes this simple!  Check out the section on the multi-region page for [OneBusAway Server Administrators](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region#oba-server-admins---data-entry-and-user-feedback) for information on adding your server to the [OneBusAway Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) for the multi-region apps.
 
