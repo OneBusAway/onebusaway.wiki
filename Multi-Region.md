@@ -328,9 +328,9 @@ No API keys are required to access the OBA Server Directory REST API.
         </data>
     </response>
 
-## Existing Apps - Expected Changes
+## Multi-region Apps
 
-There will need to be changes made to the existing Android, iPhone, and Windows Phone apps to access the OBA directory.  The following sub-sections outline the expected general behavior of the apps so the user experience is consistent over the multiple apps.
+The following sub-sections outline the expected general behavior of multi-region OneBusAway apps so the user experience is consistent over the multiple apps.
 
 ### Expected behavior
 
@@ -360,8 +360,6 @@ _Note that this section refers to manual feedback typed out by the user in a “
 
 When the user is inside the mobile app, only one set of contact information should be accessible to the user via a “Contact Us” button - the `contactEmail` field from the Regions REST API response.  This design ensures that most casual user feedback is directly to the OBA server maintainer for the selected region, and not the app developer.  
 
-For example, the current Android app has a _Menu->Help->Email the Developer_ item that sends the user to an Email activity with `android-app@onebusaway.org` in the _To_ field.  In the new multi-region design, the menu name would be changed to _Menu->Help->Contact Us_, and the email in the _To_ field would be the `contactEmail` value for the appropriate region from the Regions REST API response.
-
 #### App Developer Contact Info
 
 Contact information for the app developer should only be accessible to end users through the respective App stores, in the portal where the app is downloaded.  Per the app store policies, a centralized contact email and website for each app must be listed here.  The website listed for each app should be: 
@@ -372,10 +370,6 @@ If the OBA server maintainer receives any feedback that is specific to the mobil
 * Android - android-app@onebusaway.org
 * Windows Phone - wp7@onebusaway.org
 * Windows 8 - onebusaway@outlook.com
-
-### Backwards compatibility
-
-We are not proposing any changes to existing methods of the [main OBA REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).  Therefore, the current versions of the OBA Android, iPhone, and Windows Phone apps will continue to operate in Puget Sound.  Similarly, after Puget Sound users update to the new multi-region version of the apps, Puget Sound will be a supported region in the app and changes will be transparent to the user.  The only visible change to the user would be if their location cannot be identified, in which case they would be presented with a list of supported regions - Puget Sound would be available on this list, and other supported regions (e.g., Tampa, Atlanta) would be listed as well.
 
 ## Multi-Region Administration - Updating the Regions REST API response
 
