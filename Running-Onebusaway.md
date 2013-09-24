@@ -1,6 +1,4 @@
-OneBusAway is used in a number of places these days, including the original http://onebusaway.org/ in Seattle.  We are often asked about expanding http://onebusaway.org/ to other cities.  We are pretty busy just keeping things here in Seattle, so we have no immediate plans to expand OneBusAway to other cities in the US or beyond.
-
-However, we make OneBusAway open-source so that others might more easily use OneBusAway on their own.  This model has proven successful with [independent OneBusAway deployments in several cities](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments).
+OneBusAway is used in a number of places these days, including the original http://onebusaway.org/ in Seattle.  We make OneBusAway open-source so that others can easily deploy their own real-time information system.  This model has proven successful with [independent OneBusAway deployments in several cities](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments).
 
 Here we describe the issues involved in bringing OneBusAway to your own city.
 
