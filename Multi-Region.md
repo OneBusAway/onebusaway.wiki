@@ -364,8 +364,8 @@ Contact information for the app developer should only be accessible to end users
 If the OBA server maintainer receives any feedback that is specific to the mobile app, they should forward this information to the respective mobile app developer:
 * iPhone - iphone-app@onebusaway.org
 * Android - android-app@onebusaway.org
-* Windows Phone - wp7@onebusaway.org
-* Windows 8 - onebusaway@outlook.com
+* Windows Phone - windows-phone-app@onebusaway.org
+* Windows 8 - windows-app@onebusaway.org
 
 ## Multi-Region Administration - Updating the Regions REST API response
 
