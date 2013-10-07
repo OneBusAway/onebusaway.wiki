@@ -85,7 +85,7 @@ No API keys are required to access the OBA Server Directory REST API.
                                    }
                                   ],
                           supportsObaDiscoveryApis: true,
-                          contactEmail: "barbeau@cutr.usf.edu",
+                          contactEmail: "onebusaway@gohart.org",
                           active: true,
                           obaBaseUrl: "http://api.tampa.onebusaway.org/api",
                           id: 0,
