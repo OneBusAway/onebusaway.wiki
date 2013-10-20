@@ -40,6 +40,24 @@ Also, please be sure to change the configuration to take any ports into account 
 </bean>
 ~~~
 
+## Serving Wiki content without XWiki
+
+If it is inconvenient to run a standalone XWiki server, and the added functionality of XWiki is not needed, it is possible to use onebusaway-webapp itself to serve pages from the local filesystem.
+
+~~~
+<bean id="wikiDocumentService" class="org.onebusaway.wiki.file.FileWikiDocumentServiceImpl">
+    <property name="documentDirectory" value="/srv/www/oba/wiki/" />
+</bean>
+  
+<bean id="wikiRenderingService" class="org.onebusaway.wiki.xwiki.impl.XWikiRenderingServiceImpl">
+    <property name="wikiDocumentViewUrl" value="/p/%{documentName}.action" />
+    <property name="wikiAttachmentUrl" value="/p/%{documentName}@%{attachmentName}!attachment.action" />
+</bean>
+
+Set the `documentDirectory` path to point to a local directory (which must be accessible to Tomcat).  Files in this directory which are marked up with XWiki markup and named with a `.wiki` extension will be served automatically.  There is no caching, so changes are reflected as soon as they are made on the filesystem.
+
+~~~
+
 ## OneBusAway Wiki Integration project
 
 onebusaway-wiki-integration
