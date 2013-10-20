@@ -53,10 +53,10 @@ If it is inconvenient to run a standalone XWiki server, and the added functional
     <property name="wikiDocumentViewUrl" value="/p/%{documentName}.action" />
     <property name="wikiAttachmentUrl" value="/p/%{documentName}@%{attachmentName}!attachment.action" />
 </bean>
+~~~
 
 Set the `documentDirectory` path to point to a local directory (which must be accessible to Tomcat).  Files in this directory which are marked up with XWiki markup and named with a `.wiki` extension will be served automatically.  There is no caching, so changes are reflected as soon as they are made on the filesystem.
 
-~~~
 
 ## OneBusAway Wiki Integration project
 
