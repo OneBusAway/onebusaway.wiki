@@ -42,7 +42,7 @@ Also, please be sure to change the configuration to take any ports into account 
 
 ## Serving Wiki content without XWiki
 
-If it is inconvenient to run a standalone XWiki server, and the added functionality of XWiki is not needed, it is possible to use onebusaway-webapp itself to serve pages from the local filesystem.
+If it is inconvenient to run a standalone XWiki server, and the added functionality of the XWiki frontend is not needed, it is possible to use onebusaway-webapp itself to serve pages from the local filesystem.
 
 ~~~
 <bean id="wikiDocumentService" class="org.onebusaway.wiki.file.FileWikiDocumentServiceImpl">
