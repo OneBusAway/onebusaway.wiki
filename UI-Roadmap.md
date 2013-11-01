@@ -24,8 +24,8 @@ Other issues:
 * Five-digit stop codes (exact match) mask ZIP code results from the geocoder.
   * The existing data structure does not let us return both an exact stop match and a geocoder suggestion to the UI; not feasible to fix.
 * Non-realtime arrivals not displayed in the UI or exposed in the SIRI API.
-  * This is a contentious issue, but in any event the behavior of the legacy OBA UI is to show scheduled arrivals when realtime data are not available.  Some agencies may not be able to deploy AVL any time soon, and for them we need to offer a configurable option to show scheduled arrivals in the UI.
+  * This is a contentious issue, but in any event the behavior of the legacy OBA UI is to show scheduled arrivals when realtime data are not available.  Some agencies may not be able to deploy AVL any time soon, and for them we need to offer a configurable option to show scheduled arrivals in the UI.  There is a rough implementation of this in kurtraschke/onebusaway-nyc#421d0c
 * Geocoder for OBANYC mobile UI
-  * The OBANYC webapp uses the same geocoder implementation for the desktop and mobile user interfaces.  This poses a problem for users who intend to use the Google Maps geocoder, because it can't be used for the mobile UI (where results are not displayed on a map), but there's no way (currently) to specify distinct geocoder implementations for each UI.
+  * The OBANYC webapp uses the same geocoder implementation for the desktop and mobile user interfaces.  This poses a problem for users who intend to use the Google Maps geocoder (without an enterprise Maps license), because it can't be used for the mobile UI (where results are not displayed on a map), but there's no way (currently) to specify distinct geocoder implementations for each UI.
 * SMS text in desktop UI
  * The SMS shortcode is now configurable, but some deployments may not be using SMS at all, so the whole thing needs to be configurable.
