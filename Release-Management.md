@@ -17,46 +17,48 @@ You'll need commit privileges on the OneBusAway Git repository for the module yo
 
 You'll need a couple of entries in your `~/.m2/settings.xml` Maven settings file.
 
-    <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
-                          http://maven.apache.org/xsd/settings-1.0.0.xsd">
-      <profiles>
-        <profile>
-          <id>onebusaway-release</id>
-          <properties>
-            <gpg.passphrase>########</gpg.passphrase>
-          </properties>
-        </profile>
-        <profile>
-          <id>oss-distribution</id>
-          <properties>
-            <distribution_id>sonatype-nexus-staging</distribution_id>
-            <distribution_name>Sonatype Nexus Release Repository</distribution_name>
-            <distribution_url>http://oss.sonatype.org/service/local/staging/deploy/maven2/</distribution_url>
-            <snapshot_distribution_id>sonatype-nexus-snapshots</snapshot_distribution_id>
-            <snapshot_distribution_name>Sonatype Nexus Snapshots Repository</snapshot_distribution_name>
-          </properties>
-        </profile>
-      </profiles>
-      <servers>
-        <server>
-          <id>sonatype-nexus-staging</id>
-          <username>contact_onebusaway</username>
-          <password>########</password>
-        </server>
-        <server>
-          <id>nexus.onebusaway.org-releases</id>
-          <username>deployment</username>
-          <password>########</password>
-        </server>
-        <server>
-          <id>developer.onebusaway.org</id>
-          <username>dev</username>
-          <privateKey>path/to/id_rsa</privateKey>
-        </server>
-      </servers>
-    </settings>
+```xml
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                      http://maven.apache.org/xsd/settings-1.0.0.xsd">
+  <profiles>
+    <profile>
+      <id>onebusaway-release</id>
+      <properties>
+        <gpg.passphrase>########</gpg.passphrase>
+      </properties>
+    </profile>
+    <profile>
+      <id>oss-distribution</id>
+      <properties>
+        <distribution_id>sonatype-nexus-staging</distribution_id>
+        <distribution_name>Sonatype Nexus Release Repository</distribution_name>
+        <distribution_url>http://oss.sonatype.org/service/local/staging/deploy/maven2/</distribution_url>
+        <snapshot_distribution_id>sonatype-nexus-snapshots</snapshot_distribution_id>
+        <snapshot_distribution_name>Sonatype Nexus Snapshots Repository</snapshot_distribution_name>
+      </properties>
+    </profile>
+  </profiles>
+  <servers>
+    <server>
+      <id>sonatype-nexus-staging</id>
+      <username>contact_onebusaway</username>
+      <password>########</password>
+    </server>
+    <server>
+      <id>nexus.onebusaway.org-releases</id>
+      <username>deployment</username>
+      <password>########</password>
+    </server>
+    <server>
+      <id>developer.onebusaway.org</id>
+      <username>dev</username>
+      <privateKey>path/to/id_rsa</privateKey>
+    </server>
+  </servers>
+</settings>
+```
 
 This does a couple of things:
 
