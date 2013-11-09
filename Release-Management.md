@@ -68,6 +68,11 @@ This does a couple of things:
 * Specifies the username and password for the [OneBusAway Maven repository](http://nexus.onebusaway.org/ )
 * Specifies the username and ssh private key for accessing the http://developer.onebusaway.org/ server for deploying site documentation.
 
+To complete your configuration, you will need the following from another OBA maintainer:
+* Release passwords (GPG, nexus.onebusaway.org, sonatype-nexus-staging)
+* GPG key for signing releases
+* OnebusAway SSH Private Key
+
 ### GPG Key
 
 We sign our Maven releases with a GPG key so that others can verify that they really came from us.  You'll need both the OneBusAway public and private key.  Once you have them, you import them into your GPG keystore with the following commands:
