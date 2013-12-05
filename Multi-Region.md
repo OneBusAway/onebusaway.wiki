@@ -56,22 +56,27 @@ The Regions REST API serving up multi-region data is hosted at the server `regio
 
 The contents of the OBA Server Directory is served in both JSON and XML format at the URLs:
 
-* http://regions.onebusaway.org/regions.json
+* http://regions.onebusaway.org/regions-v3.json
 
-* http://regions.onebusaway.org/regions.xml
+* http://regions.onebusaway.org/regions-v3.xml
 
 No API keys are required to access the OBA Server Directory REST API.
 
+#### Release notes
+
+* **v3 - (.../regions-v3.json, .../regions-v3.xml)** - Dec. 5, 2013 - Added experimental servers.  To use this API, apps must screen out regions with `experimental` set to false by default, and provide the user a setting to "opt-in" to using experimental regions.
+* **v2 - (.../regions.json, .../regions.xml)** - April 3, 2013 - Initial release of the Regions API.  Apps that do not screen out experimental regions should continue to use this API until they support a user option to opt-in to support experimental servers.
+
 #### Sample Request (JSON)
 
-`http://regions.onebusaway.org/regions.json`
+`http://regions.onebusaway.org/regions-v3.json`
 
 #### Sample Response(JSON)
 
     {
         code: 200,
         text: "OK",
-        version: 2,
+        version: 3,
         data: {
                list: [
                       {
@@ -79,6 +84,7 @@ No API keys are required to access the OBA Server Directory REST API.
                           obaVersionInfo: "1.0.8-SNAPSHOT|1|0|8|SNAPSHOT|677fd69e95aa20551bfa5e13c11bd02a2558ffe3",
                           supportsSiriRealtimeApis: false,
                           language: "en_US",
+                          twitterUrl: "http://mobile.twitter.com/OBA_tampa",
                           supportsObaRealtimeApis: true,
                           bounds: [
                                    {
@@ -90,9 +96,12 @@ No API keys are required to access the OBA Server Directory REST API.
                                   ],
                           supportsObaDiscoveryApis: true,
                           contactEmail: "onebusaway@gohart.org",
+                          stopInfoUrl: null,
                           active: true,
+                          facebookUrl: "",
                           obaBaseUrl: "http://api.tampa.onebusaway.org/api",
                           id: 0,
+                          experimental: false,
                           regionName: "Tampa"
                       },
                       {
@@ -100,6 +109,7 @@ No API keys are required to access the OBA Server Directory REST API.
                           obaVersionInfo: "",
                           supportsSiriRealtimeApis: false,
                           language: "en_US",
+                          twitterUrl: "http://mobile.twitter.com/oba_pugetsound",
                           supportsObaRealtimeApis: true,
                           bounds: [
                                    {
@@ -159,9 +169,12 @@ No API keys are required to access the OBA Server Directory REST API.
                                   ],
                           supportsObaDiscoveryApis: true,
                           contactEmail: "onebusaway@soundtransit.org",
+                          stopInfoUrl: "http://stopinfo.pugetsound.onebusaway.org",
                           active: true,
+                          facebookUrl: "https://www.facebook.com/pages/OneBusAway/216091804930",
                           obaBaseUrl: "http://api.pugetsound.onebusaway.org/",
                           id: 1,
+                          experimental: false,
                           regionName: "Puget Sound"
                        },
                        {
@@ -169,6 +182,7 @@ No API keys are required to access the OBA Server Directory REST API.
                           obaVersionInfo: "",
                           supportsSiriRealtimeApis: true,
                           language: "en_US",
+                          twitterUrl: "http://mobile.twitter.com/nyctbusstop",
                           supportsObaRealtimeApis: false,
                           bounds: [
                                     {
@@ -186,10 +200,56 @@ No API keys are required to access the OBA Server Directory REST API.
                                   ],
                           supportsObaDiscoveryApis: true,
                           contactEmail: "MTABusTime@mtahq.org",
+                          stopInfoUrl: null,
                           active: true,
+                          facebookUrl: "https://www.facebook.com/pages/MTA-New-York-City-Transit/232635164606",
                           obaBaseUrl: "http://bustime.mta.info/",
                           id: 2,
+                          experimental: false,
                           regionName: "MTA New York"
+                       },
+                      {
+                          siriBaseUrl: http://oba.mobilitylab.org/nextgen/api/,
+                          obaVersionInfo: "1.1.11-SNAPSHOT|1|1|11|SNAPSHOT|70fe470458e6b54078e567e0f008a161938a7468",
+                          supportsSiriRealtimeApis: true,
+                          language: "en_US",
+                          twitterUrl: "https://mobile.twitter.com/mobilitylabteam",
+                          supportsObaRealtimeApis: true,
+                          bounds: [
+                                   {
+                                       lat: 39.1922654372773,
+                                       latSpan: 0.19698666650759833,
+                                       lon: -76.7851586402455,
+                                       lonSpan: 0.23177524413500805
+                                    },
+                                    {
+                                       lat: 37.187614999999994,
+                                       latSpan: 0.13692999999999955,
+                                       lon: -80.41169,
+                                       lonSpan: 0.08337999999999113
+                                    },
+                                    {
+                                       lat: 38.8941925,
+                                       latSpan: 0.06883300000000503,
+                                       lon: -77.0180425,
+                                       lonSpan: 0.10683699999999874
+                                    },
+                                    {
+                                       lat: 39.0963510360948,
+                                       latSpan: 0.23640594282640137,
+                                       lon: -76.7502984250321,
+                                       lonSpan: 0.35456249746140145
+                                    }
+                                  ],
+                          supportsObaDiscoveryApis: true,
+                          contactEmail: "paul.mackie@mobilitylab.org",
+                          stopInfoUrl: null,
+                          active: true,
+                          facebookUrl: "https://www.facebook.com/218056428212495",
+                          obaBaseUrl: "http://oba.mobilitylab.org/",
+                          id: 4,
+                          experimental: true,
+                          regionName: "Washington, D.C. (beta)"
                        }
                      ]
               }
@@ -197,21 +257,22 @@ No API keys are required to access the OBA Server Directory REST API.
 
 #### Sample Request (XML)
 
-`http://regions.onebusaway.org/regions.xml`
+`http://regions.onebusaway.org/regions-v3.xml`
 
 #### Sample Response (XML)
 
     <response>
-        <version>2</version>
+        <version>3</version>
         <code>200</code>
         <text>OK</text>
         <data>
             <list>
                 <region>
-                    <siriBaseUrl/>
+                    <siriBaseUrl></siriBaseUrl>
                     <obaVersionInfo>1.0.8-SNAPSHOT|1|0|8|SNAPSHOT|677fd69e95aa20551bfa5e13c11bd02a2558ffe3</obaVersionInfo>
                     <supportsSiriRealtimeApis>false</supportsSiriRealtimeApis>
                     <language>en_US</language>
+                    <twitterUrl>http://mobile.twitter.com/OBA_tampa</twitterUrl>
                     <supportsObaRealtimeApis>true</supportsObaRealtimeApis>
                     <bounds>
                         <bound>
@@ -222,17 +283,20 @@ No API keys are required to access the OBA Server Directory REST API.
                         </bound>
                     </bounds>
                     <supportsObaDiscoveryApis>true</supportsObaDiscoveryApis>
-                    <contactEmail>barbeau@cutr.usf.edu</contactEmail>
+                    <contactEmail>onebusaway@gohart.org</contactEmail>
+                    <stopInfoUrl></stopInfoUrl>
                     <active>true</active>
-                    <obaBaseUrl>http://onebusaway.forest.usf.edu/api/</obaBaseUrl>
+                    <facebookUrl></facebookUrl>
+                    <obaBaseUrl>http://api.tampa.onebusaway.org/api/</obaBaseUrl>
                     <id>0</id>
                     <regionName>Tampa</regionName>
                 </region>
                 <region>
-                    <siriBaseUrl/>
-                    <obaVersionInfo/>
+                    <siriBaseUrl></siriBaseUrl>
+                    <obaVersionInfo>1.1.7|1|1|7||c8ee3d4906dd55ecafdd124f31f39c0f54a37b52</obaVersionInfo>
                     <supportsSiriRealtimeApis>false</supportsSiriRealtimeApis>
                     <language>en_US</language>
+                    <twitterUrl>http://mobile.twitter.com/oba_pugetsound</twitterUrl>
                     <supportsObaRealtimeApis>true</supportsObaRealtimeApis>
                     <bounds>
                         <bound>
@@ -292,9 +356,12 @@ No API keys are required to access the OBA Server Directory REST API.
                     </bounds>
                     <supportsObaDiscoveryApis>true</supportsObaDiscoveryApis>
                     <contactEmail>onebusaway@soundtransit.org</contactEmail>
+                    <stopInfoUrl>http://stopinfo.pugetsound.onebusaway.org</stopInfoUrl>
                     <active>true</active>
+                    <facebookUrl>https://www.facebook.com/pages/OneBusAway/216091804930</facebookUrl>
                     <obaBaseUrl>http://api.pugetsound.onebusaway.org/</obaBaseUrl>
                     <id>1</id>
+                    <experimental>false</experimental>
                     <regionName>Puget Sound</regionName>
                 </region>
                 <region>
@@ -302,6 +369,7 @@ No API keys are required to access the OBA Server Directory REST API.
                     <obaVersionInfo/>
                     <supportsSiriRealtimeApis>true</supportsSiriRealtimeApis>
                     <language>en_US</language>
+                    <twitterUrl>http://mobile.twitter.com/nyctbusstop</twitterUrl>
                     <supportsObaRealtimeApis>false</supportsObaRealtimeApis>
                     <bounds>
                         <bound>
@@ -317,12 +385,46 @@ No API keys are required to access the OBA Server Directory REST API.
                             <lonSpan>0.231468</lonSpan>
                         </bound>
                     </bounds>
+                    <stopInfoUrl></stopInfoUrl>
+                    <facebookUrl>https://www.facebook.com/pages/MTA-New-York-City-Transit/232635164606</facebookUrl>
                     <supportsObaDiscoveryApis>true</supportsObaDiscoveryApis>
                     <contactEmail>MTABusTime@mtahq.org</contactEmail>
                     <active>true</active>
                     <obaBaseUrl>http://bustime.mta.info/</obaBaseUrl>
                     <id>2</id>
+                    <experimental>false</experimental>
                     <regionName>MTA New York</regionName>
+                </region>
+                <region>
+                    <siriBaseUrl>http://oba.mobilitylab.org/nextgen/api/</siriBaseUrl>
+                    <obaVersionInfo>1.1.11-SNAPSHOT|1|1|11|SNAPSHOT|70fe470458e6b54078e567e0f008a161938a7468</obaVersionInfo>
+                    <supportsSiriRealtimeApis>true</supportsSiriRealtimeApis>
+                    <language>en_US</language>
+                    <twitterUrl>http://mobile.twitter.com/mobilitylabteam</twitterUrl>
+                    <supportsObaRealtimeApis>true</supportsObaRealtimeApis>
+                    <bounds>
+                        <bound>
+                            <lat>39.1922654373</lat>
+                            <latSpan>0.196986666508</latSpan>
+                            <lon>-76.7851586402</lon>
+                            <lonSpan>0.231775244135</lonSpan>
+                        </bound>
+                        <bound>
+                            <lat>37.187615</lat>
+                            <latSpan>0.13693</latSpan>
+                            <lon>-80.41169</lon>
+                            <lonSpan>0.08338</lonSpan>
+                        </bound>
+                    </bounds>
+                    <supportsObaDiscoveryApis>true</supportsObaDiscoveryApis>
+                    <contactEmail>paul.mackie@mobilitylab.org</contactEmail>
+                    <stopInfoUrl></stopInfoUrl>
+                    <active>true</active>
+                    <facebookUrl>https://www.facebook.com/218056428212495</facebookUrl>
+                    <obaBaseUrl>http://oba.mobilitylab.org/</obaBaseUrl>
+                    <id>4</id>
+                    <experimental>true</experimental>
+                    <regionName>Washington, D.C. (beta)</regionName>
                 </region>
             </list>
         </data>
@@ -337,6 +439,8 @@ The following sub-sections outline the expected general behavior of multi-region
 On first startup, the mobile app will retrieve a list of currently available regions and their coverage areas from the Regions REST API.  It should be noted that the server can potentially return a 5xx error instead of JSON or XML payload.  As a result, the response code should be checked and verified to be equal to 200 before attempting to parse the contents of the payload.  Once the payload is parsed successfully, the response code element formatted in either JSON or XML should also be verified to be equal to 200 before attempting to show any other payload information to the user.
 
 Once the list of currently available regions and their coverage areas have successfully been retrieved from the Regions REST API, servers with the attribute of `active = true` should be compared to the user’s real-time location (from either cellular, WiFi, or GPS positioning systems).  Servers with the attribute of `active = false` should **NOT** be used, since it is assumed that these servers are not currently operational.  Additionally, the app should check which APIs are supported by the OBA server (based on the fields `supportsObaDiscoveryApis`, `supportsObaRealtimeApis`, and `supportsSiriRealtimeApis`), and should only use regions that provide the APIs required by the application to function.  For example, if the OBA Android app requires the OBA Discovery APIs and the OBA Real-time APIs to interact with a server, and the MTA NY OBA instance does not support the OBA Real-time APIs, then the MTA NY OBA server should not be used when detecting the region.
+
+**Note that when using Regions API v3**, the API response will automatically include ["experimental" regions"](https://groups.google.com/forum/#!topic/onebusaway-developers/xxkBT8GN_PY).  These experimental regions are considered unstable and should not be shown to users by default.   A setting should be included in the app that allows the user to "Enable experimental regions" (i.e., opt-in to using experimental regions).  By default, this setting is not enabled, and only regions with "experimental" set to `false` are shown in the app.  If the user chooses to enabled this option, a message is displayed "Experimental regions may be unstable and without real-time info.  Are you sure?".  If the user selects "Yes", then regions with "experimental" set to true AND "active" set to true are used in the app for both manual and automatic region selection.  If the user deselects "Enabled experimental regions", or cancels out of the enabling dialog, then all regions with "experimental" set to true are again removed from consideration in the app (i.e., same as default setting).  If an app does not filter out experimental servers, it should continue to use the original Regions API v2 (original release - ../regions.json, ../regions.xml) until it fully supports experimental servers.
 
 If the user’s real-time location falls within the bounds of an existing region, then the map view will focus on that region and the API of that region will automatically be used, so that the multi-region feature of the app is completely transparent to the end user.  If the user’s real-time location isn’t available, or if the user isn’t within any existing coverage areas, the user will be presented with a list of available `active = true` regions that provide all required APIs to choose from.  
 
