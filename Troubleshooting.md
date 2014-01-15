@@ -147,7 +147,7 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 
 *Symptom* - [Errors are thrown](https://github.com/OneBusAway/onebusaway-application-modules/pull/63#issuecomment-31118261) when starting up the webapps on Jetty or WebSphere when using Java 7.
 
-*Solution* - Use Tomcat with Java 7.  You can use Jetty or WebSphere with Java 6, but Java 6 is unsupported and therefore this solution isn't recommended.
+*Solution* - Use Tomcat with Java 7, or GlassFish 4 (with implicit CDI disabled).  You can use Jetty or WebSphere with Java 6, but Java 6 is unsupported and therefore this solution isn't recommended.
 
 ### Blank page (/onebusaway-webapp/where/standard/) on the main OneBusAway map interface
 
