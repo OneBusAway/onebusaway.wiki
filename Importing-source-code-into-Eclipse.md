@@ -1,5 +1,5 @@
 ## Downloading Eclipse
-We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also suggest using JDK 6 (i.e., version 1.6) for Eclipse, since JDK 7 seems to have issues with annotations that OBA uses (todo: is this still true?)
+We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also suggest using JDK 7 (i.e., version 1.7) for Eclipse.
 
 ## Setting Up Eclipse
 
