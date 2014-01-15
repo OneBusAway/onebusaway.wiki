@@ -143,6 +143,12 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 
 *Solution* - Install the Eclipse "Maven Integration for WTP" plugin using "Help->Install New Software" from [this download site] (http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/).
 
+### Webapps fail to load on Jetty or WebSphere using Java 7.
+
+*Symptom* - [Errors are thrown](https://github.com/OneBusAway/onebusaway-application-modules/pull/63#issuecomment-31118261) when starting up the webapps on Jetty or WebSphere when using Java 7.
+
+*Solution* - Use Tomcat with Java 7.  You can use Jetty or WebSphere with Java 6, but Java 6 is unsupported and therefore this solution isn't recommended.
+
 ### Blank page (/onebusaway-webapp/where/standard/) on the main OneBusAway map interface
 
 *Symptom* - When browsing to the main OBA map page (http://localhost:8080/onebusaway-webapp/where/standard/), you see a blank page with only the header.  When viewing the output of Firebug in Firefox, it may have an error like "NetworkError: 404 Not Found - http://localhost:8080/onebusaway-webapp/where/standard/05786C619C689A398ECA56880E40A801.cache.html".
