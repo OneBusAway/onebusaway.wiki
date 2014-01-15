@@ -1,5 +1,5 @@
 ## Downloading Eclipse
-We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also strongly suggest using JDK 7 (i.e., version 1.7) for Eclipse.
+We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also strongly suggest using JDK 7 (i.e., version 1.7) for Eclipse (Note that there are some [known issues](https://groups.google.com/forum/#!topic/onebusaway-developers/PhL01aGUu0M) with running on Jetty or WebSphere on Java 7).
 
 ## Setting Up Eclipse
 
