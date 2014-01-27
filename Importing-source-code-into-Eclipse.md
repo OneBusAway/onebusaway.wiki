@@ -1,5 +1,5 @@
 ## Downloading Eclipse
-We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also strongly suggest using JDK 7 (i.e., version 1.7) for Eclipse (Note that there are some [known issues](https://groups.google.com/forum/#!topic/onebusaway-developers/PhL01aGUu0M) with running on Jetty or WebSphere on Java 7).
+We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also strongly suggest using JDK 7 (i.e., version 1.7) for Eclipse (OBA 1.1.12-SNAPSHOT, the latest version available on the Github `master` branch, is compatible with both Java 6 and 7, while OBA 1.1.11 and earlier are only compatible with Java 6).
 
 ## Setting Up Eclipse
 
