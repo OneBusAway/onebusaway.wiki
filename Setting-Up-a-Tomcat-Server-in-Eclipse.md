@@ -82,7 +82,8 @@ I've experienced strange situations where Tomcat would silently fail on startup.
 
 to the following file in my Tomcat installation
 
-    common/classes/log4j.properties
+    $CATALINA_HOME/common/classes/log4j.properties (as indicated above this is Tomcat 5 dir structure).
+    For tomcat 7: $CATALINA_HOME/lib/log4j.properties (or use this instruction http://tomcat.apache.org/tomcat-7.0-doc/logging.html#Using_Log4j)
 
 ## Troubleshooting
 
