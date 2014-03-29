@@ -69,35 +69,6 @@ If all has gone well, you should now be able to see your project at:
 
 http://localhost:8080/name-of-project-module-here
 
-## Configuration log4j globally in tomcat for all deployed webapps.
-
-(credit to: http://dannytsang.co.uk/installing-log4j-on-tomcat-7/)
-
-1-Stop Tomcat server (if running)
-
-2-Download log4j library from their website: 
-http://www.apache.org/dyn/closer.cgi/logging/log4j/1.2.17/log4j-1.2.17.zip (or pick your version)
-
-3-Extract and copy the jar file to the Tomcat lib directory. For example log4j-1.2.17.jar to {TOMCAT_HOME}\lib
-
-4-Go to http://mirror.csclub.uwaterloo.ca/apache/tomcat/tomcat-7/v7.0.52/bin/extras/
-Download tomcat-juli-adapters.jar and tomcat-juli.jar
-
-5-Put tomcat-juli-adapters.jar into {TOMCAT_HOME}\lib
-
-6-Backup tomcar-juli.jar in {TOMCAT_HOME}\bin
-Copy and overwrite tomcat-juli.jar in {TOMCAT_HOME}\bin
-
-7-Remove {TOMCAT_HOME}\conf\logging.properties  to prevent java.util.logging generating zero length log files
-
-8-Create a file called log4j.properties with the following content and save it into {TOMCAT_HOME}\lib
-(log4j.properties can be found in oba project under java/main/resources or sample file is here: http://tomcat.apache.org/tomcat-7.0-doc/logging.html#Using_Log4j
-
-9-Start Tomcat.
-
-## Configuration log4j foreach deployed webapp.
-
-These above 1 - 9 steps are not needed if you just want to use log4j in your own each web application. — In that case, just put log4j.jar and log4j.properties into WEB-INF/lib and WEB-INF/classes repectivelly of your web application.
 
 ## Configuration Tips
 
