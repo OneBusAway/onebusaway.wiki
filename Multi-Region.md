@@ -8,6 +8,8 @@ The OneBusAway Multi-region Initiative with full support for multiple regions on
 
 Below are the technical details of how the OneBusAway Multi-region project works, as well as the expectations for both new OneBusAway server deployments as well as new multi-region apps.
 
+If you're a transit agency interested in learning about how you can bring OneBusAway to your city, you might want to check out the [OneBusAway Transit Agencies page](http://onebusaway.org/transit-agencies/).
+
 *Note - if you're interested in how multiple areas of Puget Sound (e.g., King County Metro, Sound Transit) are supported within the Puget Sound OneBusAway instance, see the [OBA Puget Sound Architecture page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Architecture)*
 
 ## Supporting “Multi-region" Apps
