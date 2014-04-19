@@ -8,6 +8,8 @@ We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.e
 ### Plugins
 Before getting started, you'll need to have a few Eclipse plug-ins installed to help with development. 
 
+(Note: The lasted Eclipse JAVA EE IDE https://www.eclipse.org/downloads/index-developer.php?release=kepler should have all plugin you need for this project included except for google plugins for eclipse kepler, so use eclipse software install feature in the help dropdown menu -> Install new software, and add this link to available site (google plugins for eclipse kepler - https://dl.google.com/eclipse/plugin/4.3 - https://dl.google.com/eclipse/plugin/4.3), then install it. To know what components you will need specifically for this project read on).
+
 Specifically, you'll need:
 
 * A git plugin—a popular choice is [EGit](http://www.eclipse.org/egit/)
