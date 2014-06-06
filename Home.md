@@ -2,15 +2,11 @@
 
 The goal of OneBusAway is to improve the usability of public transit.  To help achieve that goal, we provide a number of open-source [[tools and applications|Features]] to help transit agencies, riders, and developers work with public transit systems. 
 
-## What's Happening with the OneBusAway Project?
+This wiki on github is the home for developer-related content for the OneBusAway project.  Please see the [OneBusAway project home page](http://onebusaway.org) for information for transit agencies, project vision statement, high-level development agenda, research projects and publications, and a description of project governance.
 
-The open source OneBusAway project started with an initial deployment in the Puget Sound region of Washington State, then was extended for the OneBusAway-NYC deployment in New York, and is now also available in Atlanta, Tampa, and Detroit. At the OneBusAway project meeting, held adjacent to TRB in Washington DC in January 2013, the group decided to move to a slightly more formal governance structure with a board of directors. This is described in a [OneBusAway governance document](http://new.onebusaway.org/governance/OneBusAwayGovernance.pdf). Also see the page [[explaining the relationship|OneBusAway and OneBusAway NYC]] of the OneBusAway and OneBusAway-NYC projects, and the [[RoadMap]] to read about other plans.
-
-## For Agencies and Users wanting to run OneBusAway
+## For Agencies and Users wanting to run OneBusAway - Technical Information
 
 The main OneBusAway application suite is designed share real-time public transit information with riders across a variety of interfaces, including Web, Developer APIs, Apps for smart-phones, SMS, and Phone IVR.  Are you interested in deploying OneBusAway for your own transit agency?  Start with a look at [[the features provided by OneBusAway|Features]] and our general guide about [[what it takes to run OneBusAway|Running Onebusaway]].  If OneBusAway looks like it might be a good fit for you, move on to the [quick-start guide](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html) and the [general application documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/).
-
-All current and potential users/deployers of OneBusAway should consider the [[RoadMap]].
 
 Are you looking for help with deploying OneBusAway or a custom solution for your agency?  Feel free to [[contact us|Contact Us]] for more information.
 
