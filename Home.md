@@ -1,14 +1,14 @@
-<img src="http://developer.onebusaway.org/images/OneBusAway.png" align=right />
+<img src="http://developer.onebusaway.org/images/OneBusAway.png" align=right alt="">
 
 The goal of OneBusAway is to improve the usability of public transit.  To help achieve that goal, we provide a number of open-source [[tools and applications|Features]] to help transit agencies, riders, and developers work with public transit systems. 
 
 This wiki on github is the home for developer-related content for the OneBusAway project.  Please see the [OneBusAway project home page](http://onebusaway.org) for information for transit agencies, project vision statement, high-level development agenda, research projects and publications, and a description of project governance.
 
-## For Agencies and Users wanting to run OneBusAway - Technical Information
+## For Agencies and Users wanting to run OneBusAway—Technical Information
 
 The main OneBusAway application suite is designed share real-time public transit information with riders across a variety of interfaces, including Web, Developer APIs, Apps for smart-phones, SMS, and Phone IVR.  Are you interested in deploying OneBusAway for your own transit agency?  Start with a look at [[the features provided by OneBusAway|Features]] and our general guide about [[what it takes to run OneBusAway|Running Onebusaway]].  If OneBusAway looks like it might be a good fit for you, move on to the [quick-start guide](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html) and the [general application documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/).
 
-Are you looking for help with deploying OneBusAway or a custom solution for your agency?  Feel free to [[contact us|Contact Us]] for more information.
+Are you looking for help with deploying OneBusAway or a custom solution for your agency? Feel free to [[contact us|Contact Us]] for more information.
 
 ## For Developers wanting to work with transit data
 
