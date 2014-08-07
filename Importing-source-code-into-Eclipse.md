@@ -1,7 +1,7 @@
 ## Downloading Eclipse
 We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also strongly suggest using JDK 7 (i.e., version 1.7) for Eclipse.
 
-*(Note: OBA 1.1.13 and higher is compatible with both Java 6 and 7, while [OBA 1.1.11](https://github.com/OneBusAway/onebusaway-application-modules/tree/onebusaway-application-modules-1.1.11) and earlier are only compatible with Java 6).*
+*(Note: OBA 1.1.13 and higher are compatible with both Java 6 and 7, while [OBA 1.1.11](https://github.com/OneBusAway/onebusaway-application-modules/tree/onebusaway-application-modules-1.1.11) and earlier are only compatible with Java 6).*
 
 ## Setting Up Eclipse
 
