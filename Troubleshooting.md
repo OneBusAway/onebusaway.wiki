@@ -139,9 +139,9 @@ Below are known issues people have had setting up OneBusAway and solutions that 
 
 ### Web app projects not deployable to Tomcat in Eclipse
 
-*Symptom* - The onebusaway-api-webapp, onebusaway-transit-data-federation-webapp, and onebusaway-webapp aren't recognized by Eclipse as web projects, and can't be deployed to Tomcat or other servers from within Eclipse.
+*Symptom* - The onebusaway-api-webapp, onebusaway-transit-data-federation-webapp, and onebusaway-webapp aren't recognized by Eclipse as web projects, and can't be deployed to Tomcat or other servers from within Eclipse.  When clicking "Run As -> Run on Server" you might get the error "The selection did not contain any resources that can run on a server".
 
-*Solution* - Install the Eclipse "Maven Integration for WTP" plugin using "Help->Install New Software" from [this download site] (http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/).
+*Solution* - Install the Eclipse "Maven Integration for WTP" plugin using "Help->Install New Software" from [this download site] (http://download.jboss.org/jbosstools/updates/m2eclipse-wtp/).  If you're not using Eclipse for Java EE, try it, since the Java EE version has many web application plugins pre-installed.
 
 ### Webapps fail to load on Jetty or WebSphere using Java 7.
 
