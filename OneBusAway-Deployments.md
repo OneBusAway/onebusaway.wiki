@@ -35,14 +35,14 @@ http://www.yorkregiontransit.com/en/ridingwithus/apps.asp
 
 York Region Transit / VIVA has launched OneBusAway in York, Canada.  York features custom-branded versions of the [Android](https://play.google.com/store/apps/details?id=can.yrt.onebusaway) and [iOS](https://itunes.apple.com/us/app/yrt-viva/id907906167?ls=1&mt=8) apps, and is also featured in the [main OneBusAway apps](http://onebusaway.org/) as well.
 
-# Washington, D.C.
+# Washington, D.C. (beta)
 
 http://oba.mobilitylab.org/where/standard/
 http://oba.mobilitylab.org/nextgen/
 
 Indepedent developer Kurt Raschke teamed with Mobility Lab to deploy a beta version of OneBusAway to Washington, D.C.  See [this article](http://mobilitylab.org/2013/10/25/onebusaway-demo-app-offers-best-transit-info-yet-for-dc-users/) for details.
 
-# Bear Transit (UC Berkeley)
+# Bear Transit (UC Berkeley) (beta)
 
 http://bt.v-a.io/onebusaway/
 
