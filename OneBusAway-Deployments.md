@@ -29,6 +29,12 @@ http://atlanta.onebusaway.org
 
 OneBusAway Atlanta was launched from the [Urban Transportation Information Lab (UTIL)](http://util.gatech.edu), run by Dr. Kari Watkins at [Georgia Tech](http://gatech.edu).  Near-term goals for this implementation are to include real-time information (schedules for those agencies without AVL) for multiple agencies within the Atlanta region including Cobb Community Transit, GRTA Xpress, GCT, CATS and shuttle operators (such as universities and the Atlantic Station shuttle).
 
+# York
+
+http://www.yorkregiontransit.com/en/ridingwithus/apps.asp
+
+York Region Transit / VIVA has launched OneBusAway in York, Canada.  York features custom-branded versions of the [Android](https://play.google.com/store/apps/details?id=can.yrt.onebusaway) and [iOS](https://itunes.apple.com/us/app/yrt-viva/id907906167?ls=1&mt=8) apps, and is also featured in the [main OneBusAway apps](http://onebusaway.org/) as well.
+
 # (In Development - New Zealand)
 
 OneBusAway presents an ideal platform to allow RTPI to be rolled out to the small local centres of New Zealand. Due to the small population base outside the three main centres (Auckland, Wellington and Christchurch) traditional RTPI systems have proved to be completely unaffordable - hence a solution based on OneBusAway.
