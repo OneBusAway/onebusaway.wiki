@@ -74,3 +74,14 @@ OneBusAway Android currently uses [Google Analytics for Android, v4](https://dev
    * Current app version (e.g., "OBA Android v21.1")
 
 Google Analytics stores location information to the level of what city the user is in. It does **not** store exact latitude/longitude. No demographic information such as age or gender is tracked. 
+
+###Difference between IOS and Android
+| IOS      | Android         | 
+| ------------- |:-------------:|
+| -    | stop_metrics |
+| app_settings -> startup     | - |
+| accessibility  -> increase_contrast      | - |
+| accessibility  -> increase_contrast      | - |
+| accessibility  -> voice_over      | accessibility  -> touch_exploration_on |
+| ui_action -> button_press -> Out of region alert      | - |
+| ui_action -> app_switch -> facebook   | - |
