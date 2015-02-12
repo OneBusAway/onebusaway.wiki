@@ -30,7 +30,7 @@ OneBusAway iOS currently uses [Google Analytics for iOS, v3](https://developers.
 Google Analytics stores location information to the level of what city the user is in. It does **not** store exact latitude/longitude. No demographic information such as age or gender is tracked. 
 
 ### Android
-OneBusAway Android currently uses [Google Analytics for Android, v4](https://developers.google.com/analytics/devguides/collection/android/v4/) for production in-app tracking statistics. The following is a summary of the interactions we track:
+OneBusAway Android will use [Google Analytics for Android, v4](https://developers.google.com/analytics/devguides/collection/android/v4/) for production in-app tracking statistics (this has not yet been deployed to production). The following is a summary of the interactions we track:
 
 * Sessions: Google Analytics automatically tracks user sessions, or a single period of user interaction. The tracker is initialized upon loading the app, and is set to dispatch every 120 seconds (the suggested GA default to balance battery life/timely dispatch). Hits that take place within a 30 minute period are grouped into the same session by default. We also use the GA default timeout interval of 30 seconds (i.e. the tracker will stop dispatching after the app has been in the background for over 30 seconds). We also send the current region set upon load as an event, even though it is not a user action.
 
