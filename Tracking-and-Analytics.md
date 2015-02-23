@@ -78,7 +78,7 @@ OneBusAway Android will use [Google Analytics for Android, v4](https://developer
 |00800-01600m|
 |01600-03200m|
 |03200-INFINITY|
-               ```We **do not** store or collect any private location (exact latitude/longitude) information.```
+               ```We **do not** store or collect any private location (e.g., exact latitude/longitude) information.```
 
 * Device/Version Information (collected by GA by default):
    * Device information such as model and current software version (no unique device identifiers are stored)
