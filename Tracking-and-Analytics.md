@@ -66,7 +66,19 @@ OneBusAway Android will use [Google Analytics for Android, v4](https://developer
           * Tracking paramters:
               * Region
               * Stop Id
-              * Stop distance (FAR, MEDIUM, CLOSE) -> We track the distance between users current location and stop as (FAR, MEDIUM, CLOSE). We **do not** store or collect any private location (exact latitude/longitude) information.
+              * Stop distance -> We track the distance between users' current location and the selected stop:
+                 
+                |    User Distance:   | 
+| :-------------: |
+|00000-00050m| 
+|00050-00100m|
+|00100-00200m| 
+|00200-00400m|
+|00400-00800m|
+|00800-01600m|
+|01600-03200m|
+|03200-INFINITY|
+               ```We **do not** store or collect any private location (exact latitude/longitude) information.```
 
 * Device/Version Information (collected by GA by default):
    * Device information such as model and current software version (no unique device identifiers are stored)
