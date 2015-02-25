@@ -38,11 +38,11 @@ This document is intended to outline the expected roles of two groups:
 
 At this point, you should have a OneBusAway server up and running (if you don't, see the [Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for how to do this).
 
-We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that OBA Server admins can easily add their server information.
+We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that we can easily add new servers to the mobile apps.
 
-Tab 1 definitions how the above fields are mapped into spreadsheet cells (including required formatting of the data for each field), and Tab 2 contains the actual data.
+See Tab 2 for a description of the data you'll need to provide (including required formatting of the data for each field).  See Tab 1 for examples of the data provided by other OBA regions.
 
-Please contact the [OneBusAway Developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) (onebusaway-developers@googlegroups.com) to obtain permission to add your OBA server to this directory.
+Please contact the [OneBusAway Developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) (onebusaway-developers@googlegroups.com) with the required information so we can add your server to the directory.  You'll first be added as an "experimental" (i.e., beta) region, and then if all goes well you can move to production (more details on this process [here](http://onebusaway.org/transit-agencies/adding-regions.php)).
 
 As an OBA Server Admin, you will need to give the existing official OBA apps access to your server by adding their API keys.  Additionally, you will likely want to distribute API keys to new apps that are being developed in your region.  Instructions for these two processes are found on the [API Webapp Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide).
 
