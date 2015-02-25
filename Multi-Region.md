@@ -22,7 +22,7 @@ Here is a high-level view of the architecture, including the mobile app, [Region
 
 Google Doc Drawing for above image is [here](https://docs.google.com/drawings/d/1s0ov5ZSR_VmRgw4rtyOfM-Ct_Pni_Fw27P-aikQutLk/edit?usp=sharing).
 
-This architecture allows apps to obtain knowledge of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.  
+This architecture allows apps to get a list of all available OBA servers from a centralized resource, but then interact with each regional OBA server directly in a de-centralized manner.  
 
 The below diagram shows the detailed protocol that takes place for a mobile device to discover and retrieve information from regional servers:
 
