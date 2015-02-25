@@ -36,7 +36,7 @@ This document is intended to outline the expected roles of two groups:
 
 ### OBA Region Admins - Setting up a new OneBusAway region
 
-*At this point, you should have a OneBusAway server up and running.  If you don't, see the [Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for how to do this.  If you don't know what a OneBusAway server is, checkout our ["Getting Started guide"](https://github.com/OneBusAway/onebusaway-application-modules/wiki)*.
+*At this point, you should have a OneBusAway server up and running.  If you don't, see the [Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for how to do this.  If you don't know what a OneBusAway server is, checkout our ["Getting Started" guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki)*.
 
 We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that we can easily add new servers to the mobile apps.  This data is then exported to JSON and XML so it can be retrieved by the mobile apps from the [Regions API](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region#regions-rest-api).  See [Tab 2 - "Instructions"](https://docs.google.com/spreadsheets/d/11WpYOQn__NDjtvWgW0tjyqeLFoqxnZmmjklF9yP9ioU/edit#gid=1) for a description of the data you'll need to provide for your region (including required formatting of the data for each field).  See [Tab 1 - "OBA Directory"](https://docs.google.com/spreadsheets/d/11WpYOQn__NDjtvWgW0tjyqeLFoqxnZmmjklF9yP9ioU/edit#gid=0) for examples of the data provided by other OBA regions.
 
