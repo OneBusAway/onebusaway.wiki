@@ -31,10 +31,12 @@ The below diagram shows the detailed protocol that takes place for a mobile devi
 Google Doc Drawing for above image is [here](https://docs.google.com/drawings/d/1ViCq8Vw-0pqYeKqjtN43LrdzB94IudxNKkO_mbNtD-Q/edit?usp=sharing).
 
 This document is intended to outline the expected roles of two groups:
-* **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “OBA Server Admins - Data Entry and User Feedback” section in this document._
+* **OBA Server Admins** - _More information on how OBA Server Admins are expected to use this directory, and configure their OBA instances, can be found in the “OBA Server Admins - Setting up a new OneBusAway region” section in this document._
 * **App Developers** - _More information on how mobile apps are expected to use this directory can be found in the “Regions REST API" and "Existing Apps - Expected Changes” sections in this document._
 
-### OBA Server Admins - Data Entry and User Feedback
+### OBA Region Admins - Setting up a new OneBusAway region
+
+At this point, you should have a OneBusAway server up and running (if you don't, see the [Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for how to do this).
 
 We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that OBA Server admins can easily add their server information.
 
