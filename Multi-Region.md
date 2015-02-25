@@ -16,7 +16,7 @@ If you're a transit agency interested in learning about how you can bring OneBus
 
 To support “multi-region” apps, we are using a centralized [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=0) to hold a list of OBA servers.  The contents of this directory is made available to mobile apps via the "Regions API".  
 
-Here is a high-level view of the architecture, including the mobile app, Regions API, and OneBusAway regional servers:
+Here is a high-level view of the architecture, including the mobile app, [Regions API](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region#regions-rest-api), and OneBusAway regional servers:
 
 ![OBA Multiregion Architecture](https://docs.google.com/drawings/d/1s0ov5ZSR_VmRgw4rtyOfM-Ct_Pni_Fw27P-aikQutLk/pub?w=616&h=443)
 
@@ -38,9 +38,7 @@ This document is intended to outline the expected roles of two groups:
 
 *At this point, you should have a OneBusAway server up and running.  If you don't, see the [Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) for how to do this.  If you don't know what a OneBusAway server is, checkout our ["Getting Started guide"](https://github.com/OneBusAway/onebusaway-application-modules/wiki)*.
 
-We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that we can easily add new servers to the mobile apps.  This data is then exported to JSON and XML so it can be retrieved by the mobile apps from the Regions API.
-
-See Tab 2 for a description of the data you'll need to provide (including required formatting of the data for each field).  See Tab 1 for examples of the data provided by other OBA regions.
+We are using a Google Doc spreadsheet as the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=1) so that we can easily add new servers to the mobile apps.  This data is then exported to JSON and XML so it can be retrieved by the mobile apps from the [Regions API](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region#regions-rest-api).  See [Tab 2 - "Instructions"](https://docs.google.com/spreadsheets/d/11WpYOQn__NDjtvWgW0tjyqeLFoqxnZmmjklF9yP9ioU/edit#gid=1) for a description of the data you'll need to provide for your region (including required formatting of the data for each field).  See [Tab 1 - "OBA Directory"](https://docs.google.com/spreadsheets/d/11WpYOQn__NDjtvWgW0tjyqeLFoqxnZmmjklF9yP9ioU/edit#gid=0) for examples of the data provided by other OBA regions.
 
 Please contact the [OneBusAway Developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) (onebusaway-developers@googlegroups.com) with the required information so we can add your server to the directory.  You'll first be added as an "experimental" (i.e., beta) region, and then if all goes well you can move to production (more details on this process [here](http://onebusaway.org/transit-agencies/adding-regions.php)).
 
