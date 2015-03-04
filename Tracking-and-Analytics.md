@@ -97,3 +97,4 @@ Google Analytics stores location information to the level of what city the user 
 | accessibility  -> voice_over      | accessibility  -> touch_exploration_on |
 | ui_action -> button_press -> Out of region alert      | - |
 | ui_action -> app_switch -> facebook   | - |
+|  ui_action -> button_press -> Cancel search button clicked | - |
