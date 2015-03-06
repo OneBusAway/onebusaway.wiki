@@ -99,3 +99,5 @@ Google Analytics stores location information to the level of what city the user 
 | ui_action -> app_switch -> facebook   | - |
 | ui_action -> button_press -> Cancel search button clicked | - |
 | - | ui_action -> button_press -> Clicked MapStopIcon |
+| - | submit -> report_problem -> Reported Trip Problem |
+| - | submit -> report_problem -> Reported Stop Problem |
