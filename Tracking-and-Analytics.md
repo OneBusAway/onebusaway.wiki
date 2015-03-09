@@ -1,69 +1,36 @@
-### iOS
-OneBusAway iOS currently uses [Google Analytics for iOS, v3](https://developers.google.com/analytics/devguides/collection/ios/v3/) for production and beta testing in-app tracking statistics. Data collected is anonymous and does not contain identifying information. The following is a summary of the interactions we track:
+OneBusAway iOS currently uses [Google Analytics for iOS, v3](https://developers.google.com/analytics/devguides/collection/ios/v3/) and OneBusAway Android will use [Google Analytics for Android, v4](https://developers.google.com/analytics/devguides/collection/android/v4/) for production for production and beta testing in-app tracking statistics (this has not yet been deployed to production for Android). All data is collected in aggregate, and without identifying information. The following is a summary of the interactions we track:
 
-* Sessions: Google Analytics automatically tracks user sessions, or a single period of user interaction. The tracker is initialized upon loading the app, and is set to dispatch every 120 seconds (the suggested GA default to balance battery life/timely dispatch). Hits that take place within a 30 minute period are grouped into the same session by default. We also use the GA default timeout interval of 30 seconds (i.e. the tracker will stop dispatching after the app has been in the background for over 30 seconds). We also send the current region set upon load as an event, even though it is not a user action.
+* Sessions: Google Analytics automatically tracks user sessions, or a single period of user interaction. The tracker is initialized upon loading the app and dispatches every 120 seconds on iOS and Android devices without Google Play Services installed (the suggested GA default to balance battery life/timely dispatch), or as determined by Google Play Services on Android devices with that installed. Currently GA groups hits that take place within a 30 minute period into the same session. We also use the current GA default timeout interval of 30 seconds (i.e. the tracker will stop dispatching after the app has been in the background for over 30 seconds). Lastly we send the current region and other settings status upon load as events, even though it is not a user action.
 
-* Views: We track each time a unique view within the app is loaded. The tracking code executes within the `viewDidAppear()` or `viewDidLoad()` methods, and sends the name of the view along with the hit.
+| Event Category | Event Action | Event Label | When? |Platform|
+|----------------|--------------|-------------|-------|--------|
+|app_settings    |configured_region|API Region: `region name`|App start & resume|iOS|
+|app_settings    |general|Set Region Automatically: `YES or NO`|App start & resume|iOS|
+|app_settings    |general|Show Experimental Regions: `YES or NO`|App start & resume|iOS|
+|app_settings    |startup|Startup View: `view loaded at startup`|App start|iOS|
+|app_settings    |configured_region_auto|Set Region Automatically: `new region`; Old Region: `old region`|Auto region config|iOS|
 
-* Events: We track certain events and button presses within the app. These are currently centered around newer features, but will soon be extended to track other user interactions. We currently track:
+* Views: We track each time a unique view within the app is loaded. The tracking code executes within the `viewDidAppear()` or `viewDidLoad()` methods on iOS, or `onStart()` method on Android. The tracking code sends the name of the view along with the hit.
+
+* Events: We track certain events and button presses within the app.
      * Button Presses:
           * When the information button or 'About this Stop' tab is tapped in the stop details view, along with the region that is set when the button is pressed (e.g., "Loaded StopInfo from set_region_name")
           * When the user taps "Feature Requests" from the Info tab ("Clicked Feature Request Link")
           * When the user turns on the 'Experimental Regions' option ("Turned on Experimental Regions")
           * When the user turns off the 'Experimental Regions' option ("Turned off Experimental Regions")
           * When the user clicks Facebook/Twitter/Email link under "Contact Us" ("Clicked Facebook/Twitter/Email Link")
-     * Accessibility:
+     * Accessibility (iOS only):
           * When the user is running VoiceOver, Apple's native screen-reader, on the Stop Details view ("VoiceOver running")
           * When information button is pressed while running VoiceOver ("StopInfo accessed with VoiceOver")
-          * When user turns on "Increase Contrast" setting (forthcoming)
+          * When user turns on "Increase Contrast" setting
      * Actions:
           * When the user sets a new region (including upon first installation, as well as custom API URLs) along with the region name ("Set Region: region_name")
           * When the user submits a problem report ("Reported Problem")
           * When the user edits a bookmark ("Edited Bookmark")
           * When the user sets a bookmark group ("Edited Bookmark Group")
-
-* Device/Version Information (collected by GA by default):
-   * Device information such as model and current software version (no unique device identifiers are stored)
-   * Network name 
-   * Current app version (e.g., "OBA iOS v2.2")
-
-Google Analytics stores location information to the level of what city the user is in. It does **not** store exact latitude/longitude. No demographic information such as age or gender is tracked. 
-
-### Android
-OneBusAway Android will use [Google Analytics for Android, v4](https://developers.google.com/analytics/devguides/collection/android/v4/) for production in-app tracking statistics (this has not yet been deployed to production). All data is collected in aggregate, and without identifying information.  The following is a summary of the interactions we track:
-
-* Sessions: Google Analytics automatically tracks user sessions, or a single period of user interaction. The tracker is initialized upon loading the app, and is set to dispatch every 120 seconds (the suggested GA default to balance battery life/timely dispatch). Hits that take place within a 30 minute period are grouped into the same session by default. We also use the GA default timeout interval of 30 seconds (i.e. the tracker will stop dispatching after the app has been in the background for over 30 seconds). We also send the current region set upon load as an event, even though it is not a user action.
-
-* Views: We track each time a unique view within the app is loaded. The tracking code executes within the `onStart()` method, and sends the name of the view along with the hit.
-     * Tracked Views:
-          * HomeActivity
-          * SearchActivity
-          * RouteInfoActivity
-          * TripInfoActivity
-          * MyStopsActivity
-          * ArrivalsListActivity
-          * PreferencesActivity
-          * ArrivalsListFragment
-          * MyRecentRoutesFragment
-          * MyRecentStopsFragment
-          * MyRemindersFragment
-          * MyStarredStopsFragment
-          
-* Events: We track certain events and button presses within the app. We currently track:
-     * Button Presses:
-          * When the information button or 'About this Stop' tab is tapped in the stop details view, along with the region that is set when the button is pressed (e.g., "Loaded StopInfo from set_region_name")
-          * When the user taps "Feature Requests" from the Info tab ("Clicked Feature Request Link")
-          * When the user turns on the 'Experimental Regions' option ("Turned on Experimental Regions")
-          * When the user turns off the 'Experimental Regions' option ("Turned off Experimental Regions")
-          * When the user clicks Facebook/Twitter/Email link under "Contact Us" ("Clicked Facebook/Twitter/Email Link")
-     * Actions:
-          * When the user sets a new region (including upon first installation, as well as custom API URLs) along with the region name ("Set Region: region_name")
-          * When the user submits a problem report ("Reported Problem")
-          * When the user edits a bookmark ("Edited Bookmark")
-          * When the user sets a bookmark group ("Edited Bookmark Group")
-     * Stop Search:
+     * Stop Search (Android only):
           * When the user taps the stop from the HomeActivity
-          * Tracking paramters:
+          * Tracking parameters:
               * Region
               * Stop Id
               * Stop distance -> We track the distance between users' current location and the selected stop:
@@ -83,16 +50,15 @@ OneBusAway Android will use [Google Analytics for Android, v4](https://developer
 * Device/Version Information (collected by GA by default):
    * Device information such as model and current software version (no unique device identifiers are stored)
    * Network name 
-   * Current app version (e.g., "OBA Android v21.1")
+   * Current app version (e.g., "OBA iOS v2.2", "OBA Android v21.1")
 
-Google Analytics stores location information to the level of what city the user is in. It does **not** store exact latitude/longitude. No demographic information such as age or gender is tracked. 
+Google Analytics stores location information to the level of what city the user is in. It does **not** store exact latitude/longitude. No demographic information such as age or gender is tracked.
 
-###Difference between IOS and Android
-| IOS      | Android         | 
+###Difference between iOS and Android
+| iOS      | Android         | 
 | ------------- |:-------------:|
 | -    | stop_metrics |
 | app_settings -> startup     | - |
-| accessibility  -> increase_contrast      | - |
 | accessibility  -> increase_contrast      | - |
 | accessibility  -> voice_over      | accessibility  -> touch_exploration_on |
 | ui_action -> button_press -> Out of region alert      | - |
