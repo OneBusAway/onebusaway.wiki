@@ -66,7 +66,7 @@ We recommend that you check it out to a folder close to the root of your hard dr
 10. Wait for the projects to be imported, and the indexing to finish.
 
 
-## Importing Existing Source into Eclipse
+## Importing Existing Source into Eclipse (when checking out source code using an external tool)
 
 If you have already checked out the OneBusAway source code using an external tool, such as the [Git command line] (http://git-scm.com/downloads), you can easily import the OneBusAway source into Eclipse. Under the menu option *File* → *Import*, browse to the *General* → *Maven Projects* element:
 
