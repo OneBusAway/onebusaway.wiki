@@ -3,7 +3,9 @@
 We target everything to the Java Servlet spec v2.4.  Though you can use most any compliant container, we use the Tomcat 5.5 series by default.  Download the latest version here:
 
 http://tomcat.apache.org/download-55.cgi (broken/obsolete)
+
 http://tomcat.apache.org/download-60.cgi (for tomcat 6)
+
 http://tomcat.apache.org/download-70.cgi (for tomcat 7)
 
 Uncompress the software package somewhere permanent.
