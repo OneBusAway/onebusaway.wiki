@@ -67,7 +67,7 @@ When the server is started, it will begin spitting out messages to the console a
     Oct 10, 2009 8:06:21 AM org.apache.catalina.startup.Catalina start
     INFO: Server startup in 4563 ms
 
-However, go back and check for any exceptions that might have been thrown when attempting to load the project module into the container. Almost always, it will fail now because your application modules are not fully configured as you can see that in your error log console. So go back to the previous page and finish the configuration for you modules https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide.
+However, go back and check for any exceptions that might have been thrown when attempting to load the project module into the container. Almost always, it will fail now because your application modules are not fully configured as you can see that in your error log console. So go back to the previous page and finish the configuration for you modules https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#setting-up-a-tomcat-server-in-eclipse.
 
 If all has gone well, you should now be able to see your project at:
 
