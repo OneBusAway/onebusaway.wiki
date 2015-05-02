@@ -30,7 +30,7 @@ We need to open the "Server" view so that we can add a new server instance.  In 
 
 ![New Server](Server-New.png)
 
-Keep the host name as "localhost", select the "Apache Tomcat v5.5 Server" as the type, name the server whatever you like ("onebusaway" perhaps?), and make sure the Server runtime you installed is selected in the drop down list.  Click "Finish" and there should now be a server entry with the name you specified in the "Servers" window.
+Keep the host name as "localhost", select the "Apache Tomcat v5.5 Server" Or whatever tomcat server version you created above, as the type, name the server whatever you like ("onebusaway" perhaps?), and make sure the Server runtime you installed is selected in the drop down list.  Click "Finish" and there should now be a server entry with the name you specified in the "Servers" window.
 
 ## More Server Setup
 
