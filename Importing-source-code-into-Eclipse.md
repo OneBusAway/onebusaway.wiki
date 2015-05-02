@@ -61,7 +61,7 @@ We recommend that you check it out to a folder close to the root of your hard dr
 
 8. In Eclipse Indigo, right-click the repository and select *Import Maven Projects...*.  In Eclipse Juno (and Lunar), there is no appropriate option when right-clicking the repository, so select *File* → *Import* → *Maven* → *Existing Maven Projects* and select the Git download directory.
 
-9. Select the projects you want—you will probably want all of them. Optionally, add them to a working set. Click *Finish*.
+9. Select the projects you want—you will probably want all of them. Optionally, add them to a working set (Working sets group elements for display in views or for operations on a set of elements.). Click *Finish*.
 
 10. Wait for the projects to be imported, and the indexing to finish.
 
