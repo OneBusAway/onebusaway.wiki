@@ -90,6 +90,8 @@ to the following file in my Tomcat installation (this file is not existing in to
     $CATALINA_HOME/common/classes/log4j.properties (as indicated above this is Tomcat 5 dir structure).
     For tomcat 7: $CATALINA_HOME/lib/log4j.properties (and/or use this instruction http://tomcat.apache.org/tomcat-7.0-doc/logging.html#Using_Log4j)
 
+Note for log4j setup: I found it is hard to find so here are the packages you will need: http://mvnrepository.com/artifact/org.apache.tomcat/tomcat-juli/ and http://mvnrepository.com/artifact/org.apache.tomcat.extras/tomcat-extras-juli-adapters/
+
 ## Troubleshooting
 
 Have problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
