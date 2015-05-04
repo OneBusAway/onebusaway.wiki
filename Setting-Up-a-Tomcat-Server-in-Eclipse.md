@@ -93,6 +93,8 @@ to the following file in my Tomcat installation (this file is not existing in to
 Note for log4j setup: I found it is hard to find so here are the packages you will need: http://mvnrepository.com/artifact/org.apache.tomcat/tomcat-juli/ and http://mvnrepository.com/artifact/org.apache.tomcat.extras/tomcat-extras-juli-adapters/
 http://archive.apache.org/dist/logging/log4j/extras/1.2.17/
 
+Or a short version of instruction here: http://devjav.com/tomcat-logging-using-log4j/
+
 ## Troubleshooting
 
 Have problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
