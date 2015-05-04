@@ -88,8 +88,10 @@ Update:
 
 In eclipse Luna and oba 1.1.13, after a checkout finished, i got 2 errors (red cross circles on onebusaway-phone-webapp and onebusaway-msm-webapp) - it says 'The superclass “javax.servlet.http.HttpServlet” was not found'. Somehow these jar files / libraries are missing from the build path of these versions. So modify and add them in the pom.xml files of the 2 projects/modules like below.
 
-<name>onebusaway-phone-webapp</name>
-	<description>This is a simple webapp wrapper around the phone server to assist in startup and shutdown using the webapp container</description>
+pom.xml of onebusaway-phone-webapp, in section:
+`<name>onebusaway-phone-webapp</name>
+	
+<description>This is a simple webapp wrapper around the phone server to assist in startup and shutdown using the webapp container</description>`
 
 	<dependencies>
 		<dependency>
@@ -112,7 +114,8 @@ In eclipse Luna and oba 1.1.13, after a checkout finished, i got 2 errors (red c
 
 and
 
-<name>onebusaway-sms-webapp</name>
+*pom.xml of onebusaway-sms-webapp, in section:
+`<name>onebusaway-sms-webapp</name>`
 
     <dependencies>
         <dependency>
