@@ -85,10 +85,10 @@ I've experienced strange situations where Tomcat would silently fail on startup.
     log4j.appender.R.layout=org.apache.log4j.PatternLayout
     log4j.appender.R.layout.ConversionPattern=%-5p %-30.30c{1} %x - %m%n
 
-to the following file in my Tomcat installation
+to the following file in my Tomcat installation (this file is not existing in tomcat 7 - see "For tomcat 7" below)
 
     $CATALINA_HOME/common/classes/log4j.properties (as indicated above this is Tomcat 5 dir structure).
-    For tomcat 7: $CATALINA_HOME/lib/log4j.properties (or use this instruction http://tomcat.apache.org/tomcat-7.0-doc/logging.html#Using_Log4j)
+    For tomcat 7: $CATALINA_HOME/lib/log4j.properties (and/or use this instruction http://tomcat.apache.org/tomcat-7.0-doc/logging.html#Using_Log4j)
 
 ## Troubleshooting
 
