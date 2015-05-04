@@ -92,7 +92,7 @@ to the following file in my Tomcat installation (this file is not existing in to
 
 Note for log4j setup: I found it is hard to find so here are the packages you will need. To find "Extras":
 Read carefully!
-https://tomcat.apache.org/tomcat-7.0-doc/extras.html
+https://tomcat.apache.org/tomcat-7.0-doc/extras.html leads you to http://apachemirror.ovidiudan.com/tomcat/tomcat-7/v7.0.61/bin/extras/
 you will get tomcat-juli and tomcat-juli-adapters
 
 To find log4j.jar:
