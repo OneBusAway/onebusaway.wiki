@@ -84,6 +84,65 @@ When everything works correctly, you should see each OneBusAway Maven module che
 
 Note that on initial checkout, it may take a while to initially build all the projects in your workspace. In the background, the Maven plug-in is downloading all the project dependencies (there are a quite a few). This bulk download only happens once.
 
+Update: 
+
+In eclipse Luna and oba 1.1.13, after a checkout finished, i got 2 errors (red cross circles on onebusaway-phone-webapp and onebusaway-msm-webapp) - it says 'The superclass “javax.servlet.http.HttpServlet” was not found'. Somehow these jar files / libraries are missing from the build path of these versions. So modify and add them in the pom.xml files of the 2 projects/modules like below.
+
+`
+<name>onebusaway-phone-webapp</name>
+	<description>This is a simple webapp wrapper around the phone server to assist in startup and shutdown using the webapp container</description>
+
+	<dependencies>
+		<dependency>
+			<groupId>org.onebusaway</groupId>
+			<artifactId>onebusaway-phone</artifactId>
+			<version>${project.version}</version>
+		</dependency>
+		<dependency>
+			<groupId>junit</groupId>
+			<artifactId>junit</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+		    <groupId>javax.servlet</groupId>
+		    <artifactId>javax.servlet-api</artifactId>
+		    <version>3.0.1</version>
+		    <scope>provided</scope>
+		</dependency>
+	</dependencies>
+`
+
+and
+
+`
+<name>onebusaway-sms-webapp</name>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.onebusaway</groupId>
+            <artifactId>onebusaway-presentation</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-log4j12</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+		    <groupId>javax.servlet</groupId>
+		    <artifactId>javax.servlet-api</artifactId>
+		    <version>3.0.1</version>
+		    <scope>provided</scope>
+		</dependency>
+    </dependencies>
+`
+
+There is still 2 more errors but the same type of error, i have on onebusaway-presentation module/project. It says 'The method getTextContent() is undefined for the type Node' this is because of the order of the library/environment in build path being used. To solve it: You need to go to Properties for the project in eclipse. Then select "Java Build Path" and tab "Order and Export". Here you can arrange the order of dependencies. Ensure that your JRE is higher up then Maven Dependencies.
+
 ## What's next?
 
 Check out the [OneBusAway Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) to configure and run your instance of OneBusAway.
