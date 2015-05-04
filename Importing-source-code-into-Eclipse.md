@@ -88,7 +88,6 @@ Update:
 
 In eclipse Luna and oba 1.1.13, after a checkout finished, i got 2 errors (red cross circles on onebusaway-phone-webapp and onebusaway-msm-webapp) - it says 'The superclass “javax.servlet.http.HttpServlet” was not found'. Somehow these jar files / libraries are missing from the build path of these versions. So modify and add them in the pom.xml files of the 2 projects/modules like below.
 
-`
 <name>onebusaway-phone-webapp</name>
 	<description>This is a simple webapp wrapper around the phone server to assist in startup and shutdown using the webapp container</description>
 
@@ -110,11 +109,9 @@ In eclipse Luna and oba 1.1.13, after a checkout finished, i got 2 errors (red c
 		    <scope>provided</scope>
 		</dependency>
 	</dependencies>
-`
 
 and
 
-`
 <name>onebusaway-sms-webapp</name>
 
     <dependencies>
@@ -139,7 +136,6 @@ and
 		    <scope>provided</scope>
 		</dependency>
     </dependencies>
-`
 
 There is still 2 more errors but the same type of error, i have on onebusaway-presentation module/project. It says 'The method getTextContent() is undefined for the type Node' this is because of the order of the library/environment in build path being used. To solve it: You need to go to Properties for the project in eclipse. Then select "Java Build Path" and tab "Order and Export". Here you can arrange the order of dependencies. Ensure that your JRE is higher up then Maven Dependencies.
 
