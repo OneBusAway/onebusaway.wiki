@@ -15,9 +15,40 @@ TL;DR - Here are the high-level steps you'll need to take to launch the OneBusAw
 3. Implement a [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) or [SIRI](http://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information) real-time data feed *(We also support [other formats](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide))*
 4. Set up [a OneBusAway server](https://github.com/OneBusAway/onebusaway-application-modules/wiki#setting-up-a-onebusaway-server)
 5. Do some quality-control testing of arrival times
-6. Request to be added as a OneBusAway region - you can send an email to the [OBA Developers Group](https://groups.google.com/forum/#!forum/onebusaway-developers) requesting to be added as an experimental region.
+6. Request to be added as a OneBusAway region - you can send an email to the [OBA Developers Group](https://groups.google.com/forum/#!forum/onebusaway-developers) requesting to be added as an experimental region (see the next section).
 
-If you're a transit agency interested in learning about how you can bring OneBusAway to your city, you might want to check out the [OneBusAway Transit Agencies page](http://onebusaway.org/transit-agencies/).
+### Experimental vs. production regions
+
+**Experimental regions**
+
+We now support experimental regions in the OneBusAway iOS and Android applications.  These are regions that may not yet be ready for prime-time, but are in some stage of development.  For users to see experimental regions in the app, they need to go to the Settings and enable "Experimental regions".  This feature makes it easier for users to test a new region without needing to enter a custom API URL into the apps.
+
+To be added as an experimental region, the server maintainer needs to email a request to the [onebusaway-developers mailing list]((https://groups.google.com/forum/#!forum/onebusaway-developers)).  If there are no objections, then the region is added as experimental.
+
+**Production regions**
+
+We have a higher bar for on-boarding "production" regions, which are available in all the OneBusAway apps by default (iOS, Android, Windows Phone, Windows 8), and featured on http://onebusaway.org.  This is to help
+protect the OneBusAway brand, especially related to user reviews online.
+
+To be added as a production region, a region must first be added as an experimental region following the above process.  If everything works well, the server maintainer can submit a request to the onebusaway-developers
+list to be added as a production region.  The request will be granted at the discretion of the board if the following conditions are met:
+
+* OneBusAway server has been operational for 1 month (30 days) with server available for 99.5% of the time (not necessarily real-time data, but at least schedule data must have been provided).
+* Sufficient real-time information is provided for major portions of the region.  We've left this up to the
+discretion of the OneBusAway Board, since there are situations where an OneBusAway region may have real-time information for the major agency in the region, but may also want to include schedule data for connected
+agencies (who may not have real-time info) for the convenience of riders.  In other words, we don't want to discourage adding new agencies to a region simply because real-time info isn't available for that agency.
+* On-the-ground tests of real-time arrival accuracies must be performed, to ensure quality data will be provided to users.  We're leaving the exact parameters to the OneBusAway server maintainer, on the honor system.
+* OneBusAway apps must be pre-verified to function with the server URL (this should happen as part of being an experimental region).  OneBusAway server must accept the original Android, iOS, Windows Phone, and Windows 8
+app API keys (as defined [here](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide#using-the-official-oba-mobile-apps-with-your-oba-server).
+* OneBusAway server must support the original OneBusAway real-time and discovery APIs (as exist in the current 
+[onebusaway-api-webapp project](https://github.com/OneBusAway/onebusaway-application-modules/tree/master/onebusaway-api-webapp)).  (The OneBusAway apps may be modified to support SIRI in the future, at which point the SIRI API would also be acceptable for real-time info.)
+* OneBusAway server maintainer must commit to maintaining the GTFS schedule data (including building and deploying a new bundle for schedules changes) while the region is in production.
+
+We also strongly suggest that OneBusAway server maintainers notify users of planned maintenance and service outages via service alerts (from within the OneBusAway admin console) and social media (including the Twitter feed
+shown in the app), if available, and that OneBusAway server maintainers update their server software within 3 months following the release of a new version.
+
+For removing production and experimental regions from the apps - after a complaint is lodged, the OneBusAway Board would contact the maintainers of that region and give them one week to respond.  After considering the
+situation, removing the region would be at the discretion of the board.  We don't envision this happening, as long as OneBusAway servers are actively maintained.
 
 ## Implementation details of OneBusAway Multi-region
 
