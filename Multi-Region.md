@@ -1,10 +1,4 @@
-Prior to August 2013, the official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps only functioned in Puget Sound.
-
-[New OBA server instances](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments) had started to emerge in cities such as Tampa and Atlanta, and we wanted to make the apps available in cities outside of Puget Sound.
-
-To extend the existing official OBA mobile apps to new cities, the apps were modified to support multiple “regions” - using this design Puget Sound is one region, while Tampa another, etc.
-
-The OneBusAway Multi-region initiative with full support for multiple regions on the Android, iPhone, Windows Phone, and Windows 8 apps [officially launched](http://onebusaway.blogspot.com/2013/09/onebusaway-multi-region-has-officially.html) in September 2013!
+Want to launch the OneBusAway mobile apps for [iPhone](https://itunes.apple.com/us/app/onebusaway/id329380089), [Android](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot), [Windows Phone](http://www.windowsphone.com/en-us/store/app/onebusaway/30dcbcc4-e3d0-df11-9eae-00237de2db9e?type=phoneapp&id=30dcbcc4-e3d0-df11-9eae-00237de2db9e&source=onebusawaysite), [Windows 8](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7)) in your city?  You're in the right place!
 
 ## Creating a new OneBusAway region
 
@@ -55,6 +49,14 @@ situation, removing the region would be at the discretion of the board.  We don'
 If you're interested in the nitty-gritty, below are the technical details of how the OneBusAway Multi-region project works.
 
 *Note - if you're interested in how multiple areas of Puget Sound (e.g., King County Metro, Sound Transit) are supported within the Puget Sound OneBusAway instance, see the [OBA Puget Sound Architecture page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Architecture)*
+
+Prior to August 2013, the official OneBusAway (OBA) Android, iPhone, and Windows Phone mobile apps only functioned in Puget Sound.
+
+[New OBA server instances](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments) had started to emerge in cities such as Tampa and Atlanta, and we wanted to make the apps available in cities outside of Puget Sound.
+
+To extend the existing official OBA mobile apps to new cities, the apps were modified to support multiple “regions” - using this design Puget Sound is one region, while Tampa another, etc.
+
+The OneBusAway Multi-region initiative with full support for multiple regions on the Android, iPhone, Windows Phone, and Windows 8 apps [officially launched](http://onebusaway.blogspot.com/2013/09/onebusaway-multi-region-has-officially.html) in September 2013!
 
 To support “multi-region” apps, we are using a centralized [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=0) to hold a list of OBA servers.  The contents of this directory is made available to mobile apps via the "Regions API".  
 
