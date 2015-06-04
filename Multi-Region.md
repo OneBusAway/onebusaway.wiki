@@ -11,7 +11,7 @@ The OneBusAway Multi-region initiative with full support for multiple regions on
 TL;DR - Here are the high-level steps you'll need to take to launch the OneBusAway mobile apps in your area:
 
 1. Get your transit data in the [GTFS format](https://developers.google.com/transit/gtfs/reference)
-2. Have an AVL system that produces arrival estimates (*Note: there is some work going on to remove this requirement - [contact us](https://groups.google.com/forum/#!forum/onebusaway-developers) if you're interested, and also check out the [TransiTime project](http://www.transitime.org/)*)
+2. Have an AVL system that produces arrival estimates (*Note: there is some work going on to remove this requirement - [contact us](https://groups.google.com/forum/#!forum/onebusaway-developers) if you're interested, and also check out the [TransiTime project](http://www.transitime.org/), which can be used to generate arrival times from GPS data*)
 3. Implement a [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) or [SIRI](http://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information) real-time data feed *(We also support [other formats](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide))*
 4. Set up [a OneBusAway server](https://github.com/OneBusAway/onebusaway-application-modules/wiki#setting-up-a-onebusaway-server)
 5. Do some quality-control testing of arrival times
