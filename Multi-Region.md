@@ -4,15 +4,26 @@ Prior to August 2013, the official OneBusAway (OBA) Android, iPhone, and Windows
 
 To make the existing official OBA mobile apps aware of other cities, the apps were modified to support multiple “regions” - using this design Puget Sound is one region, while Tampa another, etc.
 
-The OneBusAway Multi-region Initiative with full support for multiple regions on the Android, iPhone, Windows Phone, and Windows 8 apps [officially launched](http://onebusaway.blogspot.com/2013/09/onebusaway-multi-region-has-officially.html) in September 2013!  
+The OneBusAway Multi-region initiative with full support for multiple regions on the Android, iPhone, Windows Phone, and Windows 8 apps [officially launched](http://onebusaway.blogspot.com/2013/09/onebusaway-multi-region-has-officially.html) in September 2013!
 
-Below are the technical details of how the OneBusAway Multi-region project works, as well as the expectations for both new OneBusAway server deployments as well as new multi-region apps.
+## Creating a new OneBusAway region
 
-If you're a transit agency interested in learning about how you can bring OneBusAway to your city, you might want to check out the [OneBusAway Transit Agencies page](http://onebusaway.org/transit-agencies/).  If you've already set up a OBA server, you can jump straight to the ["OBA Region Admins - Setting up a new OneBusAway region" section](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region#oba-region-admins---setting-up-a-new-onebusaway-region)
+TL;DR - Here are the high-level steps you'll need to take to launch the OneBusAway mobile apps in your area:
+
+1. Get your transit data in the [GTFS format](https://developers.google.com/transit/gtfs/reference)
+2. Have an AVL system that produces arrival estimates (*Note: we're working removing this requirement - [contact us](https://groups.google.com/forum/#!forum/onebusaway-developers) if you're interested*)
+3. Implement a [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) or [SIRI](http://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information) real-time data feed *(We also support [other formats](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide))*
+4. Set up [a OneBusAway server](https://github.com/OneBusAway/onebusaway-application-modules/wiki#setting-up-a-onebusaway-server)
+5. Do some quality-control testing of arrival times
+6. Request to be added as a OneBusAway region - you can send an email to the [OBA Developers Group](https://groups.google.com/forum/#!forum/onebusaway-developers) requesting to be added as an experimental region.
+
+If you're a transit agency interested in learning about how you can bring OneBusAway to your city, you might want to check out the [OneBusAway Transit Agencies page](http://onebusaway.org/transit-agencies/).
+
+## Implementation details of OneBusAway Multi-region
+
+If you're interested in the nitty-gritty, below are the technical details of how the OneBusAway Multi-region project works.
 
 *Note - if you're interested in how multiple areas of Puget Sound (e.g., King County Metro, Sound Transit) are supported within the Puget Sound OneBusAway instance, see the [OBA Puget Sound Architecture page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Architecture)*
-
-## Supporting “Multi-region" Apps
 
 To support “multi-region” apps, we are using a centralized [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AsoU647elPShdHlYc0RJbkEtZnVvTW11WE5NbHNiMXc#gid=0) to hold a list of OBA servers.  The contents of this directory is made available to mobile apps via the "Regions API".  
 
