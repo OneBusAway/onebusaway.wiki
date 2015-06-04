@@ -9,7 +9,7 @@ TL;DR - Here are the high-level steps you'll need to take to launch the OneBusAw
 3. Implement a [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) or [SIRI](http://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information) real-time data feed *(We also support [other formats](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide))*
 4. Set up [a OneBusAway server](https://github.com/OneBusAway/onebusaway-application-modules/wiki#setting-up-a-onebusaway-server)
 5. Do some quality-control testing of arrival times
-6. Request to be added as a OneBusAway region - you can send an email to the [OBA Developers Group](https://groups.google.com/forum/#!forum/onebusaway-developers) requesting to be added as an experimental region (see the next section).  You'll need to provide us some basic information about your OneBusAway server/region - see the ["Instructions" tab on this Google Doc spreadsheet](https://docs.google.com/spreadsheets/d/11WpYOQn__NDjtvWgW0tjyqeLFoqxnZmmjklF9yP9ioU/edit#gid=1) for details.  Or, just email the developers group with any questions.
+6. Request to be added as a OneBusAway region - you can send an email to the [OBA Developers Group](https://groups.google.com/forum/#!forum/onebusaway-developers) requesting to be added as an experimental region (see the next section).  You'll need to provide us with some basic information about your OneBusAway server/region - see the ["Instructions" tab on this Google Doc spreadsheet](https://docs.google.com/spreadsheets/d/11WpYOQn__NDjtvWgW0tjyqeLFoqxnZmmjklF9yP9ioU/edit#gid=1) for details.  Or, just email the developers group with any questions.
 
 ### Experimental vs. production regions
 
