@@ -12,7 +12,7 @@ The core features of OneBusAway are contained in the OneBusAway Application Suit
 
 ## Other Libraries
 
-  * [**onebusaway**] - Common parent Maven POM that defines a number of common project settings, like project license, distribution management, and artifact signing
+  * [**onebusaway**](https://github.com/OneBusAway/onebusaway) - Common parent Maven POM that defines a number of common project settings, like project license, distribution management, and artifact signing
   * [**onebusaway-collections**](https://github.com/OneBusAway/onebusaway-collections/wiki) - Common collection and utilities classes used by a number of modules.
   * [**onebusaway-csv-entities**](https://github.com/OneBusAway/onebusaway-entities/wiki) - A Java library for reading and writing entities from comma-separated-values files.
   * [**onebusaway-service-alerts**](https://github.com/OneBusAway/onebusaway-service-alerts/wiki) - Application for producing and managing service alerts on the transit agency side.
