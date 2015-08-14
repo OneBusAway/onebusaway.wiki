@@ -62,4 +62,4 @@ Information coming soon...
 
 # RideTime
 
-[LogicTree, LLC](http://www.logictree.com/) is using OneBusAway as the framework for their [RideTime system](http://www.logictree.com/news/2015/06/logictree-unveils-ridetime-formerly-ontime-transit), which is available on [Android](https://play.google.com/store/apps/details?id=com.logictree.ontime), [iOS](https://itunes.apple.com/us/app/ridetime/id944117372?mt=8), and Windows Phone.  Currently supported agencies include [Des Moines Area Regional Transit (DART)](https://www.ridedart.com/).
+[LogicTree, LLC](http://www.logictree.com/) is using OneBusAway as the framework for their [RideTime system](http://www.logictree.com/news/2015/06/logictree-unveils-ridetime-formerly-ontime-transit), which is available on [Android](https://play.google.com/store/apps/details?id=com.logictree.ontime), [iOS](https://itunes.apple.com/us/app/ridetime/id944117372?mt=8), and [Windows Phone](https://www.microsoft.com/en-us/store/apps/ridetime/9wzdncrcv73s).  Currently supported agencies include [Des Moines Area Regional Transit (DART)](https://www.ridedart.com/).
