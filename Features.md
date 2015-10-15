@@ -10,7 +10,7 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 The core features of OneBusAway are contained in the OneBusAway Application Suite.  Check out the [OneBusAway Application Suite wiki page](https://github.com/OneBusAway/onebusaway-application-modules/wiki) for details.
 
-## Other Libraries
+#### Other Libraries
 
   * [**onebusaway**](https://github.com/OneBusAway/onebusaway) - Common parent Maven POM that defines a number of common project settings, like project license, distribution management, and artifact signing
   * [**onebusaway-collections**](https://github.com/OneBusAway/onebusaway-collections/wiki) - Common collection and utilities classes used by a number of modules.
