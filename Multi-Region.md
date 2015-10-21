@@ -15,7 +15,7 @@ TL;DR - Here are the high-level steps you'll need to take to launch the OneBusAw
 
 **Experimental regions**
 
-We now support experimental regions in the OneBusAway iOS and Android applications.  These are regions that may not yet be ready for prime-time, but are in some stage of development.  For users to see experimental regions in the app, they need to go to the Settings and enable "Experimental regions".  This feature makes it easier for users to test a new region without needing to enter a custom API URL into the apps.
+We support experimental regions in the OneBusAway iOS and Android applications.  These are regions that may not yet be ready for prime-time, but are in some stage of development.  For users to see experimental regions in the app, they need to go to the Settings and enable "Experimental regions".  This feature makes it easier for users to test a new region without needing to enter a custom API URL into the apps.
 
 To be added as an experimental region, the server maintainer needs to email a request to the [onebusaway-developers mailing list](https://groups.google.com/forum/#!forum/onebusaway-developers).  If there are no objections, then the region is added as experimental.
 
