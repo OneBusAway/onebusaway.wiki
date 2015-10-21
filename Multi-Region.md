@@ -38,7 +38,7 @@ app API keys (as defined [here](https://github.com/OneBusAway/onebusaway-applica
 [onebusaway-api-webapp project](https://github.com/OneBusAway/onebusaway-application-modules/tree/master/onebusaway-api-webapp)).  (The OneBusAway apps may be modified to support SIRI in the future, at which point the SIRI API would also be acceptable for real-time info.)
 * OneBusAway server maintainer must commit to maintaining the GTFS schedule data (including building and deploying a new bundle for schedules changes) while the region is in production.
 
-We also strongly suggest that OneBusAway server maintainers notify users of planned maintenance and service outages via service alerts (from within the OneBusAway admin console) and social media (including the Twitter feed
+We also strongly suggest that OneBusAway server maintainers notify users of planned maintenance and service outages via service alerts (from within the OneBusAway admin console - see [this page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Creating-Service-Alerts) for instructions) and social media (including the Twitter feed
 shown in the app), if available, and that OneBusAway server maintainers update their server software within 3 months following the release of a new version.
 
 For removing production and experimental regions from the apps - after a complaint is lodged, the OneBusAway Board would contact the maintainers of that region and give them one week to respond.  After considering the
