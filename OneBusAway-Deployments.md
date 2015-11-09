@@ -62,6 +62,8 @@ OneBusAway presents an ideal platform to allow RTPI to be rolled out to the smal
 
 Using the OneBusAway-NYC branch we have a demonstration system including the web application, api and sms components. Live tracking is done via the HTTP interface within the vehicle-tracking webapp via Android handsets and a custom hardware solution. Current efforts are concentrating on running a trial live installation for one of the 14 regional councils.
 
+# (In Development - Lappeenranta , Finland)
+
 # (In Development - Bahia Blanca, Argentina)
 
 http://www.unixono.com.ar
