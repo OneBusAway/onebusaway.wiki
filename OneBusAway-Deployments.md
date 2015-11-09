@@ -37,6 +37,12 @@ http://www.yorkregiontransit.com/en/ridingwithus/apps.asp
 
 York Region Transit / VIVA has launched OneBusAway in York, Canada.  York features custom-branded versions of the [Android](https://play.google.com/store/apps/details?id=can.yrt.onebusaway) and [iOS](https://itunes.apple.com/us/app/yrt-viva/id907906167?ls=1&mt=8) apps, and is also featured in the [main OneBusAway apps](http://onebusaway.org/) as well.
 
+# Rogue Valley Transportation District, Oregon
+
+http://www.rvtd.org/index.php
+
+RVTD in Jackson County, Oregon officially became a production OneBusAway region in September 2015.
+
 # Washington, D.C. (beta)
 
 http://oba.mobilitylab.org/where/standard/
