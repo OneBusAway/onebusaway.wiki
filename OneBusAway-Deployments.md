@@ -1,4 +1,6 @@
-This page describes and links to the various OneBusAway deployments around the world.
+A list of all the production OneBusAway deployments is on the main [OneBusAway Deployments page](http://onebusaway.org/onebusaway-deployments/).
+
+The below page includes additional information on both production and experimental deployments of OneBusAway.
 
 # Puget Sound Region
 
