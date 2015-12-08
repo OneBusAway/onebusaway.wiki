@@ -10,6 +10,7 @@ You can also ask questions in the following place:
 * The [onebusaway-developers](https://groups.google.com/group/onebusaway-developers) mailing list
 * Other mailing lists: see the full lists of mailing lists on the [[Contact Us page|Contact Us]].
 * IRC: #onebusaway on Freenode
+* Slack - Sign up at https://onebusaway.herokuapp.com
 
 ## Working with the Code
 
