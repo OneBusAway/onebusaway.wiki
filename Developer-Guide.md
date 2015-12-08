@@ -1,5 +1,13 @@
 OneBusAway is open-source software, which means we'd love to have developers like you get involved by working with the code and contributing changes.  This document is a general guide to working with OneBusAway source-code.  Note that some individual OneBusAway projects and modules may have more specific developer documentation as well.
 
+## Individual Contributor License Agreement (ICLA)
+
+To ensure that the app source code remains fully open-source under a common license, we require that contributors sign [an electronic ICLA](https://docs.google.com/forms/d/12jV-ByyN186MuPotMvxJtNKtSaGGTnEHm8rXomM2bm4/viewform) before contributions can be merged.
+
+## Code of Conduct
+
+This project adheres to the [Open Code of Conduct](http://todogroup.org/opencodeofconduct/#OneBusAway/conduct@onebusaway.org). By participating, you are expected to honor this code.
+
 ## Getting Help
 
 If you have trouble working with OneBusAway source-code, there are a couple of ways to get help. 
