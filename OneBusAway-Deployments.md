@@ -68,7 +68,9 @@ Using the OneBusAway-NYC branch we have a demonstration system including the web
 
 http://www.unixono.com.ar
 
-Information coming soon...
+# (In Development - San Joaquin Regional Transit District, CA)
+
+http://www.obartd.com/onebusaway-webapp/
 
 # RideTime
 
