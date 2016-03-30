@@ -43,12 +43,12 @@ http://www.rvtd.org/index.php
 
 RVTD in Jackson County, Oregon officially became a production OneBusAway region in September 2015.
 
-# Washington, D.C. (beta)
+# Washington, D.C.
 
-http://oba.mobilitylab.org/where/standard/
-http://oba.mobilitylab.org/nextgen/
+http://buseta.wmata.com
 
-Independent developer Kurt Raschke teamed with Mobility Lab to deploy a beta version of OneBusAway to Washington, D.C.  See [this article](http://mobilitylab.org/2013/10/25/onebusaway-demo-app-offers-best-transit-info-yet-for-dc-users/) for details.
+WMATA in Washington, DC officially became a production OneBusAway region in March 2016.
+Link to WMATA Press Release: http://www.wmata.com/about_metro/news/PressReleaseDetail.cfm?ReleaseID=6074
 
 # Bear Transit (UC Berkeley) (beta)
 
