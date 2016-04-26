@@ -12,17 +12,12 @@ Additional Quick Start located [here] (https://github.com/OneBusAway/onebusaway-
 
 Are you looking for help with deploying OneBusAway or a custom solution for your agency? Feel free to [[contact us|Contact Us]] for more information.
 
-## For Developers wanting to work with transit data
+## For Developers wanting to improve OneBusAway or work with transit data
 
-OneBusAway provides a complete open-source implementation of a web application, REST API, and many mobile apps.  Check out the [OneBusAway Features page](https://github.com/OneBusAway/onebusaway/wiki/Features) for more details on what OneBusAway has to offer.
+OneBusAway provides a complete open-source implementation of a web application, REST API, and many mobile apps.  Check out the [OneBusAway Features page](https://github.com/OneBusAway/onebusaway/wiki/Features) for more details on what OneBusAway has to offer.  Want to help?  Check out the [[Developer Guide]] for information on how to get the source and contribute to the project.  Also check out [[Project Governance|Governance]] for details on how the project is managed.  
+All current and potential developers should use the [[RoadMap]].
 
 OneBusAway also provides a number of libraries and utilities to work with transit data, including support for many standard formats such as [GTFS](https://developers.google.com/transit/gtfs), [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime), and [SIRI](http://siri.org.uk).
-
-## For Developers wanting to improve OneBusAway
-
-All of our tools are open-source software, making them free to use and extend.  Want to help?  Check out the [[Developer Guide]] for information on how to get the source and contribute to the project.  Also check out [[Project Governance|Governance]] for details on how the project is managed.
-
-All current and potential developers should use the [[RoadMap]].
 
 (And we'd like to take a second to specially thank EJ Technologies for their support of open source software by making JProfiler free to use for our team--check out JProfiler at: http://www.ej-technologies.com/products/jprofiler/overview.html)
 
