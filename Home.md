@@ -14,7 +14,7 @@ Are you looking for help with deploying OneBusAway or a custom solution for your
 
 ## For Developers wanting to improve OneBusAway or work with transit data
 
-OneBusAway provides a complete open-source implementation of a web application, REST API, and many mobile apps.  Check out the [OneBusAway Features page](https://github.com/OneBusAway/onebusaway/wiki/Features) for more details on what OneBusAway has to offer.  Want to help?  Check out the [[Developer Guide]] for information on how to get the source and contribute to the project.  Also check out [[Project Governance|Governance]] for details on how the project is managed.  
+OneBusAway provides a complete open-source implementation of a web application, REST API, and many mobile apps.  Check out the [OneBusAway Features page](https://github.com/OneBusAway/onebusaway/wiki/Features) for more details on what OneBusAway has to offer.  Want to help?  Check out the [OneBusAway Developer Wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki) for information on how to get the source and contribute to the project.  Also check out [[Project Governance|Governance]] for details on how the project is managed.  
 All current and potential developers should use the [[RoadMap]].
 
 OneBusAway also provides a number of libraries and utilities to work with transit data, including support for many standard formats such as [GTFS](https://developers.google.com/transit/gtfs), [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime), and [SIRI](http://siri.org.uk).
