@@ -29,7 +29,7 @@ OneBusAway got its start as a set of tools for riders of a number of transit age
 
 The transit data that powers the Puget Sound instance of OneBusAway is also available through a [REST API service](http://onebusaway.org/p/OneBusAwayApiService).
 
-## Other Places OneBusAway is working
+## Other Places OneBusAway is deployed
 
 OneBusAway has expanded beyond the Seattle/Puget Sound region.  See the [[OneBusAway Deployments]] page for more information.
 
