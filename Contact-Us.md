@@ -11,9 +11,12 @@ We have a number of mailing lists for asking questions about OneBusAway.  Mailin
 * [onebusaway-issues](https://groups.google.com/group/onebusaway-issues) - A read-only log of OneBusAway bugs and issues
 * [onebusaway-ci](https://groups.google.com/group/onebusaway-ci) - A read-only log for our continuous integration server at http://ci.onebusaway.org/
 
-## IRC
+## Chat
+
+Our Slack group is https://onebusaway.slack.com.  You can sign up at https://onebusaway.herokuapp.com/.
 
 OneBusAway developers occasionally hang out at `#onebusaway` on FreeNode.
+
 ## Other
 
 If one of the mailing lists isn't appropriate for your question, you can always send us an email at info@onebusaway.org.
