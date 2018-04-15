@@ -85,7 +85,7 @@ Next we need the MySQL Connector Java Library. This will allow OneBusAway to use
 
 `rm -rf mysql-connector-java-5.1.46`
 
-Create the MySQL Database## 
+## Create the MySQL Database
 Now we are going to create the database that OneBusAway will use to store user and API data. To do this run the following command:
 
 `mysql -p -e "CREATE DATABASE oba; GRANT ALL PRIVILEGES ON oba.* TO 'oba'@'localhost' IDENTIFIED BY 'newPassword';"`
