@@ -62,7 +62,7 @@ Next we need to download the GTFS Data from the transit agency. With this data w
 
 `wget http://transitagency.example.com/gtfs.zip`
 
-In the proceeding command, replace http://transitagency.example.com/gtfs.zip with the full URL of the GTFS from your respective transit agency. Take note of the actual file name being downloaded, as it will be needed later.
+In the proceeding command, replace **http://transitagency.example.com/gtfs.zip** with the full URL of the GTFS from your respective transit agency. Take note of the actual file name being downloaded, as it will be needed later.
 
 ## Build the Transit Data Bundle
 Now it is time to build the Transit Data Bundle that OneBusAway will use to display route and schedule information. To do this run the following command:
@@ -91,7 +91,7 @@ Now we are going to create the database that OneBusAway will use to store user a
 
 `mysql -p -e "CREATE DATABASE oba; GRANT ALL PRIVILEGES ON oba.* TO 'oba'@'localhost' IDENTIFIED BY 'newPassword';"`
 
-In the above command, replace newPassword with something secure. This will be the password for the MySQL user oba who will only have access to the database oba. When prompted for a password, enter the password of the MySQL root user that you set while installing MySQL.
+In the above command, replace **newPassword** with something secure. This will be the password for the MySQL user oba who will only have access to the database oba. When prompted for a password, enter the password of the MySQL root user that you set while installing MySQL.
 
 ## Stop the Tomcat7 Service
 To prepare for deployment, we need to stop the Tomcat 7 service. To do this run the following command:
