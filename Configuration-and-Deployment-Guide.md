@@ -31,7 +31,7 @@ The MySQL Server is used to store OneBusAway user data and API keys. To install 
 
 During the install process, you will be prompted to create a password for the root MySQL user. Make sure to take note of the password you set because it will be needed later.
 
-Acquiring the Source Code## 
+## Acquiring the Source Code
 Now that all of the required supporting software is installed, we must now download the source code from the OneBusAway repository on GitHub. To do this, run the following commands in sequence:
 
 `mkdir /oba`
