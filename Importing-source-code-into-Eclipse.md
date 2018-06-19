@@ -1,3 +1,7 @@
+***EDIT June 19, 2018***
+
+***The below developer guide applied to v1.x of OneBusAway. The master branch is now at 2.0.0-SNAPSHOT (pre-release of v2), and you should look at an early version of an [updated Developer Guide for v2.0](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Enterprise-Webapp-Configuration) if you're trying to build the master branch.***
+
 ## Downloading Eclipse
 We recommend that you use the [Eclipse IDE for Java EE Developers] (http://www.eclipse.org/downloads/).  Make sure you grab the correct 32-bit or 64-bit version, depending on your machine.  We also strongly suggest using JDK 7 (i.e., version 1.7) for Eclipse.
 
