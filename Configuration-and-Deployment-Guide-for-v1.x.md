@@ -23,10 +23,6 @@ This is the open source version of the Java 8 JDK Runtime Environment. To instal
 This software is used to serve the OneBusAway web application. To install it run the following command:
 
 `apt-get install tomcat8`
-### Git
-This software is required for downloading the source code from the OneBusAway repository on GitHub. To install it run the following command:
-
-`apt-get install git`
 
 ### MySQL Server
 The MySQL Server is used to store OneBusAway user data and API keys. Since Debian no longer has MySQL in its application repository as of Debian 9, it is a little more complicated to install. To install it, run the following commands:
