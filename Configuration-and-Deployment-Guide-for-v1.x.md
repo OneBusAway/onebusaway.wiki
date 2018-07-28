@@ -45,7 +45,7 @@ During the install process, you will be prompted to create a password for the ro
 Now that all of the required supporting software is installed, we must now download the binaries from OneBusAway or we must compile and build the binaries from the source code.
 
 ### Compile and Build the Binaries
-It is recommended that if you are not making any changes to the source code of OBA and just want to install it, **do not** attempt to compile and build the binaries, instead skip to the Download the Binaries step.
+It is recommended that you **do not** attempt to compile and download the binaries if you are not going to make any changes to OneBusAway's source code. If you just want to install it skip this and proceed to the Download the Binaries step.
 
 If you are keen to make changes to the source code of OBA, please see the [Build and Compile Guide for v1.x](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Build-and-Compile-Guide-for-v1.x).
 
