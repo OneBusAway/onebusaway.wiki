@@ -186,7 +186,7 @@ By default Tomcat uses a very small amount of memory. Usually this is not enough
 Change the line that says `JAVA_OPTS="-Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweepGC"` to `JAVA_OPTS="-Djava.awt.headless=true -Xss4m -Xmx2g -XX:+UseConcMarkSweepGC"`
 
 Note the **Xmx** variable. This variable is used to indicate to Tomcat exactly how much memory it is allowed to use. You may need to tweak this variable dependent on the size of the transit agency.
-Also note the **Xss** variable. This variable is used to indciate to Tomcat what the maximum stack size it is allowed to have. You may also need to tweak this variable dependent on the size of the transit agency.
+Also note the **Xss** variable. This variable is used to indciate to Tomcat the maximum stack size it is allowed to have. You may also need to tweak this variable dependent on the size of the transit agency.
 
 ## Start the Tomcat8 Service
 Finally we can start the Tomcat8 Service to see if everything worked. In a second SSH window you may want to run the following command so that you can watch the output of the Tomcat8 service as OneBusAway starts up for the first time:
