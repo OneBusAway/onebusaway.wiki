@@ -52,7 +52,7 @@ If you are keen to make changes to the source code of OBA, please see the [Build
 **Please note:** If you build the binaries instead of downloading them, the paths in the remaining commands in this guide may vary from the actual locations of the built binaries. You will need to adjust the commands accordingly.
 
 ### Download the Binaries
-You can download pre-compiled binaries for OneBusAway from: (http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/). If you wish to browse the repository to hand pick the version you want to use, make sure to download the files that resulted from the same version build. This can be determined based on the name of the directory which reflects the respective version name of the build (e.g. 1.1.18) that the individual jar files are located in. If you do not care about versions, go for the latest by downloading them with the following commands:
+You can download pre-compiled binaries for OneBusAway from: http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/. If you wish to browse the repository to hand pick the version you want to use, make sure to download the files that resulted from the same version build. This can be determined based on the name of the directory which reflects the respective version name of the build (e.g. 1.1.18) that the individual jar files are located in. If you do not care about versions, go for the latest by downloading them with the following commands:
 
 `cd /oba`
 `wget http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/onebusaway-combined-webapp/1.1.18/onebusaway-combined-webapp-1.1.18-full.war`
