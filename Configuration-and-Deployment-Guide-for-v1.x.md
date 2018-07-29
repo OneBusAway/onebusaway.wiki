@@ -14,6 +14,9 @@ This guide assumes the end user already knows how to set up a server (virtual or
 When setting up Debian 9 using the installer, be certain not to install any additional components except for the SSH server and standard system utilities. You can probably get away with including more on the server but this guide is written with a clean, lightweight server environment in mind and making your server the same will help insure success. Also, the less that is running on the server, the more resources available for OneBusAway.
 You will need access to the root user to follow this guide. All commands are executed as the root user.
 ## Installing Required Software
+Before performing these steps, make sure Debian's Software Repository is up to date. To do this, run this command.
+`apt-get update`
+
 Using Debian 9, the following software must be installed:
 ### OpenJDK Runtime Environment 8
 This is the open source version of the Java 8 JDK Runtime Environment. To install it run the following command:
