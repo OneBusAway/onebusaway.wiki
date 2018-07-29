@@ -79,6 +79,8 @@ In the proceeding command, replace **http://transitagency.example.com/gtfs.zip**
 ## Build the Transit Data Bundle
 Now it is time to build the Transit Data Bundle that OneBusAway will use to display route and schedule information. To do this run the following command:
 
+`mkdir /oba/gtfs`
+
 `cd /oba`
 
 `java -jar -Xss4m -Xmx1g onebusaway-transit-data-federation-builder-1.1.18-withAllDependencies.jar /oba/gtfs.zip /oba/gtfs`
