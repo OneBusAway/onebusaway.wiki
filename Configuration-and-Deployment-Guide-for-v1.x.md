@@ -59,6 +59,8 @@ You can download pre-compiled binaries for OneBusAway from: http://nexus.onebusa
 
 If you do not care about versions, go for the latest by downloading them with the following commands:
 
+`mkdir oba`
+
 `cd /oba`
 
 `wget http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/onebusaway-combined-webapp/1.1.18/onebusaway-combined-webapp-1.1.18-full.war`
