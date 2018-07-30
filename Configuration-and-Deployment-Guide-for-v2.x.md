@@ -277,35 +277,44 @@ Take note of the last bean in the XML. This is an API key for testing purposes. 
 `nano /var/lib/tomcat8/webapps/ROOT/WEB-INF/classes/data-sources.xml`
 
     <?xml version="1.0" encoding="UTF-8"?>
-    <beans xmlns="http://www.springframework.org/schema/beans" xmlns:aop="http://www.springframework.org/schema/aop" xmlns:context="http://www.springframework.org/schema/context" xmlns:jee="http://www.springframework.org/schema/jee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.0.xsd http://www.springframework.org/schema/aop http://www.springframework.org/schema/aop/spring-aop-3.0.xsd http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee-3.0.xsd">
-      <bean id="transitDataService" class="org.springframework.remoting.caucho.HessianProxyFactoryBean">
-        <property name="serviceUrl" value="http://localhost:8080/onebusaway-transit-data-federation-webapp/remoting/transit-data-service" />
-        <property name="serviceInterface" value="org.onebusaway.transit_data.services.TransitDataService" />
-      </bean>
-      <!-- Database Configuration -->
-      <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
-        <property name="driverClassName" value="com.mysql.jdbc.Driver" />
-        <property name="url" value="jdbc:mysql://127.0.0.1/oba?characterEncoding=UTF-8" />
-        <property name="username" value="oba" />
-        <property name="password" value="newPassword" />
-      </bean>
-      <alias name="dataSource" alias="mutableDataSource" />
-      <!-- Other Stuff: -->
-      <bean id="serviceAreaServiceImpl" class="org.onebusaway.presentation.impl.ServiceAreaServiceImpl">
-        <property name="calculateDefaultBoundsFromAgencyCoverage" value="true" />
-      </bean>
-      <bean class="org.onebusaway.container.spring.PropertyOverrideConfigurer">
-        <property name="properties">
-          <props>
-            <prop key="cacheManager.cacheManagerName">org.onebusaway.nyc_webapp.cacheManager</prop>
-          </props>
-        </property>
-      </bean>
-      <bean id="siriCacheService" class="org.onebusaway.presentation.services.cachecontrol.SiriCacheServiceImpl">
-        <property name="disabled" value="true" />
-      </bean>
-      <bean id="searchServiceImpl" class="org.onebusaway.presentation.impl.search.SearchServiceImpl" />
-      <bean id="enterpriseGeocoderImpl" class="org.onebusaway.geocoder.enterprise.impl.EnterpriseGoogleGeocoderImpl" />
+    <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:context="http://www.springframework.org/schema/context" xmlns:aop="http://www.springframework.org/schema/aop" xmlns:jee="http://www.springframework.org/schema/jee" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.0.xsd http://www.springframework.org/schema/aop http://www.springframework.org/schema/aop/spring-aop-3.0.xsd http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee-3.0.xsd">
+        <!-- Transit Data Service -->
+        <bean id="transitDataService" class="org.springframework.remoting.caucho.HessianProxyFactoryBean">
+            <property name="serviceUrl" value="http://localhost:8080/onebusaway-transit-data-federation-webapp/remoting/transit-data-service" />
+            <property name="serviceInterface" value="org.onebusaway.transit_data.services.TransitDataService" />
+        </bean>
+        <bean id="configurationServiceClient" class="org.onebusaway.util.impl.configuration.ConfigurationServiceClientFileImpl" >
+            <constructor-arg type="java.lang.String" value="/var/lib/obanyc/config.json"/>
+        </bean>
+        <!-- Database Configuration -->
+        <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
+            <property name="driverClassName" value="com.mysql.jdbc.Driver" />
+            <property name="url" value="jdbc:mysql://127.0.0.1/oba?characterEncoding=UTF-8" />
+            <property name="username" value="oba" />
+            <property name="password" value="Pgy4OyTB" />
+        </bean>
+        <alias name="dataSource" alias="mutableDataSource" />
+        <!-- Other Stuff: -->
+        <bean id="serviceAreaServiceImpl" class="org.onebusaway.presentation.impl.ServiceAreaServiceImpl" />
+        <bean id="externalGeocoderImpl" class="org.onebusaway.geocoder.enterprise.impl.EnterpriseGoogleGeocoderImpl" depends-on="serviceAreaServiceImpl">
+        </bean>
+        <bean class="org.onebusaway.container.spring.SystemPropertyOverrideConfigurer">
+            <property name="properties">
+                <props>
+                    <prop key="front-end.version">58e1687c091f6c591fca74c76c13d61a8c0dc630</prop>
+                </props>
+            </property>
+        </bean>
+        <bean class="org.onebusaway.container.spring.PropertyOverrideConfigurer">
+            <property name="properties">
+                <props>
+                    <prop key="cacheManager.cacheManagerName">org.onebusaway.nyc_webapp.cacheManager</prop>
+                </props>
+            </property>
+        </bean>
+        <bean id="siriCacheService" class="org.onebusaway.presentation.services.cachecontrol.SiriCacheServiceImpl">
+            <property name="disabled" value="false" />
+        </bean>
     </beans>
 
 ## Start the Tomcat8 Service
