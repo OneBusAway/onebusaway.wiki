@@ -291,7 +291,7 @@ Take note of the last bean in the XML. This is an API key for testing purposes. 
             <property name="driverClassName" value="com.mysql.jdbc.Driver" />
             <property name="url" value="jdbc:mysql://127.0.0.1/oba?characterEncoding=UTF-8" />
             <property name="username" value="oba" />
-            <property name="password" value="Pgy4OyTB" />
+            <property name="password" value="newPassword" />
         </bean>
         <alias name="dataSource" alias="mutableDataSource" />
         <!-- Other Stuff: -->
