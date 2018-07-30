@@ -1,4 +1,4 @@
-**PLEASE NOTE: THIS GUIDE IS A WORK IN PROGRESS. IF YOU FOLLOW THIS GUIDE, ONLY THE DATA FEDERATION COMPONENT AND API COMPONENT WILL FUNCTION.**
+**PLEASE NOTE: THIS GUIDE IS A WORK IN PROGRESS. Critical details may be missing from this guide.**
 
 This guide is designed to provide a comprehensive deployment method for users who wish to set up a simple OneBusAway application with minimal configurations. It is primarily intended for use cases that would need to be more permanent than just using the quick start version of OneBusAway. Unlike quick start, this solution boots with the server automatically with no additional configuration required.
 
