@@ -1,5 +1,3 @@
-**PLEASE NOTE: THIS GUIDE IS A WORK IN PROGRESS. Critical details may be missing from this guide.**
-
 This guide is designed to provide a comprehensive deployment method for users who wish to set up a simple OneBusAway application with minimal configurations. It is primarily intended for use cases that would need to be more permanent than just using the quick start version of OneBusAway. Unlike quick start, this solution boots with the server automatically with no additional configuration required.
 
 ***Configuration and Deployment Guide Available for v2.x***
@@ -9,12 +7,17 @@ The OBA master branch is now at v2.0.0-SNAPSHOT (pre-release of v2). Should you 
 ## Note on Software Versions
 
 When using this guide, be certain to use the exact same versions of all software mentioned here. Any discrepancies between this guide and your actual installation will more than likely result in complicated errors and, ultimately failure. Follow the instructions exactly and there should be no issues.
+
 ## Server Minimum Requirements
+
 The minimum system requirements for your server depend on the size of the transit agency that the deployment is for. Failure to select a server with sufficient processing power and, more importantly, memory, will result in the Tomcat service, or the server itself needing a reboot several times a day. This guide is written for a small to medium sized municipal transit agency, with about 64 routes, 317 vehicles and 2414 stops. For this deployment I am using a virtual server with 2.0 GHz of processor power and 2048 MB of memory.
+
 ## Server Operating System
 This guide assumes the end user already knows how to set up a server (virtual or dedicated) using the Debian 9 operating system. We need to start with a clean installation of Debian 9 with no extra anything, not even the Debian desktop environment.
+
 When setting up Debian 9 using the installer, be certain not to install any additional components except for the SSH server and standard system utilities. You can probably get away with including more on the server but this guide is written with a clean, lightweight server environment in mind and making your server the same will help insure success. Also, the less that is running on the server, the more resources available for OneBusAway.
 You will need access to the root user to follow this guide. All commands are executed as the root user.
+
 ## Installing Required Software
 Before performing these steps, make sure Debian's Software Repository is up to date. To do this, run this command.
 `apt-get update`
@@ -57,14 +60,14 @@ Note the **Xmx** variable. This variable is used to indicate to Tomcat exactly h
 Also note the **Xss** variable. This variable is used to indciate to Tomcat the maximum stack size it is allowed to have. You may also need to tweak this variable dependent on the size of the transit agency.
 
 ## Acquiring the Binaries
-Now that all of the required supporting software is installed, we must now download the binaries from OneBusAway or we must compile and build the binaries from the source code.
+Now that all of the required supporting software is installed, we must either download the binaries from OneBusAway or we must compile and build the binaries from the source code.
 
 ### Compile and Build the Binaries
 It is recommended that you **do not** attempt to compile and download the binaries if you are not going to make any changes to OneBusAway's source code. If you just want to install it, skip this and proceed to the Download the Binaries step.
 
 If you are keen to make changes to the source code of OBA, please see the [Enterprise Webapp Configuration](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Enterprise-Webapp-Configuration).
 
-**Please note:** If you build the binaries instead of downloading them, the paths in the remaining commands in this guide may vary from the actual locations of the built binaries. You will need to adjust the commands accordingly.
+**Please note:** If you build the binaries instead of downloading them, the paths in the remaining commands in this guide may vary from the actual locations of the built binaries. You will need to adjust the paths in the commands accordingly.
 
 ### Download the Binaries
 You can download pre-compiled binaries for OneBusAway from: http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/. If you wish to browse the repository to hand pick the version you want to use, make sure to download the *onebusaway-transit-data-federation-webapp*, *onebusaway-api-webapp* and *onebusaway-enterprise-acta-webapp* files that resulted from the same version build. This can be determined based on the name of the directory which reflects the respective version name of the build (e.g. 2.0.0-SNAPSHOT) that each individual jar or war files are located in. **Note:** Some versions of OBA are not compatible with Tomcat 8 and Java 8, you may need to use an older OS and older version of Java.
@@ -103,10 +106,10 @@ Now it is time to build the Transit Data Bundle that OneBusAway will use to disp
 
 In the above command, replace **gtfs.zip** with the name of the GTFS data file that was downloaded earlier. The extension of the file should end with **.zip**. This process will take a while to run. When it is complete you should see “Shutting down EHCache CacheManager” with no major errors before it.
 
-When executing this particular script, you must run it from within the /oba/gtfs directory because it puts the built files in the active directory of the command line that the command is run in. To avoid this problem, be certian to execute all of the commands in this step.
+When executing this particular script, you must run it from within the /oba/gtfs directory because it puts the built files in the current active directory of the command line. To avoid this problem, be certain to execute all of the commands in this step.
 
 ## Download the MySQL Connector Java Library
-Next we need the MySQL Connector Java Library. This will allow OneBusAway to use the MySQL database. You can download the library from https://dev.mysql.com/downloads/connector/j/. To do this, run the following commands in sequence:
+Next we need the MySQL Connector Java Library. This will allow OneBusAway to use the MySQL database. You can download the library from [https://dev.mysql.com/downloads/connector/j/](https://dev.mysql.com/downloads/connector/j/). To do this, run the following commands in sequence:
 
 `cd /oba`
 
@@ -260,7 +263,9 @@ In the above XML code you will need to replace newPassword in the SQL settings w
       </bean>
     </beans>
 
-Take note of the last bean in the XML. This is an API key for testing purposes. It is very important to either change the key or remove it entirely before making your OBA installation live.
+Take note of the last bean in the XML. This is an API key for testing purposes. It is very important to either change the key or remove it entirely before making your OBA installation live. If you want to allow users to connect to your OBA instance with the various OBA apps, you must include additional beans that have the default API keys for the respective app. You can get the code for these beans from this file before you replace its contents.
+
+Also, in the above XML code you will need to replace newPassword in the SQL settings with the password you chose for the oba user.
 
 ## Deploy and Configure the OneBusAway Enterprise ACTA Webapp
 
@@ -317,6 +322,8 @@ Take note of the last bean in the XML. This is an API key for testing purposes. 
         </bean>
     </beans>
 
+In the above XML code you will need to replace newPassword in the SQL settings with the password you chose for the oba user.
+
 ## Start the Tomcat8 Service
 Finally we can start the Tomcat8 Service to see if everything worked. In a second SSH window you may want to run the following command so that you can watch the console output of the Tomcat8 service as OneBusAway starts up for the first time:
 
@@ -327,13 +334,11 @@ To start the Tomcat8 Service simply run this command:
 `service tomcat8 start`
 
 ## Check all of the Services.
-OBA v2 uses multiple different services.
-
-## Visit Your OneBusAway Installation from a Web Browser
-
-To check each individual service use your web browser to navigat to:
+OBA v2 uses multiple different services to make sure each one is working correctly you should be able to visit:
 * http://myoba.example.com:8080/routes
 * http://myoba.example.com:8080/onebusaway-transit-data-federation-webapp/
 * http://myoba.example.com:8080/onebusaway-api-webapp/api/where/agencies-with-coverage.json?key=TEST
+Each URL should be responding with no errors.
 
-If successful, each page should not throw an error.
+## Visit Your OneBusAway Installation from a Web Browser
+Finally, to use your OneBusAway instance visit http://myoba.example.com:8080/routes
