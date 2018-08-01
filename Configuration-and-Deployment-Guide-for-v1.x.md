@@ -45,7 +45,7 @@ The MySQL Server is used to store OneBusAway user data and API keys. Since Debia
 During the install process, you will be prompted to create a password for the root MySQL user. Make sure to take note of the password you set because it will be needed later.
 
 ## Acquiring the Binaries
-Now that all of the required supporting software is installed, we must now download the binaries from OneBusAway or we must compile and build the binaries from the source code.
+Now that all of the required supporting software is installed, we must either download the binaries from OneBusAway or we must compile and build the binaries from the source code.
 
 ### Compile and Build the Binaries
 It is recommended that you **do not** attempt to compile and download the binaries if you are not going to make any changes to OneBusAway's source code. If you just want to install it, skip this and proceed to the Download the Binaries step.
