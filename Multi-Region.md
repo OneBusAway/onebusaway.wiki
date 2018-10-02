@@ -14,6 +14,7 @@ TL;DR - Here are the high-level steps you'll need to take to launch the OneBusAw
 ### What you get
 
 If you set up an open-source OneBusAway server in your region, you make the following apps available to your riders:
+
     * [OneBusAway iOS (iPhone)](https://itunes.apple.com/us/app/onebusaway/id329380089)
     * [OneBusAway Android](https://play.google.com/store/apps/details?id=com.joulespersecond.seattlebusbot)
     * [OneBusAway Alexa skill (for Amazon Echo, etc.)](https://www.amazon.com/OneBusAway/dp/B01ELVUYCW/)
