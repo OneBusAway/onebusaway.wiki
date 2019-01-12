@@ -91,7 +91,7 @@ Next we need to download the GTFS Data from the transit agency. With this data w
 
 `mkdir /oba/gtfs`
 
-`cd /oba`
+`cd /oba/gtfs`
 
 `wget http://transitagency.example.com/gtfs.zip`
 
