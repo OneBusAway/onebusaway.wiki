@@ -89,9 +89,9 @@ If you do not care about versions, go for the latest by downloading them with th
 ## Download the Transit GTFS Data From the Transit Agency
 Next we need to download the GTFS Data from the transit agency. With this data we can build the Transit Data Bundle that OneBusAway will use as a data source. To do this run the following commands in sequence:
 
-`cd /oba`
-
 `mkdir /oba/gtfs`
+
+`cd /oba`
 
 `wget http://transitagency.example.com/gtfs.zip`
 
