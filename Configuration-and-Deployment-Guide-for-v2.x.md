@@ -342,3 +342,8 @@ Each URL should be responding with no errors.
 
 ## Visit Your OneBusAway Installation from a Web Browser
 Finally, to use your OneBusAway instance visit http://myoba.example.com:8080/routes
+
+## Troubleshooting
+Here are some suggestions on what adjustments you can make to fix common problems.
+### Real Time Data Not Working
+Set your server's timezone to that of the Transit Agency whose data you are accessing.
