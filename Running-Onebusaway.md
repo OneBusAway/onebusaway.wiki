@@ -26,7 +26,7 @@ If you can provide the required schedule and real-time data inputs necessary to 
 
   * [The OneBusAway Quick-Start Module](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start)
   * [The OneBusAway Application Suite Documentation](https://github.com/OneBusAway/onebusaway-application-modules/wiki)
-  * [GTFS Updates and Maintenance] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Maintenance)
+  * [GTFS Updates and Maintenance](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Maintenance)
 
 ## OneBusAway Apps
 
