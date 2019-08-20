@@ -32,7 +32,7 @@ To be added as an experimental region, the server maintainer needs to email a re
 
 **Production regions**
 
-We have a higher bar for on-boarding "production" regions, which are available in all the OneBusAway apps by default (iOS, Android, Windows Phone, Windows 8), and featured on http://onebusaway.org.  This is to help
+We have a higher bar for on-boarding "production" regions, which are available in all the OneBusAway apps by default (iOS, Android, etc.), and featured on http://onebusaway.org.  This is to help
 protect the OneBusAway brand, especially related to user reviews in app stores online.
 
 To be added as a production region, a region must first be added as an experimental region following the above process.  If everything works well, the server maintainer can submit a request to the onebusaway-developers
