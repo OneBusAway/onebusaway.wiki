@@ -39,6 +39,7 @@ To be added as a production region, a region must first be added as an experimen
 list to be added as a production region.  The request will be granted at the discretion of the board if the following conditions are met:
 
 * OneBusAway server has been operational for 1 month (30 days) with server available for 99.5% of the time (not necessarily real-time data, but at least schedule data must have been provided).
+* OneBusAway server must be secured with all APIs available over HTTPS.
 * Sufficient real-time information is provided for major portions of the region.  We've left this up to the
 discretion of the OneBusAway Board, since there are situations where an OneBusAway region may have real-time information for the major agency in the region, but may also want to include schedule data for connected
 agencies (who may not have real-time info) for the convenience of riders.  In other words, we don't want to discourage adding new agencies to a region simply because real-time info isn't available for that agency.
