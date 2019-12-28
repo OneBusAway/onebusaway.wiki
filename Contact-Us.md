@@ -6,7 +6,7 @@ We have a number of mailing lists for asking questions about OneBusAway.  Mailin
 
 * [onebusaway-users](https://groups.google.com/group/onebusaway-users) - For questions about deploying and running OneBusAway tools.
 * [onebusaway-developers](https://groups.google.com/group/onebusaway-developers) - For questions on working with the OneBusAway source code.
-* [onebusaway-api](http://groups.google.com/group/onebusaway-api) - For questions about the [OneBusAway REST API](http://onebusaway.org/p/OneBusAwayApiService).
+* [onebusaway-api](http://groups.google.com/group/onebusaway-api) - For questions about the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).
 * [onebusaway-commits](https://groups.google.com/group/onebusaway-commits) - A read-only log of source-code commits, mostly useful for developers.
 * [onebusaway-issues](https://groups.google.com/group/onebusaway-issues) - A read-only log of OneBusAway bugs and issues
 * [onebusaway-ci](https://groups.google.com/group/onebusaway-ci) - A read-only log for our continuous integration server at http://ci.onebusaway.org/
