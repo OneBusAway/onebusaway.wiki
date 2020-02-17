@@ -6,7 +6,7 @@ This wiki on github is the home for developer-related content for the OneBusAway
 
 ## For Agencies and Users wanting to run OneBusAway—Technical Information
 
-The main [OneBusAway Application Suite](https://github.com/OneBusAway/onebusaway-application-modules/wiki) is designed share real-time public transit information with riders across a variety of interfaces, including Web, Developer APIs, Apps for smart-phones, SMS, and Phone IVR.  Are you interested in deploying OneBusAway for your own transit agency?  Start with a look at [[the features provided by OneBusAway|Features]] and our general guide about [[what it takes to run OneBusAway|Running Onebusaway]].  
+The main [OneBusAway Application Suite](https://github.com/OneBusAway/onebusaway-application-modules#the-onebusaway-application-suite--) is designed share real-time public transit information with riders across a variety of interfaces, including Web, Developer APIs, Apps for smart-phones, SMS, and Phone IVR.  Are you interested in deploying OneBusAway for your own transit agency?  Start with a look at [[the features provided by OneBusAway|Features]] and our general guide about [[what it takes to run OneBusAway|Running Onebusaway]].  
 
 If OneBusAway looks like it might be a good fit for you, get started [here](https://github.com/OneBusAway/onebusaway-application-modules/wiki).
 
