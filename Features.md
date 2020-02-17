@@ -12,7 +12,7 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 The core features of OneBusAway are contained in the OneBusAway Application Suite:
 
-* [OneBusAway Application Suite wiki page](https://github.com/OneBusAway/onebusaway-application-modules/wiki)
+* [OneBusAway Application Suite](https://github.com/OneBusAway/onebusaway-application-modules#the-onebusaway-application-suite--)
 
 #### Other Libraries
 
