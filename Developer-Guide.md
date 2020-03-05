@@ -22,7 +22,7 @@ You can also ask questions in the following place:
 
 ## Working with the Code
 
-All the source-code for the various OneBusAway modules, libraries, and application are hosted in a number of Git repositories belonging to the OneBusAway organization on GitHub:
+All the source-code for the various OneBusAway modules, libraries, and applications are hosted in a number of Git repositories belonging to the OneBusAway organization on GitHub:
 
 https://github.com/OneBusAway/
 
