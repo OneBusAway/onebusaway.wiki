@@ -6,7 +6,7 @@ To ensure that the app source code remains fully open-source under a common lice
 
 ## Code of Conduct
 
-This project adheres to a[Code of Conduct](https://github.com/OneBusAway/onebusaway/blob/master/CODE_OF_CONDUCT.md). By participating, you are expected to honor this code.
+This project adheres to a [Code of Conduct](https://github.com/OneBusAway/onebusaway/blob/master/CODE_OF_CONDUCT.md). By participating, you are expected to honor this code.
 
 ## Getting Help
 
