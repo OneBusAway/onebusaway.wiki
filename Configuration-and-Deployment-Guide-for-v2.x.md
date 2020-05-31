@@ -78,13 +78,13 @@ If you do not care about versions, go for the latest by downloading them with th
 
 `cd /oba`
 
-`wget http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/onebusaway-transit-data-federation-builder/2.0.0-SNAPSHOT/onebusaway-transit-data-federation-builder-2.0.0-20180106.064533-47-withAllDependencies.jar`
+`wget https://repo.camsys-apps.com/releases/org/onebusaway/onebusaway-transit-data-federation-builder/2.0.0/onebusaway-transit-data-federation-builder-2.0.0-withAllDependencies.jar`
 
-`wget http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/onebusaway-transit-data-federation-webapp/2.0.0-SNAPSHOT/onebusaway-transit-data-federation-webapp-2.0.0-20180106.064920-47.war`
+`wget https://repo.camsys-apps.com/releases/org/onebusaway/onebusaway-transit-data-federation-webapp/2.0.0/onebusaway-transit-data-federation-webapp-2.0.0.war`
 
-`wget http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/onebusaway-api-webapp/2.0.0-SNAPSHOT/onebusaway-api-webapp-2.0.0-20180106.064748-47.war`
+`wget https://repo.camsys-apps.com/releases/org/onebusaway/onebusaway-api-webapp/2.0.0/onebusaway-api-webapp-2.0.0.war`
 
-`wget http://nexus.onebusaway.org/nexus/content/groups/public/org/onebusaway/onebusaway-enterprise-acta-webapp/2.0.0-SNAPSHOT/onebusaway-enterprise-acta-webapp-2.0.0-20180106.065008-42.war`
+`wget https://repo.camsys-apps.com/releases/onebusaway/onebusaway-enterprise-acta-webapp/2.0.0/onebusaway-enterprise-acta-webapp-2.0.0.war`
 
 ## Download the Transit GTFS Data From the Transit Agency
 Next we need to download the GTFS Data from the transit agency. With this data we can build the Transit Data Bundle that OneBusAway will use as a data source. To do this run the following commands in sequence:
