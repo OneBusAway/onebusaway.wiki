@@ -17,11 +17,11 @@ Also see a number of third-party tools [here](https://github.com/OneBusAway/oneb
 
 ## Tutorials
 
-* A brief intro to GTFS-realtime and show how to produce a GTFS-realtime alerts feed: http://goo.gl/zS7ti
-* How to produce GTFS-realtime trip update and vehicle position feeds: http://goo.gl/y1er7
-* How to consume a GTFS-realtime feed, with a simple visualization of vehicle positions: http://goo.gl/odBJP
-* GTFS-realtime's place in the API ecosystem and using GTFS-realtime to power OneBusAway: http://goo.gl/eTaag
-* A number of other GTFS-realtime resources, including various adapters and plugins that work with the spec: http://goo.gl/onUpw
+* A brief intro to GTFS-realtime and show how to produce a GTFS-realtime alerts feed: https://github.com/OneBusAway/onebusaway/wiki/GTFS-Realtime-Tutorial-%231:-Intro-to-GTFS-Realtime
+* How to produce GTFS-realtime trip update and vehicle position feeds: https://github.com/OneBusAway/onebusaway/wiki/GTFS-Realtime-Tutorial-%232:-How-to-produce-GTFS-realtime-trip-update-and-vehicle-position-feed
+* How to consume a GTFS-realtime feed, with a simple visualization of vehicle positions: https://github.com/OneBusAway/onebusaway/wiki/GTFS-Realtime-Tutorial-%233:--Vehicle-Positions
+* GTFS-realtime's place in the API ecosystem and using GTFS-realtime to power OneBusAway: https://github.com/OneBusAway/onebusaway/wiki/GTFS-Realtime-Tutorial-%234:-GTFS-in-the-API-ecosystem
+* A number of other GTFS-realtime resources, including various adapters and plugins that work with the spec: https://github.com/OneBusAway/onebusaway/wiki/GTFS-Realtime-Tutorial-%235:-Additional-Resources
 
 ## Example Code
 
