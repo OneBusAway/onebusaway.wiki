@@ -27,7 +27,7 @@ OneBusAway got its start as a set of tools for riders of a number of transit age
 
 ## For Puget Sound Developers wanting to use OneBusAway data
 
-The transit data that powers the Puget Sound instance of OneBusAway is also available through a [REST API service](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html). See [Sound Transit Open Transit Data](https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd) for information on how to access the data.
+The transit data that powers the Puget Sound instance of OneBusAway is also available through a [REST API service](https://developer.onebusaway.org/api/where). See [Sound Transit Open Transit Data](https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd) for information on how to access the data.
 
 ## Other Places OneBusAway is deployed
 
