@@ -13,7 +13,7 @@ We have a number of mailing lists for asking questions about OneBusAway.  Mailin
 
 ## Chat
 
-Our Slack group is https://onebusaway.slack.com.  You can sign up at https://onebusaway.herokuapp.com/.
+Join us on Slack. Send an email to info@onebusaway.org to request an invite. 
 
 OneBusAway developers occasionally hang out at `#onebusaway` on FreeNode.
 
