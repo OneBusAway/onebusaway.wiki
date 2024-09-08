@@ -1,3 +1,5 @@
+OBA artifacts will be available on Maven Central soonish.
+
 ~~We maintain a Maven repositories that collect release and snapshot artifacts of OneBusAway libraries, as well as dependencies:~~
 
 ~~http://nexus.onebusaway.org/content/groups/public/~~
